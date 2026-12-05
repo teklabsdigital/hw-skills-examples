@@ -1,0 +1,911 @@
+
+===== page 1 =====
+*RoHS and
+AEC-Q200 COMPLIANT
+220
+1316
+AUTOMOTIVE
+G R A D E
+Features
+n Shielded construction
+n Carbonyl powder core
+n High saturation current
+n Inductance range: 0.20 to 47 µH
+n AEC-Q200 compliant
+n RoHS compliant* and halogen free**
+SRP1038A Series - Shielded Power Inductors
+Electrical Specifications @ 25 °C
+Bourns
+Part Number
+Inductance
+@ 100 KHz
+/ 1 V
+L
+(µH)
+Tol.
+(%)
+Q (Min.)
+@100 KHz
+/ 1 V
+SRF
+(MHz)
+Typ.
+DCR
+(mW)
+Typ.
+DCR
+(mW)
+Max.
+Irms
+(A)
+Isat
+(A)
+Terminal
+Type
+SRP1038A-R20M 0.20 20 10 155 0.66 0.95 35 70
+Additional Information
+Click these links for more information:
+PRODUCT TECHNICAL
+LIBRARY
+INVENTORY SAMPLES CONTACT
+SRP1038A-R22M 0.22 20 10 155 0.8 1 35 60
+SRP1038A-R27M 0.27 20 10 120 0.82 1 33 60
+SRP1038A-R33M 0.33 20 15 108 1 1.2 31 60
+SRP1038A-R36M 0.36 20 15 105 1.05 1.2 31 60
+Non-
+Lead
+Frame
+SRP1038A-R39M 0.39 20 15 100 1.1 1.3 30 60
+SRP1038A-R45M 0.45 20 15 75 1.3 1.5 29 45
+SRP1038A-R56M 0.56 20 15 70 1.6 1.8 25 40
+SRP1038A-1R0M 1.0 20 20 47 3 3.3 18 36
+SRP1038A-1R2M 1.2 20 20 33 3.3 3.8 17 33
+SRP1038A-1R5M 1.5 20 20 30 4 4.6 16 33
+SRP1038A-2R2M 2.2 20 20 25 6.5 7 12 27
+SRP1038A-3R3M 3.3 20 20 18 10.8 11.8 11 20
+SRP1038A-4R7M 4.7 20 20 16 15 15.5 10 17
+SRP1038A-5R6M 5.6 20 20 15 17 19.3 9 14
+SRP1038A-6R8M 6.8 20 20 13 17.5 23.3 8.5 13.5
+Lead
+Frame
+SRP1038A-8R2M 8.2 20 20 12 20 24 8 12.5
+SRP1038A-100M 10 20 20 10 27 30 7.5 12
+SRP1038A-150M 15 20 20 9 40 45 6.25 10
+SRP1038A-220M 22 20 20 8 64 74 5 7
+SRP1038A-330M 33 20 20 6 92 112 3.5 5
+SRP1038A-470M 47 20 20 5 145 167 3 4.5
+General Specifications
+Test Voltage. ....................................1.0 V
+Test Frequency. ......................... 100 KHz
+Operating Temperature
+.................................-55 °C to +150 °C
+(Temperature rise included)
+11.0 ± 0.5
+Storage Temperature
+(.433 ± .020)
+.................................-55 °C to +150 °C
+Rated Current
+............. Inductance drops 20 % at Isat
+R45
+Temperature Rise......40 °C at rated Irms
+Moisture Sensitivity Level. .....................1
+1516
+ESD Classification (HBM).................N/A
+1 Circuit design, component, PCB trace
+10.0 ± 0.3
+3.8 ± 0.2
+size and thickness, airflow and other
+(.394 ± .012)
+11.0 ± 0.5
+(.150 + .008)
+cooling provisions all affect the part
+2.3 ± 0.3
+(.433 ± .020)
+temperature. Part temperature should be
+(.091 ± .012)
+verified in the end application.
+1.8 ± 0.3
+R45
+(.071 ± .012)
+Materials
+1516
+Core. .............................Carbonyl powder
+Wire.............................Enameled copper
+10.0 ± 0.3
+3.8 ± 0.2
+(.394 ± .012)
+(.150 + .008)
+Terminal Finish....................................Sn
+2.3 ± 0.3
+(.091 ± .012)
+Packaging. ....... 500 pcs. per 13-inch reel
+1.8 ± 0.3
+Product Dimensions
+Non-Lead Frame Terminal 11.0 ± 0.5
+Lead Frame Terminal
+11.0 ± 0.5
+(.433 ± .020)
+R45
+1516
+10.0 ± 0.3
+(.394 ± .012)
+2.3 ± 0.3
+3.8 ± 0.2
+(.150 + .008)
+(.433 ± .020)
+100
+1516
+10.0 ± 0.3
+(.394 ± .012)
+3.8 ± 0.2
+(.150 + .008)
+2.3 ± 0.3
+(.071 ± .012)
+Please consult Bourns® Model SRP-A
+3.0 ± 0.3
+Series Visual Inspection Guide for detailed
+(.118 ± .012)
+construction, processing and testing
+information.
+(.118 ± .012)
+(.091 ± .012)
+1.8 ± 0.3
+(.091 ± .012)
+1.8 ± 0.3
+(.071 ± .012)
+(.071 ± .012)
+Recommended Layout
+3.0 ± 0.3
+13.6
+(.535)
+13.6
+(.535)
+5.4
+(.213)
+Electrical Schematic
+5.4
+(.213)
+3.5
+(.138)
+3.5
+(.138)
+DIMENSIONS:
+MM
+3.0 ± 0.3
+3.0 ± 0.3
+(.118 ± .012)
+WARNING
+13.6
+(.535)
+Cancer and Reproductive Harm
+www.P65Warnings.ca.gov
+3.5
+(.138)
+5 4
+(.118 ± .012)
+(INCHES)
+* RoHS Directive 2015/863, Mar 31, 2015 and Annex.
+** Bourns considers a product to be “halogen free” if (a) the
+Bromine (Br) content is 900 ppm or less; (b) the Chlorine (Cl)
+content is 900 ppm or less; and (c) the total Bromine (Br) and
+Chlorine (Cl) content is 1500 ppm or less.
+Specifications are subject to change without notice.
+Users should verify actual device performance in their
+specific applications. The products described herein and
+this document are subject to specific legal disclaimers as
+set forth on the last page of this document, and at www.
+bourns.com/docs/legal/disclaimer.pdf.
+10.0 ± 0
+(.394 ± .0
+(.
+(.
+3.0 ± 0
+(.118 ± .0
+===== page 2 =====
+SRP1038A Series - Shielded Power Inductors
+SRP1038A-R22M
+SRP1038A-R27M
+Temperature Rise (°C)
+Inductance (μH)
+Temperature Rise (°C)
+Inductance (μH)
+Temperature Rise (°C)
+Inductance (μH)
+Temperature Rise (°C)
+Inductance (μH)
+0 15 30 45 60
+DC Current (A)
+SRP1038A-1R0M
+Inductance (μH)
+Temperature Rise (°C)
+Inductance (μH)
+Temperature Rise (°C)
+Inductance (μH)
+Temperature Rise (°C)
+L vs. I Charts
+SRP1038A-R20M
+0.35
+0.28
+Inductance (μH)
+0.21
+0.14
+0.07
+0
+100
+80
+60
+40
+20
+0
+0 16 48
+32 64 80
+DC Current (A)
+SRP1038A-R33M
+0.5
+0.4
+0.3
+0.2
+0.1
+0
+100
+80
+60
+40
+20
+0
+0 14 42
+28 56 70
+DC Current (A)
+SRP1038A-R45M
+0.8
+0.6
+0.4
+0.2
+0
+100
+90
+80
+70
+60
+50
+40
+30
+20
+10
+0
+0 9 18 27 36 45
+DC Current (A)
+SRP1038A-1R2M
+2.0
+1.5
+1.0
+0.5
+0
+150
+120
+90
+60
+30
+0
+0 6.6 19.8
+13.2 26.4 33
+DC Current (A)
+SRP1038A-3R3M
+0.4
+0.3
+0.2
+0.1
+0
+100
+90
+80
+70
+60
+50
+40
+30
+20
+10
+0
+0 15 30 45 60
+DC Current (A)
+SRP1038A-R36M
+0.8
+0.6
+0.4
+0.2
+0
+0 15 30 45 60
+DC Current (A)
+SRP1038A-R56M
+1.0
+0.8
+0.6
+0.4
+0.2
+0
+100
+90
+80
+70
+60
+50
+40
+30
+20
+10
+0
+80
+70
+60
+50
+40
+30
+20
+10
+0
+0 8 16 24 32 40
+DC Current (A)
+SRP1038A-1R5M
+3.0
+2.4
+1.8
+1.2
+0.6
+0
+150
+120
+90
+60
+30
+0
+0 6.6 19.8
+13.2 26.4 33
+DC Current (A)
+SRP1038A-4R7M
+0.40
+0.32
+Inductance (μH)
+0.24
+0.16
+0.08
+0
+Temperature Rise (°C)
+0 12 36
+24 48 60
+DC Current (A)
+SRP1038A-R39M
+0.8
+0.6
+0.4
+0.2
+0
+80
+60
+40
+20
+0
+100
+90
+80
+70
+60
+50
+40
+30
+20
+10
+0
+Temperature Rise (°C)
+2.0
+1.5
+1.0
+0.5
+0
+100
+90
+80
+70
+60
+50
+40
+30
+20
+10
+0
+4
+3
+2
+1
+0
+80
+70
+60
+50
+40
+30
+20
+10
+0
+6
+4.5
+3.0
+1.5
+0
+80
+70
+60
+50
+40
+30
+20
+10
+0
+Inductance (μH)
+8
+6
+4
+2
+0
+80
+70
+60
+50
+40
+30
+20
+10
+0
+10
+8
+6
+4
+2
+0
+80
+70
+60
+50
+40
+30
+20
+10
+0
+0 5 10 15 20
+DC Current (A)
+0 4.25 8.5 12.75 17
+DC Current (A)
+0 3.5 7.0 10.5 14.0
+DC Current (A)
+SRP1038A-6R8M
+Specifications are subject to change without notice.
+SRP1038A-8R2M
+SRP1038A-100M
+12
+80
+16
+80
+Users should verify actual device performance in their specific applications.
+70
+The products described herein and this document are subject to specific legal disclaimers as set forth on 70
+the last page of this document, and at www.bourns.com/docs/legal/disclaimer.pdf.
+9
+60
+nce (μH)
+50
+6
+40
+e Rise (°C)
+12
+60
+nce (μH)
+50
+8
+40
+e Rise (°C)
+ce (μH)
+20
+15
+10
+80
+70
+60
+50
+40
+e Rise (°C)
+0 9 18 27 36
+DC Current (A)
+SRP1038A-2R2M
+Inductance (μH)
+Temperature Rise (°C)
+Inductance (μH)
+Temperature Rise (°C)
+Inductance (μH)
+Temperature Rise (°C)
+0 6.75 13.5 20.25 27
+DC Current (A)
+SRP1038A-5R6M
+Inductance (μH)
+Temperature Rise (°C)
+Temperature Rise (°C)
+Inductance (μH)
+Temperature Rise (°C)
+===== page 3 =====
+Inductance (μH)
+Inductance (μH)
+120
+1.5
+90
+1.0
+60
+0.5
+30
+0
+0
+0 6.6 19.8
+13.2 26.4 33
+DC Current (A)
+SRP1038A-3R3M
+6
+80
+70
+4.5
+3.0
+Temperature Rise (°C
+Inductance (μH)
+1.8
+1.2
+0.6
+0
+0 6.6 19.8
+13.2 26.4 33
+DC Current (A)
+SRP1038A-4R7M
+8
+60
+50
+40
+30
+20
+Shielded Power Inductors
+Temperature Rise (°C)
+6
+Inductance (μH)
+4
+2
+10
+1.5
+SRP1038A Series - 90
+60
+30
+0
+80
+70
+60
+50
+40
+30
+20
+10
+Temperature Rise (°C
+Temperature Rise (°C)
+Inductance (μH)
+0 3.375 6.75 10.125 13.5
+DC Current (A)
+SRP1038A-150M
+Inductance (μH)
+Inductance (μH)
+0
+0
+0 5 10 15 20
+DC Current (A)
+L vs. I Charts (Continued)
+SRP1038A-6R8M
+12
+9
+6
+3
+0
+30
+24
+18
+12
+6
+0
+60
+48
+36
+24
+12
+0
+0
+0 4.25 8.5 12.75 17
+DC Current (A)
+SRP1038A-8R2M
+0
+0 2 4 6 8 10
+DC Current (A)
+SRP1038A-470M
+80
+70
+60
+50
+40
+30
+20
+10
+0
+100
+90
+80
+70
+60
+50
+40
+30
+20
+10
+0
+70
+56
+42
+28
+14
+0
+Temperature Rise (°C)
+Inductance (μH)
+Temperature Rise (°C)
+Inductance (μH)
+16
+12
+8
+4
+0
+40
+30
+20
+10
+0
+0 3.125 6.25 9.375 12.5
+DC Current (A)
+SRP1038A-220M
+80
+70
+60
+50
+40
+30
+20
+10
+0
+80
+70
+60
+50
+40
+30
+20
+10
+0
+Temperature Rise (°C)
+Temperature Rise (°C)
+0 1.75 3.50 5.25 7
+DC Current (A)
+Temperature Rise (°C)
+0 1 2 3 4 5
+DC Current (A)
+Inductance (μH)
+Inductance (μH)
+3
+2
+1
+0
+10
+8
+6
+4
+0 6.75 13.5 20.25 27
+DC Current (A)
+SRP1038A-5R6M
+2
+60
+50
+40
+30
+20
+10
+0
+80
+70
+60
+50
+40
+30
+20
+10
+Temperature Rise (°C
+Temperature Rise (°C)
+0
+0
+0 3.5 7.0 10.5 14.0
+DC Current (A)
+SRP1038A-100M
+Inductance (μH)
+Inductance (μH)
+20
+15
+10
+5
+0
+50
+40
+30
+20
+10
+0
+0 3 6 9 12
+DC Current (A)
+SRP1038A-330M
+80
+70
+60
+50
+40
+30
+20
+10
+0
+80
+70
+60
+50
+40
+30
+20
+10
+0
+Temperature Rise (°C)
+Temperature Rise (°C)
+0 1 2 3 4 5
+DC Current (A)
+Specifications are subject to change without notice.
+Users should verify actual device performance in their specific applications.
+The products described herein and this document are subject to specific legal disclaimers as set forth on the last page of this document, and at www.bourns.com/docs/legal/disclaimer.pdf.
+===== page 4 =====
+SRP1038A Series - Shielded Power Inductors
+Soldering Profile
+PRE-HEATING SOLDERING
+TP (260 °C / 10 seconds max.)
+tp (245 °C / 20~40 seconds)
+Temperature (°C)
+217
+200
+150
+NATURAL
+COOLING
+How to Order
+Model
+Value Code (see table)
+SRP1038A - 100M
+60 ~ 150 seconds
+60 ~ 180 seconds
+480 seconds max.
+25
+Packaging Specifications
+330
+(12.99)DIA.
+Time (Seconds)
+REFLOW TIMES: 3 MAX.
+2.0 ± 0.5
+(.079 ± .020)
+13.5 ± 0.5
+100.0 ± 2.0
+(3.937 ± .079)
+11.5 ± 0.1
+(.453 ± .004)
+24.0 ± 0.3
+(.945 ± .012)
+(.531 ± .020)
+DIA.
+13.5 ± 0.5
+(.531 ± .020) DIA.
+24.0 ± 0.5
+(.945 ± .020)
+1.75
+4.0
+(.069) 2.0
+1.5 ± 0.1
+(.157)
+(.079) DIA.
+(.059 ± .004)
+1516
+R45
+1516
+R45
+1516
+R45
+(.177 ± .004)
+USER DIRECTION OF FEED
+QTY: 500 PCS. PER REEL 24
+(.945)
+0.35 ± 0.05
+12.3 ± 0.1
+(.014 ± .002)
+(.484 ± .004)
+10.4 ± 0.1
+(.409 ± .004)
+16.0 ± 0.1
+(.630 ± .004)
+4.5 ± 0.1
+3 °
+10.4 ± 0.1
+4.5 ± 0.1
+(.177 ± .004)
+(.409 ± .004)
+DIMENSIONS: MM
+(INCHES)
+REV. 08/21Specifications are subject to change without notice.
+Users should verify actual device performance in their specific applications.
+The products described herein and this document are subject to specific legal disclaimers as set forth on the last page of this document, and at www.bourns.com/docs/legal/disclaimer.pdf.
+===== page 5 =====
+Legal Disclaimer Notice
+This legal disclaimer applies to purchasers and users of Bourns® products manufactured by or on behalf of Bourns, Inc. and its affiliates (collectively,
+“Bourns”).
+Unless otherwise expressly indicated in writing, Bourns® products and data sheets relating thereto are subject to change without notice. Users should check
+for and obtain the latest relevant information and verify that such information is current and complete before placing orders for Bourns® products.
+The characteristics and parameters of a Bourns® product set forth in its data sheet are based on laboratory conditions, and statements regarding the
+suitability of products for certain “typical” applications are based on Bourns’ knowledge of typical requirements in generic applications. Bourns assumes
+that “typical” applications include failsafe/backup features to address critical risks to users and are designed to allow rework of Bourns® product to
+avoid scrap of a device solely due to malfunctioning Bourns® product. The characteristics and parameters of a Bourns® product in a user application
+may vary from the data sheet characteristics and parameters due to (i) the combination of the Bourns® product with other components in the user’s
+application, or (ii) the environment of the user application itself. The characteristics and parameters of a Bourns® product also can and do vary in
+different applications and actual performance may vary over time. Thus, users should always verify the actual performance of the Bourns® product in
+their specific devices and applications and make their own independent judgments regarding the suitability of Bourns® product and the amount of
+additional test margin to design into their device or application to compensate for differences between laboratory and real-world conditions.
+Unless Bourns has explicitly designated an individual Bourns® product as meeting the requirements of a particular industry standard (e.g., IATF
+16949) or a particular qualification (e.g., UL listed or recognized), Bourns is not responsible for any failure of an individual Bourns® product to meet
+the requirements of such industry standard or particular qualification even if such industry standard or qualification is a “state of art”. Users of Bourns®
+products are responsible for ensuring compliance with safety-related requirements and standards applicable to their devices or applications.
+Bourns® products are not recommended, authorized or intended for use in applications where failure or malfunction may result in personal injury,
+death, or severe property or environmental damage, such as without limitation nuclear, life-critical medical and certain automotive and aviation
+applications. Except as set forth in the bullet points below or unless expressly and specifically approved in writing on a case-by-case basis by an
+authorized Bourns’ representative, use of any Bourns® products in such unauthorized high-risk applications is at the user’s sole risk.
+•
+Bourns considers implantable/invasive devices and devices/procedures designed as life-supporting or life-sustaining by the U.S. Food and Drug
+Administration or equivalent organizations outside of the United States as “life-critical” medical applications. Bourns expressly identifies those
+Bourns® standard products that are suitable for use in typical medical applications that are not life-critical in its publication entitled “Bourns
+Medical Grade Component Guide.”
+•
+•
+•
+Bourns expressly identifies those Bourns® standard products that are suitable for use in typical automotive applications associated with any
+Automate Safety Integrity Level (ASIL) in its publication entitled “Bourns Automotive Grade Component Guide.” Bourns’ designation of Bourns®
+product as compliant with the AEC-Q standard does not by itself mean that Bourns has approved such product for use in an automotive
+application.
+Bourns expressly identifies Bourns® standard products that are suitable for use in the typical aviation applications/systems requiring System
+Design Assurance Level (RTCA DO-254 DAL) of C, D or E in its publication entitled “Bourns Civilian Aerospace/Aviation Grade Component Guide.”
+Bourns does not test its products for compliance with United States Federal Aviation Administration standards or any other generally equivalent
+governmental organization standard applicable to products designed or manufactured for use in aviation applications. Use of Bourns® standard
+components in aviation applications associated with RTCA DO-254 DAL A or B without proper approval noted above shall be at the user’s sole
+risk.
+Bourns will review and authorize on a case-by-case basis the use of Bourns® standard products which are at least AEC-Q compliant in space-
+related civil applications (rockets, satellites) with a negotiated cross-waiver and indemnity agreement.
+The use and level of testing applicable to Bourns® custom products shall be negotiated on a case-by-case basis by Bourns and the user for which such
+Bourns® custom products are specially designed. Absent a written agreement between Bourns and the user regarding the use and level of such testing,
+the above provisions applicable to Bourns® standard products shall also apply to such Bourns® custom products.
+Use of Bourns® products or Bourns’ technology in military/defense applications must be reviewed with Bourns for compliance with applicable export
+control laws and embargoes. Users shall not sell, transfer, export or re-export (which includes transfers within a country) any Bourns® products or
+technology or technical data for use in activities which involve the design, development, production, use or stockpiling of nuclear, chemical or
+biological weapons or missiles, nor shall they use Bourns® products or technology or technical data in any facility which engages in activities relating
+to such devices. Further, Bourns® products and Bourns’ technology and technical data may not under any circumstance be exported or re-exported to
+countries subject to international sanctions or embargoes. Bourns® products and technology may not, without prior authorization from Bourns and/or
+the Government of a country where such product/technology is designed and/or manufactured, be resold, transferred, or re-exported (including within
+the same country) to any party not eligible to receive commodities, software, and technical data originating in such country.
+To the maximum extent permitted by applicable law, Bourns disclaims (i) any and all liability for special, punitive, consequential, incidental or indirect
+damages or lost revenues or lost profits, and (ii) any and all implied warranties (those not based on parameters specified in Bourns’ data sheets and/or
+specifications), including implied warranties of fitness for particular purpose, non-infringement and merchantability.
+For your convenience, copies of this Legal Disclaimer Notice with German, Spanish, Japanese, Traditional Chinese and Simplified Chinese bilingual versions are
+available at:
+Web Page: https://www.bourns.com/legal/disclaimers-terms-and-policies
+PDF: https://www.bourns.com/docs/Legal/disclaimer.pdf
+K2540 05/26R

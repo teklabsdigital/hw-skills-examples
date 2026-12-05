@@ -1,0 +1,136 @@
+SEGGER J-Link device listing for STM32C011F6 (part STM32C011F6P6), saved as text 2026-12-02 (BR-03-03).
+Page 1: https://www.segger.com/supported-devices/st/stm32c0/stm32c011f6/ (fetched 2026-12-02). Page 2: https://kb.segger.com/ST_STM32C0 (fetched 2026-12-02).
+Check-mark images are written as [check mark: ...] and [YES].
+
+===== page 1: supported-devices/st/stm32c0/stm32c011f6 =====
+ST - STM32C011F6
+Device name
+STM32C011F6
+Vendor
+ST
+Family
+STM32C0
+CPU core
+Cortex-M0
+Knowledge Base
+https://kb.segger.com/ST_STM32C0
+SEGGER product support
+J‑Link wirings
+Flasher wirings
+STM32C011F6
+is supported by the following SEGGER products:
+J‑Link
+[check mark: yes, included or supported]
+J‑Link Pro PoE
+[check mark: yes, included or supported]
+J‑Link Pro
+[check mark: yes, included or supported]
+J‑Link Ultra
+[check mark: yes, included or supported]
+J‑Link WiFi
+[check mark: yes, included or supported]
+J‑Link PLUS
+[check mark: yes, included or supported]
+J‑Link BASE
+Flasher
+[check mark: yes, included or supported]
+Flasher ARM
+[check mark: yes, included or supported]
+Flasher ATE2
+[check mark: yes, included or supported]
+Flasher Compact
+[check mark: yes, included or supported]
+Flasher Portable PLUS
+[check mark: yes, included or supported]
+Flasher Pro
+[check mark: yes, included or supported]
+Flasher Pro XL
+JTAG
+SWD
+JTAG
+SWD
+
+===== page 2: kb.segger.com/ST_STM32C0 =====
+ST STM32C0
+From SEGGER Knowledge Base
+Jump to navigation
+Jump to search
+Contents
+1
+Flash Banks
+1.1
+Internal Flash
+2
+Watchdog Handling
+3
+Device Specific Handling
+3.1
+Reset
+4
+Option byte programming
+5
+Securing/unsecuring the device
+6
+Evaluation Boards
+7
+Example Application
+The
+ST STM32C0
+series are microcontrollers based on the Arm®
+Cortex®-M0+ processor.
+Flash Banks
+Internal Flash
+Device
+Base address
+Size
+J-Link Support
+STM32C0xxx4
+0x08000000
+16 KB
+[YES]
+STM32C0xxx6
+0x08000000
+32KB
+[YES]
+STM32C0xxx8
+0x08000000
+64KB
+[YES]
+STM32C0xxxB
+0x08000000
+128KB
+[YES]
+Watchdog Handling
+The device has two watchdogs IWDG and WWDG that are
+not
+fed during flash programming.
+Device Specific Handling
+Reset
+The devices uses normal Cortex-M reset, no special handling necessary, like described
+here
+.
+Option byte programming
+Option byte programming is implemented in Device Provisioner utility:
+https://kb.segger.com/ST_STM32C0_Option_Bytes_Programming
+.
+Securing/unsecuring the device
+Securing/unsecuring the device can be performed by programming FLASH_OPTR register using Device Provisioner utility.
+Evaluation Boards
+ST STM32C0116-DK
+ST NUCLEO-C031C6
+ST NUCLEO-C051C8
+ST NUCLEO-C071RB
+ST NUCLEO-C092RC
+Example Application
+ST STM32C0116-DK
+ST NUCLEO-C031C6
+ST NUCLEO-C051C8
+ST NUCLEO-C071RB
+ST NUCLEO-C092RC
+Retrieved from "
+https://kb.segger.com/index.php?title=ST_STM32C0&oldid=31968
+"
+Category
+:
+Device families
+This page was last edited on 16 September 2026, at 10:14.

@@ -1,0 +1,45 @@
+planted: doubled hot_area raises the hot_dm field by 6.02 dB                   ok  (6.021 dB)
+planted: doubled out_area raises the out_dm field by 6.02 dB                   ok  (6.021 dB)
+planted: doubled frequency at a fixed loop current raises E by 12.04 dB        ok  (12.041)
+planted: halved rise time moves the upper corner from 80 to 159 MHz            ok
+planted: halved rise time raises a line above both corners by 6.02 dB          ok  (6.021)
+planted: below the upper corner the rise time changes nothing                  ok  (0.000)
+trapezoid line amplitude equals a numeric Fourier sum (n 1 to 15)              ok  (worst 4.03e-07)
+trapezoid envelope is never below the exact line (n 1 to 399)                  ok
+triangle line amplitude equals a numeric Fourier sum (n 1 to 9)                ok  (worst 6.66e-07)
+damped ring peaks at A tau / 2 at its own frequency (Q 8)                      ok  (0.9995)
+damped ring falls off its frequency (2 f_r at least 10 dB down)                ok
+common-mode field capped at 120 I / r far above resonance                      ok
+common-mode field of a short wire is 1.257e-6 f L I / r                        ok
+1/r: the field at 10 m is 10.46 dB below 3 m                                   ok  (10.458)
+radiated limit at 230 MHz is the tighter 40 dBuV/m (15.109(c))                 ok
+radiated limit at 500 MHz is 47 dBuV/m at 3 m, 37 at 10 m                      ok
+conducted QP falls with log f: 66, 61 at the log midpoint, 56                  ok
+planted: full FSS credit at 100 MHz is 10 log(2 x 0.06 x 100 MHz / 120 kHz) = 20.0 dB ok  (20.00)
+planted: no FSS credit at fss_credit 0                                         ok
+planted: the 120 ohm bead alone gains under 1 dB at 500 kHz                    ok  (0.00 dB)
+planted: into the 50 ohm LISN the LC option gains under 6 dB (C101 on the converter side) ok  (3.5 dB)
+planted: into the plug pack the LC option cuts the lead current by over 10 dB at 500 kHz ok  (12.2 dB)
+the lead's impedance is capped at the pair's line impedance at 100 MHz         ok
+planted: a lead twice as long (twice its inductance) lowers the 500 kHz lead current by about 6 dB ok  (-6.03 dB)
+planted: doubled input capacitance lowers the 500 kHz line by about 6 dB       ok  (-6.12)
+sensitivity: out_area doubling reads +6.0 dB on the output loop                ok  (6.020599913279623)
+board: hot loop area from placed pads is 6.0 mm2                               ok  ((6e-06, 'pads C201, U201 VIN, U201 GND (placed)'))
+board: output loop area from placed pads                                       ok  ((5.6e-05, 'U201 SW, L201, C203, U201 GND (placed)'))
+board: routed /LED_DIN length 35 mm from its tracks                            ok
+board: Edge.Cuts height 100 mm                                                 ok
+board figures replace the assumed corners                                      ok
+calibration: 20 dBuA at 100 MHz predicts 52.0 dBuV/m at 3 m                    ok
+calibration: a measured 1 ns rise replaces the assumed edge                    ok
+calibration: a measured 150 MHz, 2 V ring replaces the assumed ring            ok
+two runs on the same board give identical output                               ok
+model fault caught: field grows as f, not f^2                                  ok
+model fault caught: field grows as the square root of the area                 ok
+model fault caught: upper corner at 1/tr instead of 1/(pi tr)                  ok
+model fault caught: envelope drops the rise-time term                          ok
+model fault caught: trapezoid line missing the factor 2                        ok
+model fault caught: common-mode field without the resonance cap                ok
+model fault caught: band edge takes the looser limit                           ok
+model fault caught: the LC option without its inductor in FB101                ok
+model fault caught: the lead's impedance not capped at its line impedance      ok
+35 checks, 0 failed; every planted model fault caught: yes

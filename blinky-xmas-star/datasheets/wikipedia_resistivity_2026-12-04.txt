@@ -1,0 +1,26 @@
+Record: Wikipedia 'Electrical resistivity and conductivity', the table of resistivity and temperature coefficient at 20 C (excerpt of the article's wikitext, lines 360 to 380: table header, silver, copper, annealed copper)
+Source: https://en.wikipedia.org/w/index.php?title=Electrical_resistivity_and_conductivity&action=raw
+Read on: 2026-12-04 (BR-04-27), HTTP 200, plain fetch with no login.
+The page itself is not kept here: third-party documents are not committed (DC-012).
+----
+===Table===
+This table shows the resistivity ({{mvar|ρ}}), conductivity and [[temperature coefficient]] of various materials at {{convert|20|C|F K}}.
+
+{| class="wikitable sortable plainrowheaders"
+|+ Resistivity, conductivity, and temperature coefficient for several materials
+|-
+! scope="col" | Material
+! scope="col" data-sort-type="number" | Resistivity, {{mvar|ρ}}, <br/>at {{val|20|u=°C}} (Ω·m)
+! scope="col" data-sort-type="number" | Conductivity, {{mvar|σ}}, <br/>at {{val|20|u=°C}} (S/m)
+! scope="col" data-sort-type="number" | Temperature<br /> coefficient<ref group=lower-alpha>The numbers in this column increase or decrease the [[significand]] portion of the resistivity. For example, at {{convert|30|C|K|abbr=on}}, the resistivity of silver is {{val|1.65|e=-8}}. This is calculated as {{math|1=Δ''ρ'' = ''α'' Δ''T ρ''<sub>0</sub>}} where {{math|''ρ''<sub>0</sub>}} is the resistivity at {{val|20|u=°C}} (in this case) and {{mvar|α}} is the temperature coefficient.</ref> (K<sup>−1</sup>)
+! scope="col" class="unsortable" | Reference
+|-
+! scope="row" | [[Silver]]<ref group=lower-alpha>The conductivity of metallic silver is not significantly better than metallic copper for most practical purposes – the difference between the two can be easily compensated for by thickening the copper wire by only 3%. However silver is preferred for exposed electrical contact points because ''corroded'' silver is a tolerable conductor, but corroded copper is a fairly good insulator, like most corroded metals.</ref>
+| data-sort-value="0.0000000159"|{{val|1.59|e=-8}} || data-sort-value="6.30E7"|{{val|63.0|e=6}}|| data-sort-value="3.80E-3" |{{val|3.80|e=-3}}||<ref name="serway">{{cite book |author=Raymond A. Serway |title=Principles of Physics |edition=2nd |year=1998 |publisher=Saunders College Pub |location=Fort Worth, Texas; London |isbn=978-0-03-020457-9 |page=[https://archive.org/details/principlesofphys00serw/page/602 602] |url=https://archive.org/details/principlesofphys00serw/page/602 }}</ref><ref name="Griffiths">{{cite book|title=Introduction to Electrodynamics|author=David Griffiths|publisher=[[Prentice Hall]]|year=1999|isbn=978-0-13-805326-0|editor=Alison Reeves|edition=3rd|location=Upper Saddle River, New Jersey|page=[https://archive.org/details/introductiontoel00grif_0/page/286 286]|chapter=7&nbsp;Electrodynamics|oclc=40251748|author-link=David Griffiths (physicist)|orig-year=1981|chapter-url=https://archive.org/details/introductiontoel00grif_0|chapter-url-access=registration}}<!-- |access-date = 2006-01-29 --></ref>
+|-
+! scope="row" |[[Copper]]<ref group=lower-alpha>Copper is widely used in electrical equipment, building wiring, and telecommunication cables.</ref>
+| data-sort-value="0.0000000168"|{{val|1.68|e=-8}}||data-sort-value="5.96E7"|{{val|59.6|e=6}}|| data-sort-value="4.04E-3" |{{val|4.04|e=-3}}||<ref>{{cite journal |last1=Matula |first1=R.A. |s2cid=95005999 |title=Electrical resistivity of copper, gold, palladium, and silver |journal=Journal of Physical and Chemical Reference Data |date=1979 |volume=8 |issue=4 |page=1147 |doi=10.1063/1.555614 |url=https://srd.nist.gov/JPCRD/jpcrd155.pdf |bibcode=1979JPCRD...8.1147M}}</ref><ref name="Giancoli">{{cite book|title=Physics for Scientists and Engineers with Modern Physics|author=Douglas Giancoli|publisher=[[Prentice Hall]]|year=2009|isbn=978-0-13-149508-1|editor=Jocelyn Phillips|edition=4th|location=Upper Saddle River, New Jersey|page=658|chapter=25&nbsp;Electric Currents and Resistance|orig-year=1984}}<!--| access-date = 2013-03-04 --></ref>
+|-
+! scope="row" | [[Annealing (metallurgy)|Annealed]] [[copper]]<ref group=lower-alpha>Referred to as 100% IACS or ''International Annealed Copper Standard''. The unit for expressing the conductivity of nonmagnetic materials by testing using the [[eddy current]] method. Generally used for temper and alloy verification of aluminium.</ref>
+| data-sort-value="0.0000000172"|{{val|1.72|e=-8}} ||data-sort-value="5.80E7"| {{val|58.0|e=6}}|| data-sort-value="3.93E-3" |{{val|3.93|e=-3}}|| <ref>{{cite web |url=https://archive.org/details/copperwiretables31unituoft |title=Copper wire tables |publisher=United States National Bureau of Standards |via=Internet Archive - archive.org (archived 2001-03-10) |access-date=2014-02-03 |df=dmy-all}}</ref>
+|-

@@ -1,0 +1,94 @@
+# Scratch folder: every throw-away and temporary file
+/.hwtmp/
+
+# Design records: the working records stay private. The tables the build
+# reads are published in place, so the folder's contents are ignored and
+# each published table is listed again below (a rule for the whole folder
+# could not be reopened file by file).
+/design/*
+!/design/board-definition.csv
+!/design/build.json
+!/design/chosen-parts.csv
+!/design/constraints.csv
+!/design/drc-accepted.csv
+!/design/fab-capabilities.csv
+!/design/floorplan.csv
+!/design/impedance.csv
+!/design/module-nets.csv
+!/design/modules.csv
+!/design/ownership.csv
+!/design/parts.csv
+!/design/pins.csv
+!/design/rails.csv
+!/design/separate-nets.csv
+!/design/sim-models.csv
+!/design/stackup.csv
+!/design/calcs/
+# Simulation waveforms: large, and the scripts make them again; the results
+# tables and plots are published
+/design/calcs/sim_buck/**/wave_*.csv
+
+# Local word list for the publishing check: never committed
+design/.private-terms
+
+# AI assistant's local settings and the maintainer's own instructions
+.claude/settings.local.json
+CLAUDE.local.md
+
+# KiCad local state
+*.kicad_prl
+*.lck
+_autosave-*
+*-backups/
+fp-info-cache
+
+# Footprint and 3D model of a power socket no longer used: the schematic
+# script still writes them, nothing in the design reads them
+/hardware/blinky.pretty/DC-044D-2.5A-2.0-SMT.kicad_mod
+/hardware/blinky.3dshapes/DC-044D-2.5A-2.0-SMT.wrl
+
+# Generated rule-check reports and compiled files
+ERC.json
+DRC.json
+*.rpt
+__pycache__/
+*.pyc
+*.pyo
+
+# Grid router, when cloned into this folder
+/router/
+
+# Datasheets are published, credited in datasheets/README.md, except these,
+# which are kept locally only: the board maker's saved web pages, and the
+# documents of parts no longer in the design.
+datasheets/jlcpcb_*.txt
+datasheets/PY32F003F18P6TU*.pdf
+datasheets/PY32F003F18P6TU*.txt
+datasheets/WS2812B-B-W.pdf
+datasheets/WS2812B-B-W.txt
+datasheets/FNTC0805X104F4250FB.pdf
+datasheets/FNTC0805X104F4250FB.txt
+datasheets/FNR6045S100MT.pdf
+datasheets/FNR6045S100MT.txt
+datasheets/DC-044D-2.5A-2.0-SMT.pdf
+datasheets/DC-044D-2.5A-2.0-SMT.txt
+# Saved web pages and articles we may not redistribute: credited with their
+# addresses in datasheets/README.md, kept locally only. The Wikipedia
+# excerpts (CC BY-SA) are published with their credit.
+datasheets/advancedpcb_*.txt
+datasheets/smps-us_*.txt
+datasheets/smpspowersupply_*.txt
+datasheets/ti_scaa082a_*.txt
+datasheets/ti_sdya009c_*.txt
+# Makers' documents whose notices forbid redistribution: credited in
+# datasheets/README.md with the address to fetch them, kept locally only.
+# The AP64200 package outline (SO-8EP) is not among them and is published.
+datasheets/AP64200SP-13.pdf
+datasheets/AP64200SP-13.txt
+datasheets/AP64200SP-13_eval-guide.pdf
+datasheets/AP64200SP-13_eval-guide.txt
+datasheets/ti_sszt671_*.pdf
+datasheets/ti_sszt671_*.txt
+
+# macOS
+.DS_Store

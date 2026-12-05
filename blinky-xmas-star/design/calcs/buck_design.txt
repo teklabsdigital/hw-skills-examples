@@ -1,0 +1,91 @@
+AP64200 buck design check against DS43573 Rev. 2-2 (design/calcs/buck_design.py, BR-04-22)
+Inputs: +5V worst load 0.980 A (power_budget.py as it runs now, and its saved power_budget.txt since BR-05-06; sim_buck/sim_input.py's 'full' still says 0.977 A); +VIN 10.85 V (12 V -5 % less SS34), 12.0 V, 12.6 V (adaptor +5 %), 25.2 V (wrong 24 V adaptor +5 %, a fault case, DC-146)
+Fitted values against hardware/blinky.net and the existing scripts: agree
+  note: buck_parts.C_IN_NOM is 20 uF (two capacitors); the netlist has 6 x 10 uF (DC-169); buck_cin.py reads the netlist and is the one used here
+
+Datasheet example reproduced (p20 conditions, p21 results):
+  Eq. 17 R5 5.04 kOhm (p21: 5.04); Eq. 18 C5 5.41 nF (p21: 5.41); Eq. 19 terms 12.02 pF, 127.58 pF (p21: 12.02, 127.58); Eq. 20 C4 128.4 to 320.9 pF (p21: 128.4 to 320.9)
+  Eq. 17 constant from its own terms 2 pi RT / (gm VFB) = 4660 Ohm/A; printed 4.67e3 (used as printed)
+  first-order loop, reading A, on the example: fC 19.8 kHz, phase margin 90.9 deg, gain margin none (phase never reaches -180) (p22 publishes 14.5 kHz, 74.5 deg, -14.4 dB)
+  first-order loop, reading B, on the example: fC 9.8 kHz, phase margin 91.0 deg, gain margin none (phase never reaches -180) (p22 publishes 14.5 kHz, 74.5 deg, -14.4 dB)
+  => the published figures do not reproduce the maker's own loop response: reading A is 16.4 deg more optimistic in phase margin; the maker's model holds terms not published (He(S), SE, Fm of Figure 28)
+  Table 1 back-solved with Eq. 17 and the example's 30 uF effective COUT: 1.2 V 19.7 kHz, 1.5 V 20.1 kHz, 1.8 V 19.8 kHz, 2.5 V 19.9 kHz, 3.3 V 20.1 kHz, 5.0 V 20.0 kHz, 12.0 V 13.1 kHz
+  => Table 1's R5 values are Eq. 17 at fC about 20 kHz with 30 uF; the 5.0 V row: 20.0 kHz. The design point used below as the target: fC = 20 kHz
+
+(e) Feedback divider R202/R203 (R1/R2) and RT R201 (reprinted from buck_fb.py and buck_parts.py, sources there)
+  Eq. 6 (p14): VOUT 4.852 V min, 4.984 V nominal, 5.119 V max (VFB 0.792 to 0.808 V p6, 1 % resistors); limit 4.5 to 5.5 V (DS-773 buffer VCC min, DS-621 LED VDD max)
+  verdict: optimal (Table 1 5.0 V row R1 52.3k / R2 10k exactly; nominal -0.3 % from 5.0 V; room 0.35 V low, 0.38 V high)
+  Eq. 7 (p14): RT = 100000 / 500 kHz = 200 kOhm; fitted 200 kOhm 1 %; fSW 450 to 550 kHz (p6); verdict: optimal
+
+(a) Input capacitors: C201, C202, C210, C211, C212, C213, 6 x 10 uF CL31B106KBHNNNE, -10 % tolerance, DC bias from the maker's curve
+  C214 100nF CC0805KRX7R9BB104: 100 nF high-frequency capacitor at U201 VIN pin 2 (DC-272 (1), DC-274 (2)), not bulk: listed, not counted
+  The datasheet gives no input-ripple equation (section 13, p16); its figure is 'a ceramic capacitor of 20uF or greater is sufficient', read as effective (p19: 'use its worst case capacitance value')
+  +VIN 10.85 V: effective  27.5 uF at -10 %
+  +VIN 12.00 V: effective  25.1 uF at -10 %
+  +VIN 12.60 V: effective  23.9 uF at -10 %
+  +VIN 14.80 V: effective  20.0 uF at -10 %  (hot-plug peak, BR-03-13)
+  +VIN 25.20 V: effective  10.7 uF at -10 %  (fault case)
+  verdict at 12.6 V (adaptor maximum, as DC-169): meets the minimum by 3.87 uF (19 %); at the 25.2 V fault case 10.7 uF (accepted for that case, DC-146)
+  RMS current: the datasheet's rule 'RMS current rating greater than half of the maximum load current' (p16): 0.49 A at this board's 0.980 A, 1.00 A at the 2 A rating; I*sqrt(D(1-D)) = 0.49 A at 10.85 V (from memory, not verified), shared by 6 capacitors
+  the capacitors' RMS current rating is not published (parts.csv 'not published', DS-170): no verdict
+  context: placement, CN-013 own proxy 2.0 mm from VIN pin 2 (from DS-209 'as closely as possible'), held by C214 since DC-274; C201 next out on pin 2's +VIN copper
+
+(b) Output capacitors: C203, C204 (2 x 22 uF CL21A226MAQNNNE, 0805 X5R, +/-20 %) beside the converter; the whole +5V rail adds 51 x 100nF CC0805KRX7R9BB104, 1 x 10uF CL31B106KBHNNNE
+  DC bias x0.489 (CL21A226MAQNNNE) and x0.852 (CL31B106KBHNNNE) at 4.98 V, as sim_buck/cout.txt; 100 nF counted at nominal (no curve saved); temperature not counted (no curve saved)
+  C203 + C204 effective: 16.8 uF low (bias at 5.12 V, -20 %), 21.5 uF nominal, 26.4 uF high
+  whole +5V rail effective: 28.9 uF low, 35.1 uF nominal, 41.5 uF high (kept apart: at fSW only C203, C204 count; at the 10 to 40 kHz crossover the rail's capacitors all sit on the solid +5V plane, own reasoning)
+  Eq. 10 (p16), capacitive term with C203 + C204 low: 18.4 mV p-p at the largest dIL 1.11 A (25.2 V, 8 uH, 450 kHz); 13.9 mV at the adaptor's range; the ESR term is left out: ESR not published (DS-975)
+  the datasheet sets no ripple limit; against the rail's room 352 mV (Eq. 6 corners to 4.5 / 5.5 V): meets the limit by 334 mV (95 %)
+  Eq. 11 (p16): a 0 to 0.980 A step, L 12 uH, overshoot room 381 mV, undershoot room 352 mV, VIN 10.85 V: COUT > 6.1 uF
+  C203 + C204 low 16.8 uF: meets the minimum by 10.7 uF (177 %)
+  '2 x 22uF ... is sufficient' (p16), which the example takes as 'Effectively, COUT ~ 30uF' (p20): C203 + C204 nominal 21.5 uF is 72 % of it; the whole rail 35.1 uF nominal (28.9 uF low) is 117 %
+  verdict: acceptable: Eq. 10 and Eq. 11 met with wide margins; the ~30 uF basis is met by the whole rail, not by C203 + C204 alone (0805 X5R loses 51 % at 5 V; the maker's EVM uses 1210 X7R, eval guide p7)
+  option toward the basis: a third CL21A226MAQNNNE beside C203, C204: 32.3 uF near nominal; Eq. 17 fC with the rail falls to 13.1 kHz (from 17.1)
+
+(c) Inductor L201 SRP1038A-100M, 10 uH +/-20 %
+  Eq. 8 (p15) dIL: 0.583 A at 12 V, 10 uH, 500 kHz = 29.1 % of 2 A; 0.54 to 0.60 A over the adaptor's 10.85 to 12.6 V; 0.41 to 1.11 A over every corner (to the 25.2 V fault case)
+  Eq. 8 for the 30 % to 40 % window (p15) at 12 V, 500 kHz: L 9.71 uH (30 %), 8.33 uH (35 %, centre), 7.28 uH (40 %)
+  Eq. 9 (p15) peak: 1.53 A at 0.980 A load, 2.56 A at the 2 A rating; Isat 12 A (p1 table) against both and against the current limit max 4.5 A (p6): meets the minimum by 7.5 A (167 %)
+  DC rating: Irms 7.5 A against 135 % of 2 A = 2.70 A (p15): meets the minimum by 4.8 A (178 %)
+  DCR max 30 mOhm against 'less than 50mOhm' (p15): meets the limit by 20 mOhm (40 %); L 10 uH inside 3.3 to 22 uH (p15)
+  verdict: acceptable: 29.1 % of 2 A at 12 V is 0.9 points under the window, inside it from 12.6 V up; 10 uH is the datasheet's own Table 1 inductor for 5.0 V (p14), and p15 asks a larger inductance for light-load efficiency
+  option at the window's centre: 8.2 uH (SRP1038A-8R2M, p1 table: Isat 12.5 A, Irms 8 A, DCR 24 mOhm max): dIL 0.711 A = 35.5 % at 12 V; peak +0.06 A; Eq. 10 ripple x1.22; Eq. 11 COUT minimum x0.82; Eq. 17 and 18 unchanged (L is not in them)
+
+(d) Loop compensation: R204 = R5 14.0 kOhm 1 %, C206 = C5 5.6 nF X7R +/-10 %; C207 (C4) and C208 (C6) not fitted (Table 1: C4 OPEN, C6 OPEN)
+  Eq. 17 (p19) solved for fC with R5 14.0 kOhm: near_lo 16.8 uF -> 35.8 kHz; near_nom 21.5 uF -> 28.0 kHz; rail_lo 28.9 uF -> 20.8 kHz; rail_nom 35.1 uF -> 17.1 kHz; rail_hi 41.5 uF -> 14.5 kHz; nominal_44 44.0 uF -> 13.7 kHz
+  highest corner (C203 + C204 low, R5 +1 %, VOUT min): 37.2 kHz against 10 % of fSW min = 45 kHz (p18): meets the limit by 7.81 kHz (17 %)
+  R5 for the 20 kHz design point: near_nom 10.0 kOhm; rail_lo 13.5 kOhm; rail_nom 16.4 kOhm; rail_hi 19.3 kOhm
+  verdict: optimal: with the rail's capacitance fC 17.1 kHz (-14 % from 20 kHz; 14.5 to 20.8 kHz over tolerance); C203 + C204 alone 28.0 kHz; every corner under 45 kHz
+  Eq. 18 (p19) C5 = VOUT COUT / (IOUT R5) at each corner:
+    near_lo     16.8 uF:   3.0 nF at 2 A (the part's rating, the datasheet example's convention),   6.1 nF at 0.980 A (this board's full load)
+    near_nom    21.5 uF:   3.8 nF at 2 A (the part's rating, the datasheet example's convention),   7.8 nF at 0.980 A (this board's full load)
+    rail_nom    35.1 uF:   6.3 nF at 2 A (the part's rating, the datasheet example's convention),  12.8 nF at 0.980 A (this board's full load)
+    rail_hi     41.5 uF:   7.4 nF at 2 A (the part's rating, the datasheet example's convention),  15.1 nF at 0.980 A (this board's full load)
+    nominal_44  44.0 uF:   7.8 nF at 2 A (the part's rating, the datasheet example's convention),  16.0 nF at 0.980 A (this board's full load)
+    spread 3.0 to 16.0 nF; at no load Eq. 18 has no finite value (IOUT -> 0); fitted 5.6 nF +/-10 %
+  zero (Eq. 13) 2.03 kHz; output pole at 0.980 A with the rail 0.89 kHz: the zero sits x2.3 above the pole (Eq. 18 puts them together)
+  verdict: acceptable: 5.6 nF is Table 1's value and within 10 % of Eq. 18 at the 2 A rating (6.3 nF, the example's convention), but 56 % under Eq. 18 at this board's full load (12.8 nF); phase margin is not set by it at first order (below)
+  Eq. 19 (p19) C6: the 1/(pi fSW R5) term 41 to 51 pF; the RC COUT / R5 term needs the ESR (not published); C6 optional, 'may be omitted' (p19); not fitted
+  Eq. 20 (p19) C4: 16 to 105 pF over the fC corners; optional (p19); not fitted
+  Phase and gain margin, first order from the published figures (gm 0.15 mS, RT 0.089 V/A, p19; Eq. 12, 13; the single-order stage of p17); ESR 0 (not published):
+    reading A: phase margin 81.1 to 93.1 deg; fC 14.4 to 36.4 kHz; worst at rail_hi, 0.000 A, C5 5.04 nF; gain margin: none found (phase never reaches -180 deg)
+    reading B: phase margin 83.5 to 92.3 deg; fC 20.0 to 51.4 kHz; worst at rail_hi, 0.000 A, C5 5.04 nF; gain margin: none found (phase never reaches -180 deg)
+    C5 option 12 nF (Eq. 18 at full load, E12): zero 0.95 kHz; first-order phase margin at full load 89.2 deg against 85.1 deg with 5.6 nF; fC unchanged (R5 sets it)
+  verdict: no verdict: first order gives at least 81.1 deg (> 45 deg), but the same model gives 90.9 deg on the datasheet's own example, where the maker publishes 74.5 deg and -14.4 dB (p22); the terms that make the difference are not published. First order less the 16.4 deg gap: 64.7 deg (an estimate, not a result)
+  Eq. 12 as printed (p18) has gm*R5 over (R1+R2) where Eq. 17 (p19) needs gm*R2/(R1+R2): a datasheet inconsistency (WR-22); both readings are run above
+    reading B against the 45 kHz limit: highest fC 29.8 kHz with the rail's capacitance (under), 51.4 kHz with C203 + C204 alone at their low corner (OVER)
+
+One-page sheet rows (item | equation and page | required | fitted, effective | margin | verdict):
+SHEET | Feedback divider R202/R203 | Eq. 6, p14; Table 1 | 5.0 V; rail 4.5 to 5.5 V | 4.852 to 5.119 V | 0.35 V low, 0.38 V high | optimal
+SHEET | RT R201 | Eq. 7, p14; p6 | 200 kOhm for 500 kHz | 200 kOhm (450 to 550 kHz) | 0 % | optimal
+SHEET | Input caps C201, C202, C210 to C213 | p16 (no equation) | >= 20 uF effective | 23.9 uF at 12.6 V, -10 % | +3.9 uF | meets the minimum by 3.87 uF (19 %)
+SHEET | Input caps, RMS current | p16 rule | rating > 0.49 A (half of 0.980 A) | rating not published | - | no verdict
+SHEET | Output caps C203, C204 (+ rail) | Eq. 10, Eq. 11, p16; p20 | Eq. 11 > 6.1 uF; ~30 uF basis | 21.5 uF near (16.8 low); 35.1 uF rail | Eq. 11 x2.8; ripple 18 mV of 352 mV | acceptable
+SHEET | Inductor L201, ripple | Eq. 8, p15 | dIL 30 to 40 % of 2 A (L 7.3 to 9.7 uH) | 10 uH: 29.1 % at 12 V | 0.9 points under | acceptable
+SHEET | Inductor L201, current and DCR | Eq. 9, p15; p6 | Isat > 4.5 A limit; Irms > 2.7 A; DCR < 50 mOhm | 12 A; 7.5 A; 30 mOhm max | x2.7; x2.8; 20 mOhm | meets the minimum
+SHEET | R5 R204, crossover fC | Eq. 17, p19; p18 | fC < 45 kHz; design point 20 kHz | 14.0 kOhm: fC 17.1 kHz (14.5 to 37.2) | 7.8 kHz under the limit | optimal
+SHEET | C5 C206 | Eq. 18, p19; Table 1 | 12.8 nF at 0.980 A (6.3 nF at 2 A) | 5.6 nF +/-10 % | 56 % under at 0.980 A | acceptable
+SHEET | C4 C207, C6 C208 | Eq. 19, 20, p19 | optional ('may be omitted') | not fitted (Table 1: OPEN) | - | as the datasheet allows
+SHEET | Phase margin, gain margin | Eq. 12, 13, p18; p22 | > 45 deg; < -10 dB | first order >= 81 deg; no gain margin found | not published terms | no verdict
+left out: capacitor temperature change and ageing (no curves saved); 100 nF DC bias; ESR of every capacitor (not published); inductance fall with current (graph not read); FSS +/-6 % jitter (p12); He(S), SE, Fm (no published values)
+result: no item is not met

@@ -1,0 +1,23 @@
+R601 10 k, R602 10 k, C601 2.2 uF (1.98 to 2.42 uF with tolerance, DC-bias loss not counted); +3V3 3.099 to 3.515 V (design/calcs/ldo_3v3.py)
+press time constant R602 x C601, lowest corner             19.6 ms  limit >= bounce 10 ms (DC-158)  inside
+release time constant (R601 + R602) x C601, lowest corner  39.2 ms  limit >= bounce 10 ms (DC-158)  inside
+closures shorter than this are filtered out                23.60 ms  limit >= bounce 10 ms (DC-158)  inside
+press seen after (BTN down to 0.3 VDD)                     23.60 to 29.43 ms  limit <= 50 ms (own)  inside
+a deliberate tap is still seen (press seen within the tap) 29.43 ms  limit <= tap 60 ms (own)  inside
+release seen after (BTN up to 0.7 VDD)                     47.20 to 58.86 ms  limit <= 100 ms (own)  inside
+  largest DC-bias loss of C601 that keeps the press time constant at 10 ms: 49 % (not known; DC-118)
+  slope at the threshold: press 43 V/s, release 22 V/s; the 200 mV typical hysteresis (DS-1233) spans 4.6 ms of the faster edge
+BTN released, lowest level                                 2.883 V  limit >= VIH 2.460 V  inside
+  margin 0.422 V
+BTN pressed, highest level                                 0.107 V  limit <= VIL 0.930 V  inside
+  margin 0.823 V
+contact current, peak at press                             0.71 mA  limit <= 50 mA (DS-1024)  inside
+  steady while held 0.36 mA; contact voltage 3.51 V against 12 V DC (DS-1024)
+  D601 leakage 100 nA x R601: 1.01 mV off the released node (IRM, Table 6 p4)
+D601 stand-off against the button node                     3.515 V  limit <= VRWM 5.0 V  inside
+  margin to VBR min 5.8 V: 2.29 V (AN5612 3.1.2 asks for a good margin on VBR)
+BTN after a whole strike's charge lands in C601            4.12 V  limit <= VDD + 4.0 V = 7.10 V (DS-1187)  inside
+  current toward the pin at the 11 V clamp, through R602: 0.76 mA, which C601 takes; FT pins have no positive injection path (DS-1194, DS-1274)
+terms left out: input hysteresis (200 mV typical only, DS-1233; not counted in the thresholds); C601 insulation resistance (not read; far above the 10 kOhm paths); C601 capacitance lost under DC bias (not known; the largest loss allowed is printed); the bounce time of the TS-1187A (not published; DC-158's 10 ms used)
+check: all inside
+(exit 0)

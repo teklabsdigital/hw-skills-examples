@@ -1,0 +1,5 @@
+Designator,Value,Footprint,Reason
+C101,bulk not fitted,CP_Elec_6.3x7.7,not fitted (parts.csv)
+C207,"not fitted, FB",C_0805_2012Metric,not fitted (parts.csv)
+C208,"not fitted, COMP",C_0805_2012Metric,not fitted (parts.csv)
+R206,EN low not fitted,R_0805_2012Metric,not fitted (parts.csv)

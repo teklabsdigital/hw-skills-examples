@@ -1,0 +1,6 @@
+net_a,net_b,link_part,reason
+VIN_JACK,VIN_FUSED,F101,"the fuse is the only path from the jack centre pin, so a short on the board, a TVS that fails short (DS-895) or a fired 5 V guard all pass through it (QC-08, DC-063)"
+VIN_FUSED,+VIN,D101,"the reverse diode is the only path, so a centre-negative adaptor is blocked before the TVS and the buck (QC-08, DC-063)"
++VIN,+5V,,"only the buck U201 and L201 join them; a part across them would put 12 to 24 V on the 5 V loads (SK6805MICRO-J limit 5.5 V, DS-614)"
++5V,+3V3,,"only U401 joins them (DC-090); the microcontroller takes no pin above its supply plus 0.3 V (DS-283, DC-092)"
+LED_DATA,LED_DIN,,"only the buffer U701 joins them; a 3.3 V drive misses the LED input-high threshold (DC-106)"

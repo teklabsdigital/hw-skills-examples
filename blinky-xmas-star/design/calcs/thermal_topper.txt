@@ -1,0 +1,13 @@
+25 % cap               at 25 C: star 1.34 W, stem 0.21 W; star 35 to 43 C, stem 31 to 39 C
+25 % cap               at 40 C: star 1.34 W, stem 0.21 W; star 50 to 58 C, stem 46 to 54 C
+full white (cap lost)  at 25 C: star 4.97 W, stem 0.64 W; star 61 to 93 C, stem 45 to 76 C
+full white (cap lost)  at 40 C: star 4.97 W, stem 0.64 W; star 76 to 108 C, stem 60 to 91 C
+
+star at the 25 % cap, 40 C, hottest corner                             58 C  limit <= 55 C (DC-145 running ceiling)  OUTSIDE
+stem at the 25 % cap, 40 C, hottest corner (no nuisance trip of TH201) 54 C  limit < 58 C (lowest trip with drift, DC-152)  inside
+full white, 40 C, the corner with the star hottest against the stem: star 105 C, stem 75 C (h 10, fin 0.8, stem 2700 mm2, neck 20 mm, cover 0.5)
+full white, 40 C: corners with the star over 80 C and TH201 on the stem below 74 C 22 of 48  limit 0 (the guard must trip before the LEDs pass Topt, DC-132)  OUTSIDE
+TH201 on the star instead: it reads the star, and its highest trip 74 C is below Topt 80 C, so it trips before the LEDs pass Topt at every corner (full white at 40 C: 48 of 48 corners reach 74 C and trip; the rest stay below it); at the cap, 40 C: no nuisance trip at any corner: NO, margin -0 C to the lowest trip
+TH201 on the star: star at the cap below the lowest trip, 40 C, hottest corner 58 C  limit < 58 C (DC-152)  OUTSIDE
+terms left out: the hot spot beside U201 and D101 (the stem is one node here); light leaving the LEDs (counted as heat, cautious); the tree's branches and the ceiling near the top of the tree; air moving in the room
+check: FAIL star at the 25 % cap, 40 C, hottest corner, full white, 40 C: corners with the star over 80 C and TH201 on the stem below 74 C, TH201 on the star: star at the cap below the lowest trip, 40 C, hottest corner

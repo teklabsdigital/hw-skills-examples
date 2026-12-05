@@ -1,0 +1,15 @@
++3V3 load: 8.0 mA (microcontroller 6.3 typical + 1.0 own allowance, pulls 0.7)  limit 250 mA
+HT7333-A dissipation at +5V high and full +3V3 load: 15 mW (Power Consumption 500 mW, DS-534)
+
+state                              +5V typ   +5V max +VIN at 10.8 V +VIN at 24 V
+off (SW601 off, adaptor in)              0         0       62 uA      136 uA
+dark, microcontroller running         35 mA      35 mA        18 mA         9 mA
+night, at the 25 % cap               222 mA     271 mA       139 mA        67 mA
+full white (no cap)                  785 mA     980 mA       495 mA       232 mA
+
++5V worst 980 mA against the buck's minimum peak current limit 2.5 A (DS-116): 39 %
++VIN worst 495 mA against the polyfuse hold current at 40 C 0.66 A (DS-836): 75 %
+SS34 loss at that current: under 0.27 W (0.55 V maximum at 3 A, DS-876)
+Left out: LED static current maximum (none published); microcontroller peripheral currents (own 2.09 mA over the 4.10 mA IDD(Run) max at 85 C, DS-1213); inductor ripple in the peak current (ST5, SC-12); adaptor output range (TC-027)
+all rails inside their source's rating
+(exit 0)

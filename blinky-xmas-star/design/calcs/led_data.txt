@@ -1,0 +1,17 @@
+buffer input high: microcontroller VOH at +3V3 min           2.649 V  limit >= VIH 2.0 V (DS-778)  inside
+  margin 0.649 V; R701 draws 0.35 mA from the pin when high
+buffer input low: microcontroller VOL                        0.450 V  limit <= VIL 0.8 V (DS-779)  inside
+A held by R701 while the pin floats in reset (leakage x R)   0.117 V  limit <= VIL 0.8 V (DS-779)  inside
+  margin 0.683 V
+A at most +3V3 max                                           3.515 V  limit <= VI max 5.5 V (DS-774)  inside
+first LED DIN high: buffer VOH (VCC 4.5 V figure)            4.40 V  limit >= 0.65 VDD = 3.33 V at +5V max (DS-622)  inside
+  margin 1.07 V
+first LED DIN low: buffer VOL                                0.10 V  limit <= 0.3 VDD = 1.46 V at +5V min (DS-623)  inside
+DIN edge 10 to 90 % through R702 (2.2 R C)                   17.0 ns  limit <= 10 % of T0H min = 25 ns (own, DS-629)  inside
+Y current into a shorted DIN through R702                    10.1 mA  limit <= IO 25 mA (DS-766)  inside
+U701 dissipation, dynamic (DS-796) + shorted DIN + dICC      23.6 mW  limit <= 50 % of Ptot 250 mW = 125 mW (DS-770, DC-057)  inside
+  dynamic part 0.68 mW at 1.0 MHz, CPD 11 pF typical, CL 15 pF (own)
+buffer delay 8.5 ns max (DS-790) against T0H min 250 ns: 3.4 %
+terms left out: LED DIN input capacitance (own 15 pF, DS-644); track length to the first LED (board stage); VOH at VCC above 4.5 V (the datasheet gives 4.5 V only; the 4.5 V figure is used); microcontroller output edge time (fast against 20 ns/V; not in a table read here); CPD maximum (typical only, DS-795)
+check: all inside
+(exit 0)

@@ -1,0 +1,19 @@
+load: +VIN worst 495 mA at full white from 10.85 V (design/calcs/power_budget.py)
+F101 hold current at 40 C against the load (A)                     0.66 A  limit > 0.495            inside
+    load is 75 % of the hold current at 40 C
+F101 V max against the 24 V adaptor +5 % (V), 80 % derating        25.2 V  limit <= 26.4            inside
+    F101 trips at 1.50 A (20 C); a 1 A adaptor's own limit may act first on a short (adaptor not read, TC-027)
+D101 reverse voltage, a reversed 24 V adaptor +5 % (V)             25.2 V  limit <= 32.0            inside
+D101 surge current, the TVS at its rated Ipp (A)                   10.3 A  limit < 80               inside
+    +VIN low end: 10.85 V (12 V adaptor -5 % less the SS34 0.55 V)
+D102 VBR min at 0 C against the 24 V adaptor +5 % (V)                26 V  limit > 25.20            inside
+D102 stand-off VR against the 24 V adaptor +5 % (V)                25.2 V  limit <= 24.0            ABOVE VR: leakage below 1 mA (IT at VBR min), listed, not failed
+    a 12 V adaptor +5 % is 12.6 V, 53 % of VR
+D102 clamp at rated Ipp against AP64200 VIN abs max DC (V)         38.9 V  limit < 42.0             inside
+    margin 3.1 V to 42.0 V DC, 6.1 V to 45.0 V for 400 ms
+C201, C202 voltage at the TVS clamp (V), 80 % derating             38.9 V  limit <= 40.0            inside
+J101 voltage rating against the 24 V adaptor +5 % (V)              25.2 V  limit <= 24.0            ABOVE DC-057's 80 % (the survive case only; listed for a decision)
+J101 voltage and current at a 12 V adaptor +5 % (V)                12.6 V  limit <= 24.0            inside
+terms left out: adaptor output range and short-circuit current (TC-027, not read); surge energy and waveform at the jack (not specified; the clamp is taken at the TVS's rated Ipp); cable inductance at hot-plug (input filter damping, DS-206, C101 not fitted)
+result: all checks inside their limits
+(exit 0)

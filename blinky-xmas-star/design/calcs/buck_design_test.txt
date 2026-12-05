@@ -1,0 +1,23 @@
+test_dcbias (__main__.Example.test_dcbias) ... ok
+test_eq17 (__main__.Example.test_eq17) ... ok
+test_eq18 (__main__.Example.test_eq18) ... ok
+test_eq19 (__main__.Example.test_eq19) ... ok
+test_eq20 (__main__.Example.test_eq20) ... ok
+test_eq8_inverse (__main__.Example.test_eq8_inverse) ... ok
+test_table1_design_point (__main__.Example.test_table1_design_point) ... ok
+test_deterministic (__main__.Pinned.test_deterministic) ... ok
+test_sheet_rows_and_exit (__main__.Pinned.test_sheet_rows_and_exit) ... ok
+test_inputs_agree_now (__main__.PlantedFaults.test_inputs_agree_now) ... ok
+test_inputs_not_fitted_part_fitted (__main__.PlantedFaults.test_inputs_not_fitted_part_fitted) ... ok
+test_inputs_script_changed (__main__.PlantedFaults.test_inputs_script_changed) ... ok
+test_inputs_value_changed (__main__.PlantedFaults.test_inputs_value_changed) ... ok
+test_max_fails (__main__.PlantedFaults.test_max_fails) ... ok
+test_min_fails (__main__.PlantedFaults.test_min_fails) ... ok
+test_phase_margin_can_fail (__main__.PlantedFaults.test_phase_margin_can_fail) ... ok
+test_phase_margin_example (__main__.PlantedFaults.test_phase_margin_example) ... ok
+test_target (__main__.PlantedFaults.test_target) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.865s
+
+OK

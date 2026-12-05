@@ -1,0 +1,695 @@
+
+===== page 1 =====
+ACMA-mandated Electromagnetic
+Compatibility (EMC) standards
+FEBRUARY 2020
+===== page 2 =====
+Canberra
+Red Building
+Benjamin Offices
+Chan Street
+Belconnen ACT
+PO Box 78
+Belconnen ACT 2616
+T +61 2 6219 5555
+F +61 2 6219 5353
+Melbourne
+Level 32
+Melbourne Central Tower
+360 Elizabeth Street
+Melbourne VIC
+PO Box 13112
+Law Courts
+Melbourne VIC 8010
+T +61 3 9963 6800
+F +61 3 9963 6899
+Sydney
+Level 5
+The Bay Centre
+65 Pirrama Road
+Pyrmont NSW
+PO Box Q500
+Queen Victoria Building
+NSW 1230
+T +61 2 9334 7700 or 1800 226 667
+F +61 2 9334 7799
+Copyright notice
+https://creativecommons.org/licenses/by/4.0/
+With the exception of coats of arms, logos, emblems, images, other third-party material or devices protected by a trademark, this
+content is made available under the terms of the Creative Commons Attribution 4.0 International (CC BY 4.0) licence.
+We request attribution as © Commonwealth of Australia (Australian Communications and Media Authority) 2020.
+All other rights are reserved.
+The Australian Communications and Media Authority has undertaken reasonable enquiries to identify material owned by third parties
+and secure permission for its reproduction. Permission may need to be obtained from third parties to re-use their material.
+Written enquiries may be sent to:
+Manager, Editorial Services
+PO Box 13112
+Law Courts
+Melbourne VIC 8010
+Email: info@acma.gov.au
+acma | ii
+===== page 3 =====
+Overview
+The Australian Communications and Media Authority (ACMA) incorporates the listed
+standard(s) as mandatory standards under section 162 of the Radiocommunications
+Act 1992 as part of the ACMA's Electromagnetic Compatibility (EMC) Regulatory
+Arrangement.
+Suppliers must select an appropriate standard in column 2 of Part 2 of the table below
+as an applicable standard for a device. If none of the standards listed in Part 2 apply to
+a device then a generic standard from column 2 of Part 1 becomes the applicable
+standard for that device. The ACMA only mandates performance requirements in
+relation to emissions therefore compliance to standards within this list is only required
+to the extent that matters within the standard that relate to interference to:
+> radiocommunications
+> any uses or functions of devices.
+For any corrections or additions, please email info@acma.gov.au.
+Before you start
+> The expiry date of a standard refers to the date the ACMA no longer recognises
+the standard as an applicable standard for a device. With Standards Australia, the
+expiry date of these standards occurs two years after the replacement standard is
+published. For example, when an existing standard is superseded by a newer
+version, in addition to the newer version, the existing standard will continue to be
+recognised as an applicable standard for a further two years after the publication
+date of the newer standard. After two years, however, only the newer version of the
+standard is recognised. Suppliers should refer to Standards Australia website for
+relevant publication dates. For EN, IEC and CISPR standards, unless stated
+otherwise, the expiry date of a standard is taken to be the expiry date published in
+the Official Journal of the European Union (OJEU).
+> The applicable standard listed in column 2 is modified by any relevant notes listed
+in column 10 of the table.
+> In this version of the table, some original columns have been removed as the
+information was not pertinent. Original column numbers have been retained to align
+the table with the Radiocommunications (Electromagnetic Compatibility) Standard
+2008.
+> For any standard listed with an AC, the ACMA will accept the test report with or
+without the AC as these are editorial changes.
+> Where a standard specifies immunity, harmonics and flicker, these tests are not
+required by the ACMA.
+acma | 1
+===== page 4 =====
+Please note: The fourth and fifth columns of the tables have been labelled ‘7’ and ‘10’ respectively. Originally there were 10 columns, however streamlining of the tables has
+reduced the overall number of columns, and it has been necessary to retain some of the original numbering as they are specifically referenced in legislation.
+Part 1: Generic standards
+1 2 3 7 10
+Item No. Applicable standard Full title of standard Brief description of equipment type Remarks
+AS/NZS 61000.6.3
+Equipment intended for use in a
+Electromagnetic compatibility (EMC)—Part
+residential, commercial, or light-
+EN 61000-6-3
+6.3: Generic standards—Emission
+Harmonics and flicker
+G1
+industrial environment that is not
+standard for residential, commercial and
+not required
+covered by one of the product family
+light-industrial environments
+standards
+IEC 61000-6-3
+AS/NZS 61000.6.4
+All equipment intended for use in an
+Electromagnetic compatibility (EMC)—Part
+industrial environment that is not
+Harmonics and flicker
+G2
+EN 61000-6-4
+6.4: Generic standards—Emission
+covered by one of the product family
+not required
+standard for industrial environments
+standards
+IEC 61000-6-4
+2 | acma
+===== page 5 =====
+Part 2: Product family and equipment standards
+1 2 3 7 Serial Applicable standard Title of standard Brief description of equipment to which
+standard should apply Cabled networks for television signals
+Cable networks for television signals,
+and interactive services—Part 2:
+1 EN 50083-2
+sound signals and interactive
+Electromagnetic Compatibility for
+services
+Equipment
+Cabled distribution systems for television
+and sound signals—Part 2:
+Cabled distribution systems for
+2 IEC 60728-2
+Electromagnetic Compatibility for
+television and sound signals
+Equipment
+AS CISPR 11
+Industrial scientific and medical (ISM)
+radio-frequency equipment—
+Industrial scientific and medical (ISM)
+3
+Electromagnetic disturbance
+radio-frequency equipment
+characteristics—Limits and methods of
+CISPR 11
+measurement
+EN 55011
+AS/NZS CISPR 12 Vehicles, boats and internal combustion
+engine-driven devices—Radio disturbance
+characteristics—Limits and methods of
+measurement for the protection of
+Land-based vehicles (including electric
+4
+EN 55012
+receivers except those installed in the
+vehicle/boat/device itself or in adjacent
+powered vehicles), boats and devices
+with internal combustion engines
+vehicles/boats/devices
+CISPR 12
+acma | 3
+10
+Remarks
+The 900 ISM band for
+Australia is 915–928
+MHz, not 902–928 MHz
+as shown in the
+standard. 900 MHz ISM
+devices operating
+outside 915–928 MHz
+cannot be used in
+Australia
+===== page 6 =====
+Part 2: Product family and equipment standards
+1 2 3 7 10
+Serial Applicable standard Title of standard Brief description of equipment to which
+standard should apply Remarks
+AS/NZS CISPR 14.1
+AS CISPR 14.1
+Household appliances, power tools,
+Electromagnetic Compatibility—
+battery-operated tools, electric and
+Requirements for household appliances,
+5
+electronic toys, heating appliances,
+EN 55014-1
+electric tools and similar apparatus—
+kitchen machines, motor-operated
+Part 1: Emissions
+appliances
+CISPR 14-1
+AS/NZS CISPR 15
+AS CISPR 15
+Limits and methods of measurement of
+Lighting equipment, lighting
+Testing above 30MHz
+6
+radio disturbance characteristics of
+accessories such as ballasts,
+mandatory
+electrical lighting and similar equipment
+transformers, dimmers
+EN 55015
+CISPR 15
+4 | acma
+===== page 7 =====
+Part 2: Product family and equipment standards
+1 2 3 7 Serial Applicable standard Title of standard Brief description of equipment to which
+standard should apply AS/NZS CISPR 32
+Information technology equipment,
+modems, fax machines, BPL modems
+EN 55032
+Sound and television broadcast
+receivers, set top boxes, radio
+Electromagnetic compatibility of
+receivers, satellite receivers, analog
+7
+multimedia equipment—Emission
+and digital, DVD players, video
+requirements
+recorders, CD players, audio
+amplifiers, surround sound equipment
+CISPR 32
+Multimedia equipment intended
+primarily for professional use
+EN 60974-10 Arc welding equipment—Part 10:
+8
+Electromagnetic compatibility (EMC)
+Arc welding equipment
+requirements
+IEC 60974-10
+Specification for signalling on low-voltage
+electrical installations in the frequency
+Signalling on low-voltage electrical
+9 EN 50065-1
+range 3 kHz to 148.5 kHz. General
+installations
+requirements, frequency bands and
+electromagnetic disturbances
+acma | 5
+10
+Remarks
+AS/NZS CISPR 32
+replaces AS/NZS CISPR
+13 and AS/NZS CISPR
+22
+EN55032 replaces
+EN55013 EN55022 and
+EN55103-1
+CISPR 32 replaces
+CISPR 13 and CISPR
+22
+===== page 8 =====
+Part 2: Product family and equipment standards
+1 2 3 7 10
+Serial Applicable standard Title of standard Brief description of equipment to which
+standard should apply Remarks
+Electromagnetic compatibility (EMC)—
+Part 3: Limits—Section 8: Signalling on
+Signalling on low-voltage electrical
+10 IEC 61000-3-8
+low-voltage electrical installations—
+installations
+Emission levels, frequency bands and
+electromagnetic disturbance levels
+AS 62040.2
+Uninterruptible power systems (UPS)—
+11
+EN 62040-2
+Part 2: Electromagnetic compatibility
+Uninterruptible power systems (UPS) Immunity, harmonics
+and flicker not required
+(EMC) requirements
+IEC 62040-2
+12 EN 50148 Electronic taximeters Electronic taximeters
+13
+Measuring relays and protection
+Measuring relays and protection
+EN60255-26
+equipment—Part 26: Electromagnetic
+equipment
+compatibility requirements
+Electromagnetic compatibility. Electrical
+Electrical apparatus for the detection
+apparatus for the detection and
+14 EN 50270
+and measurement of combustible
+measurement of combustible gases,
+gases, toxic gases or oxygen
+toxic gases or oxygen
+6 | acma
+===== page 9 =====
+Part 2: Product family and equipment standards
+1 2 3 7 Serial Applicable standard Title of standard Brief description of equipment to which
+standard should apply EN 60204-31
+Safety of machinery—Electrical equipment
+Sewing machines designed specifically
+of machines—Part 31: Particular safety
+15
+for professional use in the sewing
+and EMC requirements for sewing
+industry
+machines, units and systems
+IEC 60204-31
+Low-voltage switchgear and control gear
+Low-voltage switch gear and control
+EN 61439-1
+assemblies—Part 1: Type-tested and
+gear assemblies
+16
+partially type-tested assemblies
+IEC 61439-1 Low-voltage switchgear and control gear
+assemblies—Part 1: General rules
+EN 60669-2-1 Switches for household and similar fixed
+Electronic switches for household and
+17
+electrical installations—Part 2-1: Particular
+similar use
+requirements—Electronic switches
+IEC 60669-2-1
+EN 60669-2-2 Switches for household and similar fixed
+Electromagnetic remote-control
+electrical installations—Part 2-2: Particular
+18
+switches (RCS) for household and
+requirements—Electromagnetic remote-
+similar use
+IEC 60669-2-2
+control switches (RCS)
+EN 60669-2-3 Switches for household and similar fixed
+19
+electrical installations—Part 2-3: Particular
+Time-delay switches (TDS) for
+household and similar use
+IEC 60669-2-3
+requirements—Time-delay switches (TDS)
+acma | 7
+10
+Remarks
+===== page 10 =====
+Part 2: Product family and equipment standards
+1 2 3 7 10
+Serial Applicable standard Title of standard Brief description of equipment to which
+standard should apply Remarks
+EN 62053-22 Electricity metering equipment (AC)—
+20
+Particular requirements—Part 22: Static
+meters for active energy (classes 0,2 S
+Static meters for active energy
+(classes 0,2 S and 0,5 S)
+IEC 62053-22
+and 0,5 S)
+EN 60730-1 Automatic electrical controls for
+Automatic electrical controls for
+21
+household and similar use—Part 1:
+household and similar use
+General requirements
+IEC 60730-1
+EN 60730-2-5 Automatic electrical controls for household
+and similar use—Part 2-5: Particular
+Automatic electrical burner control
+22
+requirements for automatic electrical
+systems for household and similar use
+IEC 60730-2-5
+burner control systems
+EN 60730-2-6 Automatic electrical controls for household
+and similar use—Part 2-6: Particular
+Automatic electrical pressure sensing
+23
+requirements for automatic electrical
+controls for household and similar use
+pressure sensing controls including
+IEC 60730-2-6
+mechanical requirements
+24
+EN 60730-2-7 Automatic electrical controls for household
+Timers and time switches for
+and similar use. Part 2: Particular
+household and similar use
+requirements for timers and time switches
+IEC 60730-2-7
+8 | acma
+===== page 11 =====
+Part 2: Product family and equipment standards
+1 2 3 7 10
+Serial Applicable standard Title of standard Brief description of equipment to which
+standard should apply Remarks
+EN 60730-2-8 Automatic electrical controls for
+household and similar use—Part 2-8:
+Electrically operated water valves for
+25
+Particular requirements for electrically
+household and similar use
+operated water valves, including
+IEC 60730-2-8
+mechanical requirements
+EN 60730-2-9 Automatic electrical controls for
+household and similar use—Part 2-9:
+Temperature sensing controls for
+26
+Particular requirements for temperature
+household and similar use
+IEC 60730-2-9
+sensing controls
+EN 60730-2-11 Automatic electrical controls for household
+27
+and similar use—Part 2-11: Particular
+Energy regulators for household and
+similar use
+IEC 60730-2-11
+requirements for energy regulators
+EN 60730-2-13 Automatic electrical controls for household
+28
+and similar use—Part 2-13: Particular
+Humidity sensing controls for
+household and similar use
+IEC 60730-2-13
+requirements for humidity sensing controls
+EN 60730-2-14 Automatic electrical controls for
+household and similar use—Part 2-14:
+Electric actuators for household and
+29
+Particular requirements for electric
+similar use
+IEC 60730-2-14
+actuators
+IEC 60730-2-15 Automatic electrical controls for household
+Automatic electrical water and air flow
+and similar use—Part 2: Particular
+30
+sensing controls for household and
+requirements for automatic electrical water
+similar use
+EN 60730-2-15
+and air flow sensing controls
+acma | 9
+===== page 12 =====
+Part 2: Product family and equipment standards
+1 2 3 7 Serial Applicable standard Title of standard Brief description of equipment to which
+standard should apply EN 60870-2-1 Telecontrol equipment and systems—
+31
+Part 2: Operating conditions—Section 1:
+Power supply and electromagnetic
+Telecontrol equipment and systems
+IEC 60870-2-1
+compatibility
+EN 60945 Maritime navigation and radio-
+communication equipment and systems—
+Maritime navigation and radio-
+32
+General requirements—Methods of testing
+communication equipment and systems
+IEC 60945
+and required test results
+33 EN 60947-1 Low-voltage switch gear and control
+gear—Part 1: General rules
+Low voltage switch gear and control
+gear
+EN 60947-2
+34
+Low-voltage switchgear and control
+gear—Part 2: Circuit-breakers Circuit breakers
+IEC 60947-2
+EN 60947-3 Low-voltage switch gear and control
+Switches, disconnectors, switch-
+35
+gear—Part 3: Switches, disconnectors,
+switch-disconnectors and fuse-
+disconnectors and fuse-combination
+units
+IEC 60947-3
+combination units
+10 | acma
+10
+Remarks
+===== page 13 =====
+Part 2: Product family and equipment standards
+1 2 3 7 Serial Applicable standard Title of standard Brief description of equipment to which
+standard should apply EN 60947-4-1 Low-voltage switch gear and control
+Contactors and motor-starters—
+gear—Part 4-1: Contactors and motor-
+36
+Electro-mechanical contractors and
+starters—Electromechanical contactors
+motor-starters
+IEC 60947-4-1
+and motor-starters
+EN 60947-4-2 Low-voltage switch gear and control
+Contactors and motor-starters—AC
+37
+gear—Part 4-2: Contactors and motor-
+starters—AC semiconductor motor
+semiconductor motor controllers and
+starters
+IEC 60947-4-2
+controllers and starters
+EN 60947-4-3 Low-voltage switch gear and control
+gear—Part 4-3: Contactors and motor-
+Contactors and motor-starters—AC
+38
+semiconductor controllers and
+starters—AC semiconductor controllers
+contactors for non-motor loads
+IEC 60947-4-3
+and contactors for non-motor loads
+EN 60947-5-1 Low-voltage switch gear and control
+Control circuit devices and switching
+gear—Part 5-1: Control circuit devices
+39
+elements—Electro-mechanical control
+and switching elements—
+circuit devices
+Electromechanical control circuit devices
+IEC 60947-5-1
+acma | 11
+10
+Remarks
+===== page 14 =====
+Part 2: Product family and equipment standards
+1 2 3 7 Serial Applicable standard Title of standard Brief description of equipment to which
+standard should apply EN 60947-5-2 Low-voltage switch gear and control
+gear—Part 5-2: Control circuit devices
+Control circuit devices and switching
+40
+and switching elements—Proximity
+elements—Proximity switches
+switches
+IEC 60947-5-2
+EN 60947-5-3 Low-voltage switch gear and control
+gear—Part 5-3: Control circuit devices
+Proximity devices with defined
+41
+and switching elements—Requirements
+behaviour under fault conditions
+for proximity devices with defined
+IEC 60947-5-3
+behaviour under fault conditions (PDF)
+EN 60947-5-6 Low-voltage switch gear and control
+gear—Part 5-6: Control circuit devices and
+42
+switching elements—DC interface for
+DC interface for proximity sensors and
+switching amplifiers (NAMUR)
+IEC 60947-5-6
+proximity sensors and switching amplifiers
+(NAMUR)
+EN 60947-6-1 Low-voltage switch gear and control
+gear—Part 6-1: Multiple function
+Multiple function equipment—Transfer
+43
+equipment—Transfer switching
+switching equipment
+equipment
+IEC 60947-6-1
+EN 60947-6-2 Low-voltage switch gear and control
+Multiple function equipment—Control
+44
+gear—Part 6-2: Multiple function
+equipment—Control and protective
+and protective switching devices (or
+IEC 60947-6-2
+equipment) (CPS)
+switching devices (or equipment) (CPS)
+12 | acma
+10
+Remarks
+===== page 15 =====
+Part 2: Product family and equipment standards
+1 2 3 7 10
+Serial Applicable standard Title of standard Brief description of equipment to which
+standard should apply Remarks
+EN 61008-1 Residual current operated circuit-breakers
+Residual current operated circuit-
+without integral overcurrent protection for
+breakers without integral overcurrent
+45
+household and similar uses (RCCBs)—
+protection for household and similar
+Part 1: General rules
+uses (RCCBs)
+IEC 61008-1
+EN 62053-21 Electricity metering equipment (AC)
+—Particular requirements—Part 21:
+Static meters for active energy
+46
+Static meters for active energy
+(classes 1 and 2)
+IEC 62053-21
+(classes 1 and 2)
+EN 62054-11 Electricity metering (AC)—Tariff and
+load control—Part 11: Particular
+47
+Electronic ripple control receivers
+requirements for electronic ripple control
+receivers
+IEC 62054-11
+EN 62054-21 Electricity metering (AC)—Tariff and load
+48
+control—Part 21: Particular requirements
+Time switches
+for time switches
+IEC 62054-21
+EN 62053-23 Electricity metering equipment (AC)
+— Particular requirements—Part 23:
+Static meters for reactive energy
+49
+Static meters for reactive energy
+(classes 2 and 3)
+IEC 62053-23
+(classes 2 and 3)
+acma | 13
+===== page 16 =====
+Part 2: Product family and equipment standards
+1 2 3 7 Serial Applicable standard Title of standard Brief description of equipment to which
+standard should apply EN 61326-1 Electrical equipment for measurement,
+control and laboratory use—EMC
+Electrical equipment for measurement,
+50
+requirements—Part 1: General
+control and laboratory use
+IEC 61326-1
+requirements
+EN 61543 Residual current-operated protective
+Residual current-operated protective
+51
+devices (RCDs) for household and similar
+devices (RCDs) for household and
+IEC 61543
+use—Electromagnetic compatibility
+similar use
+EN 61800-3 Adjustable speed electrical power drive
+Adjustable speed electrical power
+52
+systems—Part 3: EMC requirements and
+drive systems
+specific test methods
+IEC 61800-3
+EN 61812-1
+53
+Specified time relays for industrial use—
+Part 1: Requirements and tests Specified time relays for industrial use
+IEC 61812-1
+Electromagnetic compatibility and
+Radio spectrum Matters (ERM)—
+Telecommunication network
+54 EN 300 386
+Telecommunication network equipment
+equipment
+— Electromagnetic Compatibility (EMC)
+requirements
+55 ISO 13766 Earthmoving Machinery—
+Electromagnetic compatibility Agricultural and forestry machinery
+14 | acma
+10
+Remarks
+===== page 17 =====
+Part 2: Product family and equipment standards
+1 2 3 7 10
+Serial Applicable standard Title of standard Brief description of equipment to which
+standard should apply Remarks
+Agricultural and forestry machinery—
+56 ISO 14982
+Electromagnetic compatibility—Test
+Agricultural and forestry machinery
+methods and acceptance criteria
+57 EN 50561-1
+Power Line Communication Apparatus
+Used In Low-Voltage Installations–Radio
+Disturbance Characteristics—Limits And
+Methods Of Measurement—Part 1:
+Apparatus For In-Home Use
+In-home powerline
+telecommunications equipment
+Uniform provisions concerning the
+58 UN ECE R10
+approval of vehicles with regard to
+Motor vehicles and accessories Immunity, harmonics
+and flicker not required
+electromagnetic compatibility
+Electric vehicle conductive charging
+system—Part 21–2: Electric vehicle
+Electric vehicle conductive charging
+59 IEC 61851-21-2
+requirements for conductive connection to
+systems
+an AC/DC supply—EMC requirements for
+off board electric vehicle charging systems
+acma | 15

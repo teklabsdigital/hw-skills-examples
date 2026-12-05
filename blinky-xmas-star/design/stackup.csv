@@ -1,0 +1,5 @@
+layer,kind,thickness_mm,material,dk,source
+,board,1.6,JLCPCB standard 2-layer FR-4,,datasheets/jlcpcb_stackup_2-layer_2026-12-03.txt
+F.Cu,copper,0.07,,,datasheets/jlcpcb_copper-weight_2026-12-03.txt
+,core,1.46,FR4,4.5,datasheets/jlcpcb_pcb-capabilities_2026-12-03.txt
+B.Cu,copper,0.07,,,datasheets/jlcpcb_copper-weight_2026-12-03.txt

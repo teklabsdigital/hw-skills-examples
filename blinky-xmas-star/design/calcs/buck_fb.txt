@@ -1,0 +1,8 @@
++5V output voltage (V): min 4.85214  nominal 4.984  max 5.11921  limit (4.5, 5.5)
+  min at: r1=51777, r2=10100, vfb=0.792
+  max at: r1=52823, r2=9900, vfb=0.808
+  terms left out: FB input bias current (not published, DS-203); VFB in PFM at light load (DS-031, no figure); load and line regulation (graphs DS-130, DS-131, typical only); output ripple (buck_parts.py); resistor temperature coefficient
+  inside the limit
+output over-voltage protection at FB 0.88 V: +5V about 5.48 V nominal (typical only, DS-046, DS-090); above the LEDs' 5.5 V (DS-621): the risk DC-133 accepts
+divider current at 5 V: 80 uA
+(exit 0)

@@ -1,0 +1,31 @@
+R205 178 kOhm +/-1 %; TH201 HNTC0805-104F4250FB, R-T chart min/typ/max (p5 to p8); R206 not fitted
++VIN at the divider 10.85 to 12.60 V (adaptor 11.4 to 12.6 V less D101 0 to 0.55 V)
+trip band, board temperature at TH201 (C), +VIN 10.85 to 12.60 V   59.4 / 67.2 / 73.0         limit 62 to 70           OUTSIDE
+    band width 13.6 K against the window's 8 K; centre 66.2 C
+    with +VIN taken as the adaptor's 11.4 to 12.6 V (no diode drop): 60.8 to 73.0 C
+R205 is the E96 value that centres the band on 66 C                178 kOhm (band 59.4 to 73.0) limit 178 kOhm           inside
+    spread by input alone (others nominal): +VIN 4.0 K, VEN_L 5.6 K, I_ON 2.0 K, R205 0.5 K, NTC curve 1.5 K (NTC: +/-0.74 C at 66 C, HNTC p7)
+    after a trip the rail turns on again when the board cools to 58.5 to 70.7 C (EN above VEN_H, I1 only)
+EN at a 0 C board, +VIN 10.85 V, switch open: start (V)            7.28                       limit > VEN_H max 1.25   inside
+EN at a 40 C board, +VIN 10.85 V, switch open: start (V)           2.39                       limit > VEN_H max 1.25   inside
+EN at a 0 C board, +VIN 12.60 V: the open switch's voltage (V)     9.45                       limit <= 9.6 (DC-057)    inside
+EN at a 25 C board, +VIN 12.60 V: the open switch's voltage (V)    5.10                       limit <= 9.6 (DC-057)    inside
+EN at a 0 C board, +VIN 25.2 V (24 V adaptor, DC-111): open switch (V) 17.95                      limit <= 9.6 (DC-057)    OUTSIDE
+    and at 25 C: 9.69 V; the 24 V trip moves to 79.4 to 92.7 C
+switch contact current when closed, +VIN 12.60 V (mA)              0.072                      limit < 40 (DS-1002, DC-057) inside
+    off-state current with the switch closed (EN at GND, TH201 shorted): 62 uA at 10.85 V, 143 uA at 25.2 V (R205 only; plus ISHDN 1 uA typical, DS-025)
+TH201 current, 0 to 70 C, switch open (mA)                         0.066                      limit < 0.14 (HNTC p2)   inside
+    self-heating at the trip: 75 uW, 0.037 K at 2.0 mW/C (HNTC p2)
+    VON on +VIN at a  0 C board (worst): 1.71 V; the AP64200 also needs VIN above its UVLO (DS-153)
+    VON on +VIN at a 25 C board (worst): 3.34 V; the AP64200 also needs VIN above its UVLO (DS-153)
+    VON on +VIN at a 40 C board (worst): 5.58 V; the AP64200 also needs VIN above its UVLO (DS-153)
+    EN filter time constant (R205 || TH201 at 25 C) * C209: 6.40 ms
+
+Trip equation (the chart's R_NTC(T) curve min/typ/max gives T):
+  R_NTC_trip = VEN_L * R205 / (+VIN - VEN_L + I_ON * R205)          EN falls to VEN_L
+  R_NTC_restart = VEN_H * R205 / (+VIN - VEN_H + I_OFF * R205)      EN rises past VEN_H
+  coolest trip: +VIN low, VEN_L max, I_ON min, R205 min, NTC R min; hottest: the opposite corners
+left out: EN internal clamp voltage and current above 1.5 V (not published, DS-204, FD-070); VEN_H minimum and VEN_L maximum (not published; bounded by each other); I_ON minimum and maximum (typical only, DS-125; own +/-50 % bound on I2); D101 forward drop minimum (not published; 0 V taken); thermistor drift: dR25 up to 5 % after the 1000 h tests (HNTC p3), not in the band; the board temperature at the thermistor against ambient (layout, ST6); resistor temperature coefficient
+
+result: OUTSIDE: trip band, board temperature at TH201 (C), +VIN 10.85 to 12.60 V; EN at a 0 C board, +VIN 25.2 V (24 V adaptor, DC-111): open switch (V)
+(exit 1)

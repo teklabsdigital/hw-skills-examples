@@ -1,0 +1,110 @@
+(version 1)
+# Written by project_settings.py from design/fab-capabilities.csv and design/constraints.csv.
+# Do not edit: change the tables and rebuild. KiCad applies the last matching rule, so each
+# general rule comes before its exceptions.
+
+# ---- Manufacturer floor (rule_value in fab-capabilities.csv) ----
+(rule "fab: copper to board edge"
+	(constraint edge_clearance (min 0.3mm)))
+(rule "fab: copper clearance"
+	(constraint clearance (min 0.16mm)))
+(rule "fab: hole to hole"
+	(constraint hole_to_hole (min 0.2mm)))
+(rule "fab: track width"
+	(condition "A.Type == 'track'")
+	(constraint track_width (min 0.16mm)))
+(rule "fab: via diameter"
+	(condition "A.Type == 'via'")
+	(constraint via_diameter (min 0.81mm)))
+(rule "fab: via drill"
+	(condition "A.Type == 'via'")
+	(constraint hole_size (min 0.3mm)))
+(rule "fab: plated hole annular ring"
+	(condition "A.Type == 'pad' && A.Pad_Type == 'Through-hole'")
+	(constraint annular_width (min 0.254mm)))
+(rule "fab: plated hole to copper"
+	(condition "A.Type == 'pad' && A.Pad_Type == 'Through-hole'")
+	(constraint hole_clearance (min 0.35mm)))
+(rule "fab: silkscreen text height"
+	(layer outer)
+	(condition "A.Type == 'text'")
+	(constraint text_height (min 1mm)))
+(rule "fab: silkscreen text thickness"
+	(layer outer)
+	(condition "A.Type == 'text'")
+	(constraint text_thickness (min 0.15mm)))
+(rule "fab: via annular ring"
+	(condition "A.Type == 'via'")
+	(constraint annular_width (min 0.254mm)))
+(rule "fab: via hole to copper"
+	(condition "A.Type == 'via'")
+	(constraint hole_clearance (min 0.2mm)))
+
+# ---- Net class Default (after the floor, which would otherwise override it) ----
+# CN-005, CN-006, CN-007, CN-008
+(rule "netclass Default clearance"
+	(condition "A.hasNetclass('Default')")
+	(constraint clearance (min 0.16mm)))
+(rule "netclass Default width"
+	(condition "A.Type == 'track' && A.hasNetclass('Default')")
+	(constraint track_width (min 0.2mm)))
+
+# ---- Manufacturer rules for one kind of item (after the Default class) ----
+(rule "fab: SMD pad to pad"
+	(condition "A.Type == 'pad' && A.Pad_Type == 'SMD' && B.Type == 'pad' && B.Pad_Type == 'SMD'")
+	(constraint clearance (min 0.16mm)))
+(rule "fab: pad hole to pad hole"
+	(condition "A.Type == 'pad' && B.Type == 'pad'")
+	(constraint hole_to_hole (min 0.45mm)))
+
+# ---- Net classes (constraints.csv, dru:netclass <name>) ----
+# Written as rules too: a zone's own clearance setting otherwise overrides the net class.
+# CN-010, CN-038, CN-045, CN-082
+# Power takes clearance, via_diameter, via_drill from the Default class
+(rule "netclass Power width"
+	(condition "A.Type == 'track' && A.hasNetclass('Power')")
+	(constraint track_width (min 0.5mm)))
+
+# ---- Design constraints (constraints.csv, dru:<rule name>, in row order) ----
+# CN-011
+(rule "plane-links"
+	(condition "A.NetName == 'GND' || A.NetName == '+5V' || A.NetName == '+3V3' || A.NetName == '+VIN'")
+	(constraint track_width (min 0.5mm)))
+# CN-049
+(rule "led-hops"
+	(condition "A.NetName == 'Net-(D801-DOUT)' || A.NetName == 'Net-(D802-DOUT)' || A.NetName == 'Net-(D803-DOUT)' || A.NetName == 'Net-(D804-DOUT)' || A.NetName == 'Net-(D805-DOUT)' || A.NetName == 'Net-(D806-DOUT)' || A.NetName == 'Net-(D807-DOUT)' || A.NetName == 'Net-(D808-DOUT)' || A.NetName == 'Net-(D809-DOUT)' || A.NetName == '/LED_D10' || A.NetName == 'Net-(D811-DOUT)' || A.NetName == 'Net-(D812-DOUT)' || A.NetName == 'Net-(D813-DOUT)' || A.NetName == 'Net-(D814-DOUT)' || A.NetName == 'Net-(D815-DOUT)' || A.NetName == 'Net-(D816-DOUT)' || A.NetName == 'Net-(D817-DOUT)' || A.NetName == 'Net-(D818-DOUT)' || A.NetName == 'Net-(D819-DOUT)' || A.NetName == '/LED_D20' || A.NetName == 'Net-(D821-DOUT)' || A.NetName == 'Net-(D822-DOUT)' || A.NetName == 'Net-(D823-DOUT)' || A.NetName == 'Net-(D824-DOUT)' || A.NetName == 'Net-(D825-DOUT)' || A.NetName == 'Net-(D826-DOUT)' || A.NetName == 'Net-(D827-DOUT)' || A.NetName == 'Net-(D828-DOUT)' || A.NetName == 'Net-(D829-DOUT)' || A.NetName == '/LED_D30' || A.NetName == 'Net-(D831-DOUT)' || A.NetName == 'Net-(D832-DOUT)' || A.NetName == 'Net-(D833-DOUT)' || A.NetName == 'Net-(D834-DOUT)' || A.NetName == 'Net-(D835-DOUT)' || A.NetName == 'Net-(D836-DOUT)' || A.NetName == 'Net-(D837-DOUT)' || A.NetName == 'Net-(D838-DOUT)' || A.NetName == 'Net-(D839-DOUT)' || A.NetName == '/LED_D40' || A.NetName == 'Net-(D841-DOUT)' || A.NetName == 'Net-(D842-DOUT)' || A.NetName == 'Net-(D843-DOUT)' || A.NetName == 'Net-(D844-DOUT)' || A.NetName == 'Net-(D845-DOUT)' || A.NetName == 'Net-(D846-DOUT)' || A.NetName == 'Net-(D847-DOUT)' || A.NetName == 'Net-(D848-DOUT)' || A.NetName == 'Net-(D849-DOUT)' || A.NetName == 'Net-(D850-DOUT)'")
+	(constraint length (max 25mm)))
+# CN-058
+(rule "ceramic-flex-keepout"
+	(condition "(A.intersectsArea('CERAMIC_KO_GRIP_UL') || A.intersectsArea('CERAMIC_KO_GRIP_UR') || A.intersectsArea('CERAMIC_KO_GRIP_LL') || A.intersectsArea('CERAMIC_KO_GRIP_LR') || A.intersectsArea('CERAMIC_KO_STRAIN') || A.intersectsArea('NECK')) && (A.memberOfFootprint('C*') || A.memberOfFootprint('FB101') || A.memberOfFootprint('TH201'))")
+	(constraint disallow pad))
+# CN-107
+(rule "led-din-length"
+	(condition "A.NetName == '/LED_DIN'")
+	(constraint length (max 200mm)))
+# CN-116
+(rule "grip-bands-no-vias"
+	(condition "A.intersectsArea('GRIP_BAND_UPPER') || A.intersectsArea('GRIP_BAND_LOWER')")
+	(constraint disallow via))
+# CN-117
+(rule "grip-bands-no-parts"
+	(condition "A.intersectsArea('GRIP_BAND_UPPER') || A.intersectsArea('GRIP_BAND_LOWER')")
+	(constraint disallow footprint))
+# CN-118
+(rule "j501-tp701-out-of-grip"
+	(condition "(A.intersectsArea('GRIP_BAND_UPPER') || A.intersectsArea('GRIP_BAND_LOWER')) && (A.memberOfFootprint('J501') || A.memberOfFootprint('TP701'))")
+	(constraint disallow pad))
+# CN-119
+(rule "stem-back-no-parts"
+	(layer "B.Cu")
+	(condition "A.intersectsArea('STEM')")
+	(constraint disallow footprint))
+# CN-158
+(rule "th201-front-only"
+	(layer "B.Cu")
+	(condition "A.memberOfFootprint('TH201')")
+	(constraint disallow pad))
+# CN-168
+(rule "vin-3v3-gap"
+	(condition "((A.NetName == '+VIN' || A.NetName == '/VIN_FUSED' || A.NetName == '/VIN_JACK' || A.NetName == '/VIN_LEAD') && B.NetName == '+3V3') || ((B.NetName == '+VIN' || B.NetName == '/VIN_FUSED' || B.NetName == '/VIN_JACK' || B.NetName == '/VIN_LEAD') && A.NetName == '+3V3')")
+	(constraint clearance (min 0.3mm)))

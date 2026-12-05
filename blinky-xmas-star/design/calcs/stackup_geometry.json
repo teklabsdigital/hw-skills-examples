@@ -1,0 +1,2435 @@
+{
+ "board_file": "blinky.kicad_pcb",
+ "board_sha256": "80f8e97b15b4d02392d5865e9c06cdec518b7f34c03cdcf454313c1275c9aa3f",
+ "board_thickness": 1.6,
+ "hv_gaps": {
+  "+VIN": [
+   {
+    "gap": 0.161,
+    "layer": "B.Cu",
+    "other": "GND"
+   },
+   {
+    "gap": 0.161,
+    "layer": "F.Cu",
+    "other": "/BUCK_EN"
+   },
+   {
+    "gap": 0.161,
+    "layer": "F.Cu",
+    "other": "GND"
+   },
+   {
+    "gap": 0.205,
+    "layer": "F.Cu",
+    "other": "+5V"
+   },
+   {
+    "gap": 0.25,
+    "layer": "F.Cu",
+    "other": "Net-(U201-BST)"
+   },
+   {
+    "gap": 0.301,
+    "layer": "F.Cu",
+    "other": "+3V3"
+   },
+   {
+    "gap": 0.4,
+    "layer": "F.Cu",
+    "other": "unconnected-(U401-~-Padtab)"
+   },
+   {
+    "gap": 0.8,
+    "layer": "F.Cu",
+    "other": "/VIN_FUSED"
+   }
+  ],
+  "/VIN_FUSED": [
+   {
+    "gap": 0.161,
+    "layer": "F.Cu",
+    "other": "GND"
+   },
+   {
+    "gap": 0.8,
+    "layer": "F.Cu",
+    "other": "+VIN"
+   }
+  ],
+  "/VIN_JACK": [
+   {
+    "gap": 0.161,
+    "layer": "F.Cu",
+    "other": "GND"
+   }
+  ],
+  "/VIN_LEAD": [
+   {
+    "gap": 0.161,
+    "layer": "B.Cu",
+    "other": "GND"
+   },
+   {
+    "gap": 0.161,
+    "layer": "F.Cu",
+    "other": "GND"
+   }
+  ]
+ },
+ "hv_pads": {
+  "+VIN": [
+   "C101.1",
+   "C201.1",
+   "C202.1",
+   "C210.1",
+   "C211.1",
+   "C212.1",
+   "C213.1",
+   "C214.1",
+   "D101.1",
+   "D102.1",
+   "R205.1",
+   "TP101.1",
+   "U201.2"
+  ],
+  "/VIN_FUSED": [
+   "D101.2",
+   "F101.2"
+  ],
+  "/VIN_JACK": [
+   "F101.1",
+   "FB101.2"
+  ],
+  "/VIN_LEAD": [
+   "FB101.1",
+   "J101.4"
+  ]
+ },
+ "nets": {
+  "+3V3": {
+   "min_width": 0.5,
+   "total_length": 66.018,
+   "tracks": {
+    "B.Cu 0.500": {
+     "length": 4.31,
+     "longest": 4.31,
+     "pieces": 1
+    },
+    "F.Cu 0.500": {
+     "length": 61.708,
+     "longest": 11.188,
+     "pieces": 28
+    }
+   },
+   "vias": [
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 86.69,
+     "y": 159.4
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 91.0,
+     "y": 159.4
+    }
+   ]
+  },
+  "+5V": {
+   "min_width": 0.5,
+   "total_length": 315.218,
+   "tracks": {
+    "B.Cu 0.500": {
+     "length": 78.017,
+     "longest": 3.4,
+     "pieces": 77
+    },
+    "F.Cu 0.500": {
+     "length": 122.63,
+     "longest": 21.885,
+     "pieces": 69
+    },
+    "F.Cu 1.000": {
+     "length": 114.571,
+     "longest": 54.66,
+     "pieces": 8
+    }
+   },
+   "vias": [
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 53.833,
+     "y": 84.853
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 57.777,
+     "y": 85.895
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 68.214,
+     "y": 94.9
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 71.01,
+     "y": 85.442
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 71.328,
+     "y": 139.227
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 73.538,
+     "y": 135.798
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 77.197,
+     "y": 123.073
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 82.226,
+     "y": 107.592
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 86.31,
+     "y": 126.519
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 87.287,
+     "y": 85.442
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 91.5,
+     "y": 190.3
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 95.028,
+     "y": 68.194
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 96.25,
+     "y": 192.8
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 100.14,
+     "y": 51.412
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 100.366,
+     "y": 55.484
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 101.728,
+     "y": 119.25
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 104.887,
+     "y": 67.93
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 109.916,
+     "y": 83.411
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 117.231,
+     "y": 129.092
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 118.842,
+     "y": 104.305
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 122.718,
+     "y": 122.809
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 125.869,
+     "y": 136.229
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 128.446,
+     "y": 139.391
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 128.713,
+     "y": 85.442
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 132.01,
+     "y": 94.737
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 142.45,
+     "y": 86.593
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 146.253,
+     "y": 85.118
+    }
+   ]
+  },
+  "+VIN": {
+   "min_width": 0.5,
+   "total_length": 60.004,
+   "tracks": {
+    "B.Cu 0.500": {
+     "length": 4.771,
+     "longest": 3.6,
+     "pieces": 2
+    },
+    "F.Cu 0.500": {
+     "length": 55.233,
+     "longest": 11.0,
+     "pieces": 15
+    }
+   },
+   "vias": [
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 95.135,
+     "y": 169.33
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 96.3,
+     "y": 169.45
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 104.8,
+     "y": 189.3
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 104.8,
+     "y": 190.05
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 104.8,
+     "y": 192.3
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 104.8,
+     "y": 192.9
+    }
+   ]
+  },
+  "/LED_D10": {
+   "min_width": 0.2,
+   "total_length": 16.247,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 16.247,
+     "longest": 6.074,
+     "pieces": 9
+    }
+   },
+   "vias": []
+  },
+  "/LED_D20": {
+   "min_width": 0.2,
+   "total_length": 16.247,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 16.247,
+     "longest": 6.074,
+     "pieces": 9
+    }
+   },
+   "vias": []
+  },
+  "/LED_D30": {
+   "min_width": 0.2,
+   "total_length": 15.503,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 15.503,
+     "longest": 9.926,
+     "pieces": 5
+    }
+   },
+   "vias": []
+  },
+  "/LED_D40": {
+   "min_width": 0.2,
+   "total_length": 15.503,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 15.503,
+     "longest": 9.926,
+     "pieces": 5
+    }
+   },
+   "vias": []
+  },
+  "/LED_DATA": {
+   "min_width": 0.25,
+   "total_length": 13.173,
+   "tracks": {
+    "F.Cu 0.250": {
+     "length": 13.173,
+     "longest": 6.325,
+     "pieces": 6
+    }
+   },
+   "vias": []
+  },
+  "/LED_DIN": {
+   "min_width": 0.2,
+   "total_length": 25.241,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 25.241,
+     "longest": 18.471,
+     "pieces": 2
+    }
+   },
+   "vias": []
+  },
+  "/LED_DOUT_END": {
+   "min_width": 0.2,
+   "total_length": 5.314,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 5.314,
+     "longest": 2.4,
+     "pieces": 7
+    }
+   },
+   "vias": []
+  },
+  "/SWCLK": {
+   "min_width": 0.2,
+   "total_length": 5.486,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 5.486,
+     "longest": 2.325,
+     "pieces": 5
+    }
+   },
+   "vias": []
+  },
+  "/SWDIO": {
+   "min_width": 0.2,
+   "total_length": 11.94,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 6.042,
+     "longest": 1.975,
+     "pieces": 6
+    },
+    "F.Cu 0.250": {
+     "length": 5.898,
+     "longest": 2.0,
+     "pieces": 4
+    }
+   },
+   "vias": []
+  },
+  "/VIN_FUSED": {
+   "min_width": 0.5,
+   "total_length": 4.5,
+   "tracks": {
+    "F.Cu 0.500": {
+     "length": 4.5,
+     "longest": 4.5,
+     "pieces": 1
+    }
+   },
+   "vias": []
+  },
+  "/VIN_JACK": {
+   "min_width": 0.5,
+   "total_length": 5.008,
+   "tracks": {
+    "F.Cu 0.500": {
+     "length": 5.008,
+     "longest": 3.2,
+     "pieces": 5
+    }
+   },
+   "vias": []
+  },
+  "/VIN_LEAD": {
+   "min_width": 0.5,
+   "total_length": 4.921,
+   "tracks": {
+    "F.Cu 0.500": {
+     "length": 4.921,
+     "longest": 3.6,
+     "pieces": 6
+    }
+   },
+   "vias": []
+  },
+  "GND": {
+   "min_width": 0.5,
+   "total_length": 92.384,
+   "tracks": {
+    "F.Cu 0.500": {
+     "length": 92.384,
+     "longest": 5.2,
+     "pieces": 73
+    }
+   },
+   "vias": [
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 46.733,
+     "y": 82.692
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 47.922,
+     "y": 83.079
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 58.349,
+     "y": 92.739
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 58.83,
+     "y": 82.442
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 63.136,
+     "y": 94.919
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 63.985,
+     "y": 81.392
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 67.079,
+     "y": 145.312
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 67.814,
+     "y": 144.3
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 70.58,
+     "y": 133.73
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 71.174,
+     "y": 128.502
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 71.517,
+     "y": 102.306
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 75.107,
+     "y": 82.442
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 75.609,
+     "y": 118.249
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 76.204,
+     "y": 113.022
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 76.304,
+     "y": 104.486
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 77.257,
+     "y": 133.244
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 80.223,
+     "y": 137.369
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 80.262,
+     "y": 81.392
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 87.2,
+     "y": 175.9
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 88.411,
+     "y": 78.851
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 88.5,
+     "y": 153.6
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 88.6,
+     "y": 219.325
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 89.005,
+     "y": 73.623
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 89.1,
+     "y": 172.05
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 89.8,
+     "y": 157.6
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 89.8,
+     "y": 161.6
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 89.8,
+     "y": 166.8
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 90.0,
+     "y": 171.3
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 90.05,
+     "y": 172.25
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 90.3,
+     "y": 174.5
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": true,
+     "on_star": false,
+     "x": 91.12,
+     "y": 172.2
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 91.6,
+     "y": 189.2
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 91.965,
+     "y": 167.76
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 92.6,
+     "y": 190.4
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 93.0,
+     "y": 151.65
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": true,
+     "on_star": false,
+     "x": 93.2,
+     "y": 174.75
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": true,
+     "on_star": false,
+     "x": 93.2,
+     "y": 175.56
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": true,
+     "on_star": false,
+     "x": 93.2,
+     "y": 176.37
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 93.2,
+     "y": 185.4
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 93.391,
+     "y": 127.802
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 93.441,
+     "y": 63.37
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 94.035,
+     "y": 58.143
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": true,
+     "on_star": false,
+     "x": 94.07,
+     "y": 174.75
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": true,
+     "on_star": false,
+     "x": 94.07,
+     "y": 175.56
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": true,
+     "on_star": false,
+     "x": 94.07,
+     "y": 176.37
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 94.6,
+     "y": 155.9
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": true,
+     "on_star": false,
+     "x": 94.93,
+     "y": 174.75
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": true,
+     "on_star": false,
+     "x": 94.93,
+     "y": 175.56
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": true,
+     "on_star": false,
+     "x": 94.93,
+     "y": 176.37
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 95.2,
+     "y": 179.4
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 95.2,
+     "y": 180.9
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 95.2,
+     "y": 182.1
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": true,
+     "on_star": false,
+     "x": 95.8,
+     "y": 174.75
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": true,
+     "on_star": false,
+     "x": 95.8,
+     "y": 175.56
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": true,
+     "on_star": false,
+     "x": 95.8,
+     "y": 176.37
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 95.8,
+     "y": 180.15
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 95.95,
+     "y": 181.5
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": true,
+     "on_star": false,
+     "x": 96.85,
+     "y": 174.6
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": true,
+     "on_star": false,
+     "x": 96.85,
+     "y": 175.55
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 96.944,
+     "y": 123.922
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 96.95,
+     "y": 150.8
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 97.4,
+     "y": 155.4
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 98.128,
+     "y": 50.076
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": true,
+     "on_star": false,
+     "x": 98.2,
+     "y": 171.2
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": true,
+     "on_star": false,
+     "x": 98.585,
+     "y": 169.3
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": true,
+     "on_star": false,
+     "x": 99.185,
+     "y": 170.9
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 99.525,
+     "y": 159.1
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 99.525,
+     "y": 161.5
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": true,
+     "on_star": false,
+     "x": 99.7,
+     "y": 172.7
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 100.0,
+     "y": 43.992
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 100.0,
+     "y": 45.242
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 100.6,
+     "y": 161.125
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": true,
+     "on_star": false,
+     "x": 100.65,
+     "y": 172.7
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": true,
+     "on_star": false,
+     "x": 101.6,
+     "y": 172.7
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 103.4,
+     "y": 192.9
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 103.976,
+     "y": 55.419
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 105.031,
+     "y": 126.656
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 106.1,
+     "y": 189.3
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 106.1,
+     "y": 192.9
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 106.567,
+     "y": 59.998
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 107.9,
+     "y": 163.3
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 108.0,
+     "y": 161.46
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 108.45,
+     "y": 169.6
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 109.006,
+     "y": 70.9
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": true,
+     "on_star": false,
+     "x": 109.25,
+     "y": 173.4
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": true,
+     "on_star": false,
+     "x": 109.25,
+     "y": 175.8
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": true,
+     "on_star": false,
+     "x": 109.25,
+     "y": 178.2
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": true,
+     "on_star": false,
+     "x": 109.25,
+     "y": 180.6
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 109.819,
+     "y": 128.836
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": false,
+     "x": 110.0,
+     "y": 169.6
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 111.597,
+     "y": 75.478
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 116.533,
+     "y": 82.442
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 118.2,
+     "y": 136.223
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 121.688,
+     "y": 81.392
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 121.807,
+     "y": 110.298
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 122.987,
+     "y": 138.403
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 124.399,
+     "y": 114.877
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 126.837,
+     "y": 125.779
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 126.906,
+     "y": 103.452
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 129.429,
+     "y": 130.357
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 130.459,
+     "y": 99.573
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 132.186,
+     "y": 144.3
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 132.81,
+     "y": 82.442
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 132.921,
+     "y": 145.312
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 137.965,
+     "y": 81.392
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 140.074,
+     "y": 93.885
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 143.627,
+     "y": 90.005
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 152.078,
+     "y": 83.079
+    },
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 153.267,
+     "y": 82.692
+    }
+   ]
+  },
+  "Net-(D801-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.427,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 18.427,
+     "longest": 8.552,
+     "pieces": 8
+    }
+   },
+   "vias": []
+  },
+  "Net-(D802-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 19.241,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 19.241,
+     "longest": 9.844,
+     "pieces": 8
+    }
+   },
+   "vias": []
+  },
+  "Net-(D803-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.793,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 18.793,
+     "longest": 8.552,
+     "pieces": 7
+    }
+   },
+   "vias": []
+  },
+  "Net-(D804-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.427,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 18.427,
+     "longest": 8.552,
+     "pieces": 8
+    }
+   },
+   "vias": []
+  },
+  "Net-(D805-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 16.247,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 16.247,
+     "longest": 6.074,
+     "pieces": 9
+    }
+   },
+   "vias": []
+  },
+  "Net-(D806-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.427,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 18.427,
+     "longest": 8.552,
+     "pieces": 8
+    }
+   },
+   "vias": []
+  },
+  "Net-(D807-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 19.241,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 19.241,
+     "longest": 9.844,
+     "pieces": 8
+    }
+   },
+   "vias": []
+  },
+  "Net-(D808-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.793,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 18.793,
+     "longest": 8.552,
+     "pieces": 7
+    }
+   },
+   "vias": []
+  },
+  "Net-(D809-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.427,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 18.427,
+     "longest": 8.552,
+     "pieces": 8
+    }
+   },
+   "vias": []
+  },
+  "Net-(D811-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.427,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 18.427,
+     "longest": 8.552,
+     "pieces": 8
+    }
+   },
+   "vias": []
+  },
+  "Net-(D812-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 24.041,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 24.041,
+     "longest": 4.049,
+     "pieces": 12
+    }
+   },
+   "vias": []
+  },
+  "Net-(D813-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.793,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 18.793,
+     "longest": 8.552,
+     "pieces": 7
+    }
+   },
+   "vias": []
+  },
+  "Net-(D814-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.427,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 18.427,
+     "longest": 8.552,
+     "pieces": 8
+    }
+   },
+   "vias": []
+  },
+  "Net-(D815-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 16.247,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 16.247,
+     "longest": 6.074,
+     "pieces": 9
+    }
+   },
+   "vias": []
+  },
+  "Net-(D816-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.427,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 18.427,
+     "longest": 8.552,
+     "pieces": 8
+    }
+   },
+   "vias": []
+  },
+  "Net-(D817-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 19.241,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 19.241,
+     "longest": 9.844,
+     "pieces": 8
+    }
+   },
+   "vias": []
+  },
+  "Net-(D818-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.793,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 18.793,
+     "longest": 8.552,
+     "pieces": 7
+    }
+   },
+   "vias": []
+  },
+  "Net-(D819-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.427,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 18.427,
+     "longest": 8.552,
+     "pieces": 8
+    }
+   },
+   "vias": []
+  },
+  "Net-(D821-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.427,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 18.427,
+     "longest": 8.552,
+     "pieces": 8
+    }
+   },
+   "vias": []
+  },
+  "Net-(D822-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 19.241,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 19.241,
+     "longest": 9.844,
+     "pieces": 8
+    }
+   },
+   "vias": []
+  },
+  "Net-(D823-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.793,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 18.793,
+     "longest": 8.552,
+     "pieces": 7
+    }
+   },
+   "vias": []
+  },
+  "Net-(D824-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.427,
+   "tracks": {
+    "F.Cu 0.200": {
+     "length": 18.427,
+     "longest": 8.552,
+     "pieces": 8
+    }
+   },
+   "vias": []
+  },
+  "Net-(D825-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 6.494,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 2.031,
+     "longest": 1.543,
+     "pieces": 2
+    },
+    "F.Cu 0.200": {
+     "length": 4.463,
+     "longest": 4.463,
+     "pieces": 1
+    }
+   },
+   "vias": [
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 101.714,
+     "y": 125.078
+    }
+   ]
+  },
+  "Net-(D826-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 17.254,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 17.254,
+     "longest": 12.293,
+     "pieces": 3
+    }
+   },
+   "vias": []
+  },
+  "Net-(D827-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.627,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 18.627,
+     "longest": 13.652,
+     "pieces": 4
+    }
+   },
+   "vias": []
+  },
+  "Net-(D828-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 24.929,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 24.929,
+     "longest": 10.926,
+     "pieces": 6
+    }
+   },
+   "vias": []
+  },
+  "Net-(D829-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.627,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 18.627,
+     "longest": 13.652,
+     "pieces": 4
+    }
+   },
+   "vias": []
+  },
+  "Net-(D831-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.627,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 18.627,
+     "longest": 13.652,
+     "pieces": 4
+    }
+   },
+   "vias": []
+  },
+  "Net-(D832-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.627,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 18.627,
+     "longest": 13.652,
+     "pieces": 4
+    }
+   },
+   "vias": []
+  },
+  "Net-(D833-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 24.929,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 24.929,
+     "longest": 10.926,
+     "pieces": 6
+    }
+   },
+   "vias": []
+  },
+  "Net-(D834-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.627,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 18.627,
+     "longest": 13.652,
+     "pieces": 4
+    }
+   },
+   "vias": []
+  },
+  "Net-(D835-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 15.503,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 15.503,
+     "longest": 9.926,
+     "pieces": 5
+    }
+   },
+   "vias": []
+  },
+  "Net-(D836-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.627,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 18.627,
+     "longest": 13.652,
+     "pieces": 4
+    }
+   },
+   "vias": []
+  },
+  "Net-(D837-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.627,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 18.627,
+     "longest": 13.652,
+     "pieces": 4
+    }
+   },
+   "vias": []
+  },
+  "Net-(D838-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 24.929,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 24.929,
+     "longest": 10.926,
+     "pieces": 6
+    }
+   },
+   "vias": []
+  },
+  "Net-(D839-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.627,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 18.627,
+     "longest": 13.652,
+     "pieces": 4
+    }
+   },
+   "vias": []
+  },
+  "Net-(D841-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.627,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 18.627,
+     "longest": 13.652,
+     "pieces": 4
+    }
+   },
+   "vias": []
+  },
+  "Net-(D842-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.627,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 18.627,
+     "longest": 13.652,
+     "pieces": 4
+    }
+   },
+   "vias": []
+  },
+  "Net-(D843-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 24.929,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 24.929,
+     "longest": 10.926,
+     "pieces": 6
+    }
+   },
+   "vias": []
+  },
+  "Net-(D844-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.627,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 18.627,
+     "longest": 13.652,
+     "pieces": 4
+    }
+   },
+   "vias": []
+  },
+  "Net-(D845-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 15.503,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 15.503,
+     "longest": 9.926,
+     "pieces": 5
+    }
+   },
+   "vias": []
+  },
+  "Net-(D846-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.627,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 18.627,
+     "longest": 13.652,
+     "pieces": 4
+    }
+   },
+   "vias": []
+  },
+  "Net-(D847-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.627,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 18.627,
+     "longest": 13.652,
+     "pieces": 4
+    }
+   },
+   "vias": []
+  },
+  "Net-(D848-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 24.929,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 24.929,
+     "longest": 10.926,
+     "pieces": 6
+    }
+   },
+   "vias": []
+  },
+  "Net-(D849-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 18.627,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 18.627,
+     "longest": 13.652,
+     "pieces": 4
+    }
+   },
+   "vias": []
+  },
+  "Net-(D850-DOUT)": {
+   "min_width": 0.2,
+   "total_length": 12.319,
+   "tracks": {
+    "B.Cu 0.200": {
+     "length": 3.375,
+     "longest": 2.7,
+     "pieces": 2
+    },
+    "F.Cu 0.200": {
+     "length": 8.944,
+     "longest": 6.196,
+     "pieces": 3
+    }
+   },
+   "vias": [
+    {
+     "diameter": 0.81,
+     "drill": 0.3,
+     "in_buck_gnd": false,
+     "on_star": true,
+     "x": 91.911,
+     "y": 129.804
+    }
+   ]
+  }
+ },
+ "settings": {
+  "cover_step_mm": 0.25,
+  "gap_reach_mm": 1.0,
+  "significant_floor_mm2": 1.0,
+  "significant_fraction": 0.05,
+  "split_scan_mm": [
+   0.05,
+   0.01,
+   40.0
+  ]
+ },
+ "signal_cover": {
+  "/LED_D10": {
+   "GND": 15.747,
+   "none": 0.5
+  },
+  "/LED_D20": {
+   "GND": 15.747,
+   "none": 0.5
+  },
+  "/LED_D30": {
+   "+5V": 15.036,
+   "none": 0.467
+  },
+  "/LED_D40": {
+   "+5V": 15.036,
+   "none": 0.467
+  },
+  "/LED_DATA": {
+   "GND": 13.173
+  },
+  "/LED_DIN": {
+   "GND": 25.241
+  },
+  "/LED_DOUT_END": {
+   "GND": 5.314
+  },
+  "/SWCLK": {
+   "GND": 4.789,
+   "none": 0.698
+  },
+  "/SWDIO": {
+   "GND": 10.193,
+   "none": 1.747
+  },
+  "Net-(D801-DOUT)": {
+   "GND": 17.927,
+   "none": 0.5
+  },
+  "Net-(D802-DOUT)": {
+   "GND": 18.741,
+   "none": 0.5
+  },
+  "Net-(D803-DOUT)": {
+   "GND": 18.308,
+   "none": 0.485
+  },
+  "Net-(D804-DOUT)": {
+   "GND": 17.927,
+   "none": 0.5
+  },
+  "Net-(D805-DOUT)": {
+   "GND": 15.783,
+   "none": 0.464
+  },
+  "Net-(D806-DOUT)": {
+   "GND": 17.927,
+   "none": 0.5
+  },
+  "Net-(D807-DOUT)": {
+   "GND": 18.741,
+   "none": 0.5
+  },
+  "Net-(D808-DOUT)": {
+   "GND": 18.308,
+   "none": 0.485
+  },
+  "Net-(D809-DOUT)": {
+   "GND": 17.927,
+   "none": 0.5
+  },
+  "Net-(D811-DOUT)": {
+   "GND": 17.927,
+   "none": 0.5
+  },
+  "Net-(D812-DOUT)": {
+   "GND": 23.541,
+   "none": 0.5
+  },
+  "Net-(D813-DOUT)": {
+   "GND": 18.308,
+   "none": 0.485
+  },
+  "Net-(D814-DOUT)": {
+   "GND": 17.963,
+   "none": 0.464
+  },
+  "Net-(D815-DOUT)": {
+   "GND": 15.783,
+   "none": 0.464
+  },
+  "Net-(D816-DOUT)": {
+   "GND": 17.927,
+   "none": 0.5
+  },
+  "Net-(D817-DOUT)": {
+   "GND": 18.741,
+   "none": 0.5
+  },
+  "Net-(D818-DOUT)": {
+   "GND": 18.308,
+   "none": 0.485
+  },
+  "Net-(D819-DOUT)": {
+   "GND": 17.927,
+   "none": 0.5
+  },
+  "Net-(D821-DOUT)": {
+   "GND": 17.963,
+   "none": 0.464
+  },
+  "Net-(D822-DOUT)": {
+   "GND": 18.777,
+   "none": 0.464
+  },
+  "Net-(D823-DOUT)": {
+   "GND": 18.308,
+   "none": 0.485
+  },
+  "Net-(D824-DOUT)": {
+   "GND": 17.927,
+   "none": 0.5
+  },
+  "Net-(D825-DOUT)": {
+   "+5V": 1.37,
+   "GND": 3.471,
+   "none": 1.653
+  },
+  "Net-(D826-DOUT)": {
+   "+5V": 16.759,
+   "none": 0.494
+  },
+  "Net-(D827-DOUT)": {
+   "+5V": 18.16,
+   "none": 0.467
+  },
+  "Net-(D828-DOUT)": {
+   "+5V": 24.463,
+   "none": 0.467
+  },
+  "Net-(D829-DOUT)": {
+   "+5V": 18.16,
+   "none": 0.467
+  },
+  "Net-(D831-DOUT)": {
+   "+5V": 18.16,
+   "none": 0.467
+  },
+  "Net-(D832-DOUT)": {
+   "+5V": 18.16,
+   "none": 0.467
+  },
+  "Net-(D833-DOUT)": {
+   "+5V": 24.463,
+   "none": 0.467
+  },
+  "Net-(D834-DOUT)": {
+   "+5V": 18.16,
+   "none": 0.467
+  },
+  "Net-(D835-DOUT)": {
+   "+5V": 15.036,
+   "none": 0.467
+  },
+  "Net-(D836-DOUT)": {
+   "+5V": 18.16,
+   "none": 0.467
+  },
+  "Net-(D837-DOUT)": {
+   "+5V": 18.16,
+   "none": 0.467
+  },
+  "Net-(D838-DOUT)": {
+   "+5V": 23.966,
+   "none": 0.963
+  },
+  "Net-(D839-DOUT)": {
+   "+5V": 18.16,
+   "none": 0.467
+  },
+  "Net-(D841-DOUT)": {
+   "+5V": 18.16,
+   "none": 0.467
+  },
+  "Net-(D842-DOUT)": {
+   "+5V": 18.16,
+   "none": 0.467
+  },
+  "Net-(D843-DOUT)": {
+   "+5V": 24.463,
+   "none": 0.467
+  },
+  "Net-(D844-DOUT)": {
+   "+5V": 18.16,
+   "none": 0.467
+  },
+  "Net-(D845-DOUT)": {
+   "+5V": 15.036,
+   "none": 0.467
+  },
+  "Net-(D846-DOUT)": {
+   "+5V": 18.16,
+   "none": 0.467
+  },
+  "Net-(D847-DOUT)": {
+   "+5V": 18.16,
+   "none": 0.467
+  },
+  "Net-(D848-DOUT)": {
+   "+5V": 24.463,
+   "none": 0.467
+  },
+  "Net-(D849-DOUT)": {
+   "+5V": 18.16,
+   "none": 0.467
+  },
+  "Net-(D850-DOUT)": {
+   "+5V": 2.393,
+   "GND": 8.448,
+   "none": 1.477
+  }
+ },
+ "star_plane_overlap_mm2": 2367.61,
+ "zones": {
+  "BST_BUCK F.Cu": {
+   "area": 3.39,
+   "layer": "F.Cu",
+   "net": "Net-(U201-BST)",
+   "pieces": 1,
+   "significant_pieces": 1,
+   "split_width": 0.63
+  },
+  "COMP_BUCK F.Cu": {
+   "area": 11.66,
+   "layer": "F.Cu",
+   "net": "Net-(U201-COMP)",
+   "pieces": 1,
+   "significant_pieces": 1,
+   "split_width": 1.95
+  },
+  "CRC_BUCK F.Cu": {
+   "area": 3.57,
+   "layer": "F.Cu",
+   "net": "Net-(C206-Pad1)",
+   "pieces": 1,
+   "significant_pieces": 1,
+   "split_width": 0.41
+  },
+  "FB_BUCK F.Cu": {
+   "area": 4.08,
+   "layer": "F.Cu",
+   "net": "Net-(U201-FB)",
+   "pieces": 1,
+   "significant_pieces": 1,
+   "split_width": 0.53
+  },
+  "GND_B B.Cu": {
+   "area": 5664.1,
+   "layer": "B.Cu",
+   "net": "GND",
+   "pieces": 1,
+   "significant_pieces": 1,
+   "split_width": 2.87
+  },
+  "GND_B B.Cu (star part)": {
+   "area": 2907.61,
+   "layer": "B.Cu",
+   "net": "GND",
+   "pieces": 1,
+   "significant_pieces": 1,
+   "split_width": 2.23
+  },
+  "GND_B B.Cu (stem part)": {
+   "area": 2767.42,
+   "layer": "B.Cu",
+   "net": "GND",
+   "pieces": 10,
+   "significant_pieces": 1,
+   "split_width": 7.41
+  },
+  "GND_BUCK F.Cu": {
+   "area": 58.35,
+   "layer": "F.Cu",
+   "net": "GND",
+   "pieces": 1,
+   "significant_pieces": 2,
+   "split_width": 0.52
+  },
+  "GND_BUCK_IN F.Cu": {
+   "area": 24.35,
+   "layer": "F.Cu",
+   "net": "GND",
+   "pieces": 1,
+   "significant_pieces": 1,
+   "split_width": 2.38
+  },
+  "GND_F_STEM F.Cu": {
+   "area": 1548.48,
+   "layer": "F.Cu",
+   "net": "GND",
+   "pieces": 16,
+   "significant_pieces": 3,
+   "split_width": 2.59
+  },
+  "P5V_BUCK F.Cu": {
+   "area": 57.77,
+   "layer": "F.Cu",
+   "net": "+5V",
+   "pieces": 1,
+   "significant_pieces": 1,
+   "split_width": 1.29
+  },
+  "P5V_F_STAR F.Cu": {
+   "area": 2738.65,
+   "layer": "F.Cu",
+   "net": "+5V",
+   "pieces": 1,
+   "significant_pieces": 1,
+   "split_width": 4.59
+  },
+  "RT_BUCK F.Cu": {
+   "area": 4.14,
+   "layer": "F.Cu",
+   "net": "Net-(U201-RT{slash}CLK)",
+   "pieces": 1,
+   "significant_pieces": 1,
+   "split_width": 0.82
+  },
+  "SW_BUCK F.Cu": {
+   "area": 20.18,
+   "layer": "F.Cu",
+   "net": "Net-(U201-SW)",
+   "pieces": 1,
+   "significant_pieces": 1,
+   "split_width": 2.74
+  },
+  "VINF_D101 F.Cu": {
+   "area": 41.1,
+   "layer": "F.Cu",
+   "net": "/VIN_FUSED",
+   "pieces": 1,
+   "significant_pieces": 1,
+   "split_width": 4.84
+  },
+  "VIN_BUCK F.Cu": {
+   "area": 57.97,
+   "layer": "F.Cu",
+   "net": "+VIN",
+   "pieces": 1,
+   "significant_pieces": 1,
+   "split_width": 1.29
+  },
+  "VIN_D101 F.Cu": {
+   "area": 68.77,
+   "layer": "F.Cu",
+   "net": "+VIN",
+   "pieces": 1,
+   "significant_pieces": 1,
+   "split_width": 5.0
+  }
+ }
+}

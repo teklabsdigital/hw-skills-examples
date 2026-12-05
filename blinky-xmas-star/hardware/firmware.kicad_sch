@@ -1,0 +1,972 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "a42aa19c-a361-566d-81f8-933e47e0fa9d")
+	(paper "A3")
+	(title_block
+		(title "Blinky star")
+		(date "2026-12-04")
+		(rev "1")
+		(comment 1 "One sheet in labelled frames; 8 of 8 frames drawn; firmware page last")
+	)
+	(lib_symbols)
+	(text "Firmware instructions: blinky"
+		(exclude_from_sim no)
+		(at 12.7 16.51 0)
+		(effects
+			(font
+				(size 2.5 2.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "d1be3b5e-7b15-5e5c-8e9c-e6f6f8e4081a")
+	)
+	(text "30 lines: 7 decided, 23 not decided, 0 missing"
+		(exclude_from_sim no)
+		(at 12.7 20.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "efcc00e3-6206-59f9-a51f-9db629f5bcfc")
+	)
+	(text "Buck 5V"
+		(exclude_from_sim no)
+		(at 12.7 24.13 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "5e39f81d-8f47-5705-8868-196a57563d3b")
+	)
+	(text "[DECIDED] must: expect a full power cycle when the star gets hot; reads nothing (the thermistor in the buck enable divider, on the star's front since DC-181, turns +5V and +3V3 off, the"
+		(exclude_from_sim no)
+		(at 12.7 26.035 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f8da065f-7e59-5244-acba-7000fed22613")
+	)
+	(text "        microcontroller resets); threshold 59.4 to 73.0 C at the thermistor worst case, back on as it cools; respond at the next start-up by starting the first pattern, keeping no state across the"
+		(exclude_from_sim no)
+		(at 12.7 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "041a54b0-55b5-5e34-8c3c-f13d3c69b164")
+	)
+	(text "        trip. Source: Buck 5V sheet comments, DC-132, DC-138, DC-145, DC-181, FR-04, BR-03-02, BR-04-04. Status: decided with the user (DC-132)"
+		(exclude_from_sim no)
+		(at 12.7 29.845 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f9d5b4d3-8d6c-57d9-a7b8-2d2c5313aa03")
+	)
+	(text "User controls"
+		(exclude_from_sim no)
+		(at 12.7 33.655 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "df46fede-d948-5c89-ba8e-8a61190ef5ce")
+	)
+	(text "[DECIDED] can: read the pattern button on BTN, PA0 (pin 7); active low; 0 to +3V3 (3.10 to 3.51 V), above 2.88 V released and below 0.11 V pressed; already debounced in hardware: BTN falls past VIL"
+		(exclude_from_sim no)
+		(at 12.7 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a8830c59-004d-5408-84ff-9e246e20e68d")
+	)
+	(text "        23.6 to 29.4 ms after the contact closes and rises past VIH 47.2 to 58.9 ms after it opens; contact bounce of up to 10 ms never reaches the pin. Source: User controls sheet comments,"
+		(exclude_from_sim no)
+		(at 12.7 37.465 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2de4e2b5-7065-5dbb-b30b-5e598d0df6a5")
+	)
+	(text "        calculation button, DS-1231, DS-1232, DC-139, DC-158. Status: decided with the user (DC-158)"
+		(exclude_from_sim no)
+		(at 12.7 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "555d7ce9-3859-5c8b-b960-7482cdc1225f")
+	)
+	(text "[DECIDED] must: read BTN as it is, with no debounce in software; reads BTN (PA0); threshold the input's own VIL and VIH (0.3 and 0.7 VDD); respond within one pattern step of a press, stepping to the"
+		(exclude_from_sim no)
+		(at 12.7 41.275 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c3579a2a-efd5-5e91-95ff-a8648190d386")
+	)
+	(text "        next pattern and wrapping to the first after the last. Source: DC-158, FR-06, Behaviour over time (Running). Status: decided with the user (DC-158)"
+		(exclude_from_sim no)
+		(at 12.7 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c213c776-4572-5824-b8bc-75d28bf0d40c")
+	)
+	(text "[NOT DECIDED] must: set PA0 as a digital input with no internal pull, since R601 pulls the button node up and an internal pull-down would fight it; reads BTN; threshold none; respond at start-up,"
+		(exclude_from_sim no)
+		(at 12.7 45.085 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a29d0f3f-b6e7-596a-a1b3-bbd3bcd53edd")
+	)
+	(text "        before the button is read. Source: BR-03-08, DS-1543, DC-057. Status: stated by a worker, not decided"
+		(exclude_from_sim no)
+		(at 12.7 46.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7925b9f8-f4ce-5a94-9c36-e5998de4a2de")
+	)
+	(text "[NOT DECIDED] can: the power switch is not readable: it turns the buck off through its enable pin, so the microcontroller simply loses power. Source: User controls sheet comments, DC-071, DC-079."
+		(exclude_from_sim no)
+		(at 12.7 48.895 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "baf3d621-70d4-5095-89a5-17ec8cca14f3")
+	)
+	(text "        Status: stated by a worker, not decided"
+		(exclude_from_sim no)
+		(at 12.7 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9394544a-e6f7-5fa2-88d5-43603bd83792")
+	)
+	(text "LED data buffer"
+		(exclude_from_sim no)
+		(at 12.7 54.61 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "718781d0-b019-597b-b59f-f18f8b3c1d8e")
+	)
+	(text "[NOT DECIDED] can: drive the LED data on LED_DATA, PA7 (pin 14), as SPI1_MOSI (AF0); fallbacks TIM3_CH2 (AF1) or TIM17_CH1 (AF5) with DMA (tim3_ch2_dma, tim17_ch1_dma and spi2s1_tx_dma are DMA"
+		(exclude_from_sim no)
+		(at 12.7 56.515 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b324c587-0c1e-5e59-90f0-c0046a6bc375")
+	)
+	(text "        requests); 0 to +3V3, lifted to +5V by the buffer; one bit each 1.2 us or more. Source: LED data buffer sheet comments, DC-139, DS-1105, DS-1109, DS-1161. Status: stated by a worker, not"
+		(exclude_from_sim no)
+		(at 12.7 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3906fbf1-4fbe-5137-8d93-7f2470e7513c")
+	)
+	(text "        decided"
+		(exclude_from_sim no)
+		(at 12.7 60.325 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "345a9d0d-6aa9-5d8c-80e1-6140977af0a7")
+	)
+	(text "[NOT DECIDED] must: hold LED_DATA low whenever no frame is being sent, and end every frame low; reads nothing; threshold below the buffer's VIL 0.8 V; respond from the first instruction that"
+		(exclude_from_sim no)
+		(at 12.7 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4b984eb2-592e-531d-a2db-6feeff1e291a")
+	)
+	(text "        configures PA7 (the pull-down holds the line low only while PA7 is not driven, in reset). Source: DC-094, BR-03-08, calculation led_data. Status: stated by a worker, not decided"
+		(exclude_from_sim no)
+		(at 12.7 64.135 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "31679117-454b-5802-8393-064eb3f3b402")
+	)
+	(text "[NOT DECIDED] must: set PA7 as a push-pull alternate-function output (an open-drain pin with only the buffer's pull-down could never drive high); the other reading stays listed: AN4899 Figure 19 also"
+		(exclude_from_sim no)
+		(at 12.7 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f9e94626-a39d-5d0f-8436-1620dc551185")
+	)
+	(text "        says 'Open-drain output is required' for a GPIO output into an input with a pull-up or pull-down (the buffer input has a pull-down), and the coordinator chose push-pull for the"
+		(exclude_from_sim no)
+		(at 12.7 67.945 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e90cd267-12b4-585d-b986-243b3d70f77a")
+	)
+	(text "        alternate-function pin; reads nothing; threshold none; respond at start-up. Source: DC-162, DS-1544, FD-335. Status: stated by a worker, not decided"
+		(exclude_from_sim no)
+		(at 12.7 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f50e8959-e822-5bd4-93d1-043be23627dd")
+	)
+	(text "[NOT DECIDED] must: set the PA7 output speed to setting 01, specified to 10 MHz at 50 pF (setting 00 is specified to 2 MHz at 50 pF only); reads nothing; threshold the 6 MHz SPI clock of the code"
+		(exclude_from_sim no)
+		(at 12.7 71.755 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "66070662-f025-53b9-a2d4-67da8be970aa")
+	)
+	(text "        below; respond at start-up. Source: DC-162, DS-1246, DS-1247, DS-1285, FD-335. Status: stated by a worker, not decided"
+		(exclude_from_sim no)
+		(at 12.7 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fcbf4da6-9001-523d-8478-6c9ac09646b2")
+	)
+	(text "LED chain"
+		(exclude_from_sim no)
+		(at 12.7 77.47 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "3f1c72df-393f-5dcb-8f1f-159764239315")
+	)
+	(text "[NOT DECIDED] must: send the LED code: 24 bits per LED, green, red, blue, high bit first; 0 code high 0.25 to 0.40 us, 1 code high 0.63 to 1.00 us, 0 code low at least 0.80 us, 1 code low at least"
+		(exclude_from_sim no)
+		(at 12.7 79.375 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "74be2832-0ccf-54ee-bda1-d54849232df5")
+	)
+	(text "        0.20 us, code period at least 1.20 us, no low inside a frame of 20 us or more, then a reset low longer than 200 us; reads the HSI48 clock (47.44 to 48.88 MHz over 0 to 85 C); threshold the"
+		(exclude_from_sim no)
+		(at 12.7 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6636ee13-a92a-5fb7-b226-a575aec46597")
+	)
+	(text "        code limits; respond with a continuous DMA frame of 50 LEDs. Source: DS-606, DS-609, DS-628 to DS-636, DS-1219, calculation led_chain. Status: stated by a worker, not decided"
+		(exclude_from_sim no)
+		(at 12.7 83.185 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "84e2c106-e900-5f89-8bce-f85883d94737")
+	)
+	(text "[NOT DECIDED] can: send the code by SPI1 at PCLK/8 (6 MHz) through DMA, one SPI byte per LED bit, 0 = 2 bits high, 1 = 5 bits high: T0H 0.327 to 0.337 us, T1H 0.818 to 0.843 us, period 1.309 to 1.349"
+		(exclude_from_sim no)
+		(at 12.7 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9437d588-5c72-532e-92c2-873826d81d2d")
+	)
+	(text "        us over the HSI48 band; a frame of 50 LEDs takes 1.90 ms with a 280 us reset, so up to 527 frames per second. Source: FD-231, FD-155, calculation led_chain. Status: stated by a worker, not"
+		(exclude_from_sim no)
+		(at 12.7 86.995 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2369fa0d-6718-5c47-bce4-67cf810c4624")
+	)
+	(text "        decided"
+		(exclude_from_sim no)
+		(at 12.7 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eed77484-4d55-5116-a57d-321e8ac9c60f")
+	)
+	(text "[DECIDED] must: cap the brightness at 25 percent of full on every colour as the first heat guard; reads nothing; threshold 25 percent; respond in every frame sent. The +5V load is then 271 mA at most"
+		(exclude_from_sim no)
+		(at 12.7 90.805 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d42c9a08-791f-5690-9486-ce401fb00d8a")
+	)
+	(text "        against 980 mA at full white. Source: DC-132, DC-073 item 3, calculation power_budget. Status: decided with the user (DC-132)"
+		(exclude_from_sim no)
+		(at 12.7 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "209d5d56-0c1a-57a1-a3b9-0a8c7f6c0fe7")
+	)
+	(text "[NOT DECIDED] can: read the code at the end of the chain at the chain-end test pad (TP801) with a probe, after all 50 LEDs. Source: LED chain sheet comments, DC-124. Status: stated by a worker, not"
+		(exclude_from_sim no)
+		(at 12.7 94.615 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "40d45f6b-d903-51b8-b2e5-82572003d48b")
+	)
+	(text "        decided"
+		(exclude_from_sim no)
+		(at 12.7 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9aca94bc-b07d-5dc7-904e-ce86c597490c")
+	)
+	(text "[NOT DECIDED] can: address the LEDs by the star's outline (the LED map): chain LEDs 1 to 25 run round the front outline as seen from the front, from the neck where the stem joins back to the neck, so"
+		(exclude_from_sim no)
+		(at 12.7 98.425 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5284c39a-2f1f-56e0-afa7-7d4eebbc846a")
+	)
+	(text "        LED 1 and LED 25 flank the neck; chain LEDs 26 to 50 run round the back outline as seen from the back, from the neck back to the neck, so LED 25 + q sits behind front LED 26 - q (LED 26 behind"
+		(exclude_from_sim no)
+		(at 12.7 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0d14a273-bec8-5b99-9eb9-5d18ff4338e7")
+	)
+	(text "        LED 25, LED 50 behind LED 1), each back LED offset at least 5 mm along the outline from the front LED it is behind; five LEDs to each star point, the third of each five at the tip; a chase"
+		(exclude_from_sim no)
+		(at 12.7 102.235 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ac3a2d20-adc9-5e74-83f2-813f394625b3")
+	)
+	(text "        that sends index k to LED k and LED 25 + k at once turns the same way to a viewer of either face; the exact positions are fixed at placement. Source: DC-174, DC-175, DC-181, BR-04-04. Status:"
+		(exclude_from_sim no)
+		(at 12.7 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0d482c2e-cc98-5691-a81e-5bc26b19bfa5")
+	)
+	(text "        stated by a worker, not decided"
+		(exclude_from_sim no)
+		(at 12.7 106.045 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "56405d6e-8f8a-53bb-b516-1b78bf539c86")
+	)
+	(text "Microcontroller"
+		(exclude_from_sim no)
+		(at 12.7 109.855 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "45845503-fa20-546c-99d8-2183e5360223")
+	)
+	(text "[DECIDED] must: keep every unused pin (pins 1, 2, 3, 8 to 13, 15, 16 and 20) in analog mode, as it is from reset, with nothing tied on the board except R902 on pin 16 (DC-162); reads nothing;"
+		(exclude_from_sim no)
+		(at 12.7 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bef7ac10-1d3f-563e-9f33-de13844afa10")
+	)
+	(text "        threshold none; respond at start-up and never change them. The two sources read differently, both listed: AN5673 Rev 3 section 5.6 p25 says unused I/Os 'should not be left free' and should be"
+		(exclude_from_sim no)
+		(at 12.7 113.665 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "638306f5-9f2d-5373-8df8-b462e1b77555")
+	)
+	(text "        held at 0 or 1 by an external or internal pull-up or pull-down, or set as outputs (DS-1131, DS-1268); DS13866 Rev 5 section 5.3.5 p47 says floating pins 'must either be configured in analog"
+		(exclude_from_sim no)
+		(at 12.7 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "56bedeb3-9fc0-508c-b5d0-32a114230047")
+	)
+	(text "        mode, or forced internally to a definite digital value' (DS-1216); DC-160 chose analog mode, which meets the datasheet's reading; DC-272 confirms the duty (analog or pulled). Source: DC-143,"
+		(exclude_from_sim no)
+		(at 12.7 117.475 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2cd5416b-6968-50eb-bd3f-e7e53a0201f1")
+	)
+	(text "        DC-160, DC-162, DC-272, DS-1101, DS-1114, DS-1131, DS-1216, DS-1268, DS-1279, BR-04-29 SR-07. Status: decided with the user (DC-160)"
+		(exclude_from_sim no)
+		(at 12.7 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b08d8e85-f37a-5af2-97a5-62a185d5a622")
+	)
+	(text "[NOT DECIDED] can: leave PA11 (pin 16) with no internal pull: R902 (10 kOhm to ground) now holds it low on the board, for its Schmitt trigger that stays on in analog mode (errata 2.2.2); the earlier"
+		(exclude_from_sim no)
+		(at 12.7 121.285 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "361fc935-8b5b-5f79-a174-cf0b8b85d8e6")
+	)
+	(text "        firmware duty of a weak internal pull is withdrawn. Source: DC-162, DS-1165, DS-1294, Microcontroller sheet comments. Status: stated by a worker, not decided"
+		(exclude_from_sim no)
+		(at 12.7 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c56ecbf6-d5a2-503e-b54b-3c3363b0a962")
+	)
+	(text "[NOT DECIDED] must: leave PA12 (pin 17) as an input or in analog mode and never drive it low: R901 holds it high for the bootloader of a blank part; no internal pull-down on it; reads nothing;"
+		(exclude_from_sim no)
+		(at 12.7 125.095 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "17b68084-27c1-53af-b8c2-f9d3e5269498")
+	)
+	(text "        threshold none; respond at start-up. Source: DC-159, DS-1173, DS-1543, DS-1545. Status: stated by a worker, not decided"
+		(exclude_from_sim no)
+		(at 12.7 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "24b0aff0-ec60-5a15-acf7-02b1155ab38d")
+	)
+	(text "[NOT DECIDED] must: keep the SWD pins as delivered: PA13 SWDIO and PA14 SWCLK in their debug alternate function with their internal pulls, and PF2 as NRST (NRST_MODE as delivered); reads nothing;"
+		(exclude_from_sim no)
+		(at 12.7 128.905 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "584099e7-8650-5585-a5c5-0c4f143ab712")
+	)
+	(text "        threshold none; respond always, so the J-Link can connect under reset. Source: DS-1102, DS-1127, DS-1149, DS-1162, DC-140, DC-142, BR-03-08. Status: stated by a worker, not decided"
+		(exclude_from_sim no)
+		(at 12.7 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c9a3475f-b914-5e01-a9b0-9b8228f0cf15")
+	)
+	(text "[NOT DECIDED] must: leave the boot option bytes as delivered (nBOOT_SEL = 1, so the BOOT0 level on the SWCLK pin is ignored and the part boots from flash); reads nothing; threshold none; respond never"
+		(exclude_from_sim no)
+		(at 12.7 132.715 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cadc088d-1054-5aa1-bc17-aef28754ee63")
+	)
+	(text "        to change them. Source: DS-1122, DS-1150, DS-1159, DC-140. Status: stated by a worker, not decided"
+		(exclude_from_sim no)
+		(at 12.7 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dff0b5a7-98e3-5d61-8e9c-981f0c528e36")
+	)
+	(text "[DECIDED] must: never set readout protection Level 2: it disables debug for good and cannot be undone; reads nothing; threshold none; respond never. Source: DS-1083, DS-1147, DS-1172, DC-136. Status:"
+		(exclude_from_sim no)
+		(at 12.7 136.525 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3d13b2c1-9a00-5c8f-83ff-05432ce7b5d7")
+	)
+	(text "        decided with the user (DC-136)"
+		(exclude_from_sim no)
+		(at 12.7 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "67f14357-d6b9-58bb-b959-03b85b60e1c1")
+	)
+	(text "[NOT DECIDED] must: after programming a blank part, give it a power-on reset or set OBL_LAUNCH, so the empty-flash flag clears and the part boots the new firmware; reads nothing; threshold none;"
+		(exclude_from_sim no)
+		(at 12.7 140.335 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a004649e-a7b0-5336-9da1-ff36b2a71e02")
+	)
+	(text "        respond once after the first programming. Source: DS-1126, DS-1143. Status: stated by a worker, not decided"
+		(exclude_from_sim no)
+		(at 12.7 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "63c20df4-12ae-598f-84e3-3253b8bd5bad")
+	)
+	(text "[NOT DECIDED] must: program option bytes only with a steady supply, no pending watchdog and a clean reset line; reads nothing; threshold none; respond whenever option bytes are written. Source:"
+		(exclude_from_sim no)
+		(at 12.7 144.145 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8e67acc1-eb2b-527b-846b-e4bc06d1fb3b")
+	)
+	(text "        DS-1145. Status: stated by a worker, not decided"
+		(exclude_from_sim no)
+		(at 12.7 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e3080147-5b85-57ec-99a3-63ecacab6736")
+	)
+	(text "[NOT DECIDED] must: turn on the brown-out reset at level 3 in the option bytes (as delivered it is off and the part resets at VPDR 1.88 to 1.96 V, below the 2.0 V operating minimum); level 3 rises at"
+		(exclude_from_sim no)
+		(at 12.7 147.955 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "74d645f5-f1c2-5806-aad1-0fada05d1eb8")
+	)
+	(text "        2.50 to 2.68 V and falls at 2.40 to 2.58 V, 0.419 V below the +3V3 minimum of 3.10 V; never set a falling threshold above the rising one; reads VDD; threshold level 3; respond in the option"
+		(exclude_from_sim no)
+		(at 12.7 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3a21dcc9-1acb-57ce-93b7-83a809ed1a7d")
+	)
+	(text "        bytes. Source: DC-162, DS-1092, DS-1112, DS-1118, DS-1153, DS-1154, DS-1206 to DS-1210, DS-1260, DC-142, calculation mcu_supply. Status: stated by a worker, not decided"
+		(exclude_from_sim no)
+		(at 12.7 151.765 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c926149f-9697-5704-98e1-e848df788260")
+	)
+	(text "[NOT DECIDED] must: handle runaway conditions (corrupted program counter, unexpected reset, critical data corruption) with the independent watchdog, enabled in hardware by option byte (IWDG_SW cleared"
+		(exclude_from_sim no)
+		(at 12.7 153.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a96c3820-ed07-507a-9078-b2a4a657f6cd")
+	)
+	(text "        to 0, hardware watchdog: it starts by itself at power-on and cannot be stopped by firmware; as delivered IWDG_SW = 1, software watchdog, so the option byte is written when the part is"
+		(exclude_from_sim no)
+		(at 12.7 155.575 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1481c776-9ea6-5081-95bf-92f45ecf606b")
+	)
+	(text "        programmed), and refreshed by the firmware, so a hung program resets and starts the first pattern instead of holding the last LED frame; reads nothing; threshold the watchdog timeout, chosen"
+		(exclude_from_sim no)
+		(at 12.7 157.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3406a79c-d54a-5afb-bc5d-9746e1548982")
+	)
+	(text "        by the firmware author (DC-169); respond within that timeout. Source: DC-162 and DC-169 (enabled in hardware by option byte; the timeout left to the firmware author), DS-1224, RM0490 Rev 6"
+		(exclude_from_sim no)
+		(at 12.7 159.385 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ced54e6-7ee3-5f41-8715-b76541f8af45")
+	)
+	(text "        4.4.1 p66 (factory IWDG_SW = 1), FLASH_OPTR IWDG_SW p84 ('0: Hardware independent watchdog') and 22.3.3 p634 ('the watchdog is automatically enabled at power-on'), Logical design (States:"
+		(exclude_from_sim no)
+		(at 12.7 161.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b4168a4a-b3dd-552e-b6cc-45242d436464")
+	)
+	(text "        firmware hang). Status: stated by a worker, not decided"
+		(exclude_from_sim no)
+		(at 12.7 163.195 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6db0c843-494b-5782-9c79-602adb82fec1")
+	)
+	(text "[NOT DECIDED] must: freeze the watchdog while the debugger halts the core, by setting DBG_IWDG_STOP in DBG_APB_FZ1 (the debug clock, DBGEN, on): as reset the watchdog counter keeps running when the"
+		(exclude_from_sim no)
+		(at 12.7 165.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "97ba0ecb-bf4c-5c66-ba3d-dfe123fb19c3")
+	)
+	(text "        core halts, so a halted debug session would end in a watchdog reset; the register is reset only by a power-on reset, not by a system reset, and the debugger can write it under system reset;"
+		(exclude_from_sim no)
+		(at 12.7 167.005 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dc7798c6-43a4-516a-9b5c-1827de7707e7")
+	)
+	(text "        reads nothing; threshold none; respond before the first halt of a debug session. Source: DC-166, RM0490 Rev 6 22.3.5 p634, 30.9.2 and 30.10 DBG_APB_FZ1 p1011, RCC_APBENR1 DBGEN p150. Status:"
+		(exclude_from_sim no)
+		(at 12.7 168.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "40187eb3-0c46-5347-b54f-16e3544d3980")
+	)
+	(text "        stated by a worker, not decided"
+		(exclude_from_sim no)
+		(at 12.7 170.815 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "344e0ef4-8551-58c8-a1e2-989861ddad25")
+	)
+	(text "[NOT DECIDED] must: apply the errata workarounds that touch this design: a dummy SRAM read after reset; clear DMA flags with HTIFx, TCIFx and TEIFx, not GIFx, while a channel runs; disable SPI in"
+		(exclude_from_sim no)
+		(at 12.7 172.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0797549e-e6c7-5f48-adb6-60a408cce7b8")
+	)
+	(text "        master transmit only when TXE = 1 and BSY = 0; avoid DMAMUX synchronization mode where two channels could overrun; switch HSI48 off if LSI or LSE is the system clock; reads nothing; threshold"
+		(exclude_from_sim no)
+		(at 12.7 174.625 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "507838b5-e4e6-5d4f-8786-08a88e1fa8d1")
+	)
+	(text "        none; respond in the start-up and DMA code. Source: DS-1166, DS-1167, DS-1168, DS-1170, DS-1293. Status: stated by a worker, not decided"
+		(exclude_from_sim no)
+		(at 12.7 176.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0c5ea438-ee9a-5fe8-b223-bb1171eff918")
+	)
+	(text "[NOT DECIDED] must: with SECURE_MUXING_EN reset, keep the two GPIOs that share pin 16 (PA11 and PA9) and pin 17 (PA12 and PA10) from driving against each other; reads nothing; threshold none; respond"
+		(exclude_from_sim no)
+		(at 12.7 178.435 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a127d4d8-995f-57f0-99e9-0463e4d55c9e")
+	)
+	(text "        at start-up. Source: DS-1104, DS-1130, DS-1151. Status: stated by a worker, not decided"
+		(exclude_from_sim no)
+		(at 12.7 180.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "003a10c0-8ebb-5d83-a46e-a882467d430d")
+	)
+	(text "[NOT DECIDED] can: run from HSI48 (48 MHz, 47.92 to 48.40 MHz at 30 C, 1 percent more over 0 to 85 C); after reset the system clock is HSISYS/4, 12 MHz. Source: DS-1157, DS-1179, DS-1219. Status:"
+		(exclude_from_sim no)
+		(at 12.7 182.245 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6b6584d0-33e5-551a-a301-5045bc955dac")
+	)
+	(text "        stated by a worker, not decided"
+		(exclude_from_sim no)
+		(at 12.7 184.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1ad9329f-e1e2-5ca9-8bd1-4f81a800f09a")
+	)
+	(text "[NOT DECIDED] can: force a software reset by setting SYSRESETREQ. Source: DS-1121. Status: stated by a worker, not decided"
+		(exclude_from_sim no)
+		(at 12.7 186.055 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "195ddccd-f4c3-56c1-b9eb-72513d2f4cea")
+	)
+	(text "Across modules"
+		(exclude_from_sim no)
+		(at 12.7 189.865 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "46600061-83a2-5065-9106-843c84a5511e")
+	)
+	(text "[DECIDED] must: start the first pattern at every power-up, whether from the switch, plugging in or a heat trip; reads nothing; threshold none; respond within the first frame after start-up. Source:"
+		(exclude_from_sim no)
+		(at 12.7 191.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0d3bcd15-6b8d-58f0-ac97-f848c6999e18")
+	)
+	(text "        FR-04, Behaviour over time (Start-up, Power lost). Status: decided with the user (DC-026)"
+		(exclude_from_sim no)
+		(at 12.7 193.675 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "940bca8e-ed4b-5e18-beb0-5eff49ed4040")
+	)
+	(embedded_fonts no)
+)

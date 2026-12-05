@@ -1,0 +1,15 @@
+id,scenario,corner,measure,value,limit_low,limit_high,result,source
+MC-01,SS34 stand-in forward voltage at 0.1 A,25C,final v(a),0.342567435,0.31,0.37,pass,datasheets/SS34.pdf Fig.3 p2 SS32~SS35 typical 0.34 V at 0.1 A (read from graph) +/-0.03 V own band
+MC-02,SS34 stand-in forward voltage at 1 A,25C,final v(a),0.454091583,0.41,0.47,pass,datasheets/SS34.pdf Fig.3 p2 typical 0.44 V at 1 A (read from graph) +/-0.03 V own band
+MC-03,SS34 stand-in forward voltage at 3 A,25C,final v(a),0.544998684,,0.55,pass,datasheets/SS34.pdf p1 table VF max 0.55 V at 3.0 A (SS34 column)
+MC-04,SS34 stand-in forward voltage at 10 A,25C,final v(a),0.760020973,0.73,0.83,pass,datasheets/SS34.pdf Fig.3 p2 typical 0.78 V at 10 A (read from graph) +/-0.05 V own band
+MC-05,SMAJ24A stand-in breakdown at IT 1 mA,25C,final v(k),29.4961328,26.7,29.5,pass,datasheets/SMAJ28A.pdf p2 table SMAJ24A VBR 26.70 min 29.50 max at IT 1 mA
+MC-06,SMAJ24A stand-in clamp at IPP 10.3 A,25C,final v(k),38.9012331,38.4,39.4,pass,datasheets/SMAJ28A.pdf p2 table SMAJ24A VC 38.9 V at IPP 10.3 A +/-0.5 V own band
+MC-07,CL31B106KBHNNNE charge model: capacitance at 12.5 V (uF),25C,value i(v1) at 3.5m scale -1000,4.5464125,4.33,4.59,pass,datasheets/CL31B106KBHNNNE_dc-bias.txt between 11.968 V -53.416 % and 12.5625 V -55.656 %: 4.46 uF at 12.5 V by interpolation; +/-3 % own band (the charge table is piecewise linear so the model gives the segment's average capacitance)
+MC-08,CL31B106KBHNNNE charge model: capacitance at 0.5 V (uF),25C,value i(v1) at 0.5m scale -1000,10.0895505,9.89,10.29,pass,datasheets/CL31B106KBHNNNE_dc-bias.txt 0.5 V +0.947 % of 10 uF = 10.09 uF +/-2 % own band
+MC-09,AP64200 stand-in input current at 12 V and 0.977 A out (efficiency point),eta 0.94,value i(vin) at 5.5m scale -1,0.43170656,0.4274,0.4360,pass,datasheets/AP64200SP-13.pdf Fig.4 p7 eta 94 % at 1 A (read from graph): 4.984 x 0.977 / (0.94 x 12) + IQ 25 uA = 0.4317 A +/-1 %
+MC-10,AP64200 stand-in soft-start: 50 % of VOUT after EN high,EN at 0.1 ms,cross v(vo) 2.492 rise,0.0011014058,1.045m,1.155m,pass,datasheets/AP64200SP-13.pdf p6 tSS 2 ms typ (DS-024): half way at 0.1 ms + 1 ms +/-5 % own band
+MC-11,AP64200 stand-in POR: start as VIN rises at 1.2 V/ms,EN 5 V,cross v(vo) 0.01 rise,0.00292179285,2.85m,3.0m,pass,datasheets/AP64200SP-13.pdf p6 POR rising 3.5 V typ (DS-022): 3.5 / 1.2 = 2.917 ms; band 3.42 to 3.6 V own
+MC-12,AP64200 stand-in UVLO: stop as VIN falls at 1.2 V/ms,EN 5 V,cross v(vo) 2.0 fall,0.0124188777,12.33m,12.5m,pass,datasheets/AP64200SP-13.pdf p6 UVLO falling 3.1 V (DS-023): 5 ms + 8.9 / 1.2 = 12.417 ms; band 3.0 to 3.2 V own
+MC-13,AP64200 stand-in EN rising threshold,VIN 12 V,cross v(vo) 0.01 rise,0.00118479285,1.15m,1.25m,pass,datasheets/AP64200SP-13.pdf p6 VEN_H 1.18 V typ 1.25 V max: 1.18 to 1.25 ms at 1 V/ms
+MC-14,MSK12C02 stand-in closed contact at 10 mA,closed,final v(a),0.002,,0.002,pass,datasheets/MSK12C02.pdf p5 contact resistance <= 200 mOhm: <= 2 mV at 10 mA

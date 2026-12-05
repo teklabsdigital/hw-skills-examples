@@ -1,0 +1,25 @@
+path,owner,writer,hash,commit
+hardware/blinky.3dshapes/DC-044A-2.5A-2.0.wrl,script,gen_sch.py (sch),6f6e4ba64c4acded804d01326c940a83b39b9549677cb0352a73429c5fa6b0df,8a87698
+hardware/blinky.3dshapes/DC-044D-2.5A-2.0-SMT.wrl,script,gen_sch.py (sch),45254d6e4494f9f4276f077d5bc5802315feca3dd6cb06ad87192b2733589e76,8a87698
+hardware/blinky.3dshapes/Fuse_Littelfuse_1812L.wrl,script,gen_sch.py (sch),1e17e883657c85ce637c2acf2d1e0c2f39129c1ba732ba4d0a441f861a65a727,8a87698
+hardware/blinky.3dshapes/LED_SK6805MICRO-J_2.7x2.4mm.wrl,script,gen_sch.py (sch),f7f6f9db681501298d83006ebed925c886bec63070b84b0daf114c13934bb044,8a87698
+hardware/blinky.3dshapes/L_Bourns_SRP1038A.wrl,script,gen_sch.py (sch),d915d163e4f49c5be5da87727b53bd74a843c92c604340596c24e90275c63a68,8a87698
+hardware/blinky.3dshapes/SW_Push_XKB_TS-1187A_ABCD.wrl,script,gen_sch.py (sch),d17418450c065782714ff4ddc803b66c62d7239ce4ad597066e431efe35f5b11,8a87698
+hardware/blinky.3dshapes/SW_SPDT_Shouhan_MSK12C02_T4.wrl,script,gen_sch.py (sch),e7b2d64edbbd4f88f84df2eabb0e84a64341af1dc1b89f7b2c59a060dc556d78,8a87698
+hardware/blinky.kicad_dru,script,gen_pcb.py (board),3499d02f5583c106625e776e838a54783ed688a969594c1436ac3d66e8000e73,c5d2743
+hardware/blinky.kicad_pcb,script,gen_pcb.py (board),80f8e97b15b4d02392d5865e9c06cdec518b7f34c03cdcf454313c1275c9aa3f,c5d2743
+hardware/blinky.kicad_pro,script,gen_pcb.py (board),ddde0c5b7ca9a14d50569ce02de32e9c02efa0617a9edcee70d81b96fe79df3f,c5d2743
+hardware/blinky.kicad_sch,script,gen_sch.py (sch),9659dca5f780eaff4682b9e4a0c3dfffbed2aec23319aa9df32c92965d888c37,8a87698
+hardware/blinky.kicad_sym,script,gen_sch.py (sch),3b78b075c6eeefc02a7875a86c08fafc27ed877d4fbe9de4d82c7cd0508bc5c4,8a87698
+hardware/blinky.pretty/DC-044A-2.5A-2.0.kicad_mod,script,gen_sch.py (sch),669b9ede1de902f0ffca03f8f502b31496edfb002bac2c23f7ddb4987cde755c,8a87698
+hardware/blinky.pretty/DC-044D-2.5A-2.0-SMT.kicad_mod,script,gen_sch.py (sch),4fb1ac42b69b739d1e5dc4b26b1a1a544209b8f4b90af84e3c638466a3e2974d,8a87698
+hardware/blinky.pretty/Fuse_Littelfuse_1812L.kicad_mod,script,gen_sch.py (sch),f2d6da594c0e3c70d56ea17d503a3f48dde4c417a8024e31ac815bcb5205f6f1,8a87698
+hardware/blinky.pretty/LED_SK6805MICRO-J_2.7x2.4mm.kicad_mod,script,gen_sch.py (sch),b028c58d988babd3a984f55f595c861f5590bfc2c1efe985977b6191fb0345d9,8a87698
+hardware/blinky.pretty/L_Bourns_SRP1038A.kicad_mod,script,gen_sch.py (sch),ef3adb4b3d89b94ec9b7aed9de7f9f660769cdf60c1c6774a554003a201a6d37,8a87698
+hardware/blinky.pretty/PinHeader_2x05_P1.27mm_Amphenol_20021121.kicad_mod,script,gen_sch.py (sch),5e21097d0b88e7f368eba952bc2d0b1040304be6c0e2ed54f3870c288a9a2db6,8a87698
+hardware/blinky.pretty/SOT-89-3_TabNoNet.kicad_mod,script,gen_sch.py (sch),eb7740d628ca5578ac4684dafb7400c98e8afb359cab490acaba1f6f0b4e1897,8a87698
+hardware/blinky.pretty/SW_Push_XKB_TS-1187A_ABCD.kicad_mod,script,gen_sch.py (sch),6f6d7c9aefcd059d2ce8be87e513d97ea9f5d94321ada3808d7b7de3dd3a6edd,8a87698
+hardware/blinky.pretty/SW_SPDT_Shouhan_MSK12C02_T4.kicad_mod,script,gen_sch.py (sch),f9c600fcd9621580b3ea08f3aa0f7fc1093c6246b0584af91b7576b12cb856e0,8a87698
+hardware/firmware.kicad_sch,script,gen_sch.py (sch),6defd74c6de906188069fb30bbef837c3fc4889d50f76fca638a3e4e68699c8a,8a87698
+hardware/fp-lib-table,script,gen_sch.py (sch),0cf8aec28342edccb34827a6f1a10c011358482fd630dad8abfdb9741b217292,8a87698
+hardware/sym-lib-table,script,gen_sch.py (sch),e22a011856593ed080f89e2d614baf90b678dcda55f9d077a813b0124713b2cc,8a87698

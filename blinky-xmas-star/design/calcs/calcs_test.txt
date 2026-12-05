@@ -1,0 +1,64 @@
+area: as drawn, a stem length meets the allowance pass
+area: planted sweep end 80 mm is over            pass
+area: planted double parts need a longer stem    pass
+area: gap counted                                pass
+area: TSSOP-20 courtyard read as 7.70 x 7.00 mm  pass
+area: planted missing netlist exits 2            pass
+area: planted floor-plan table that differs exits 1 pass
+area: planted part with no zone exits 1          pass
+area: every part has a zone, the table matches   pass
+area: every stem zone leaves room for routing    pass
+area: planted 2 mm controller zone is over full  pass
+area: bypass table holds as drawn                pass
+area: planted C901 on U901.5 is found            pass
+area: planted C701 in the MCU zone is found      pass
+area: planted bypass problem exits 1             pass
+budget: +3V3 inside its limit                    pass
+budget: planted 300 mA on +3V3 is over           pass
+budget: planted 150 LEDs over the fuse hold      pass
+buck_en: as designed, only band and 24 V switch out pass
+buck_en: main exits 1 while items are out        pass
+buck_en: planted narrow spread passes the band   pass
+buck_en: planted 133 kOhm is not centred         pass
+buck_en: planted 1 MOhm top stops the 40 C start pass
+buck_en: planted 100 kOhm top over the switch at 0 C pass
+buck_en: planted 50 kOhm top over the NTC current pass
+buck_fb: as designed passes                      pass
+buck_fb: planted 60.4 kOhm fails                 pass
+input_protection: as designed passes             pass
+input_protection: planted 45.4 V clamp fails     pass
+input_protection: planted 0.30 A hold fails      pass
+buck_parts: as designed passes                   pass
+buck_parts: planted 3.2 A saturation fails       pass
+ldo_3v3: as designed passes                      pass
+ldo_3v3: planted 250 mA load fails               pass
+ldo_3v3: planted 3.6 V output fails              pass
+button: as designed passes                       pass
+button: planted 100 ohm series fails             pass
+button: planted 1 MOhm pull-up fails             pass
+button: planted 3.3 V stand-off fails            pass
+led_data: as designed passes                     pass
+led_data: planted 100 kOhm pull-down fails       pass
+led_data: planted 2.2 kOhm series fails          pass
+led_data: planted 30 mA dICC over the power      pass
+button: planted 100 nF misses the 10 ms bounce   pass
+button: planted 10 uF release too slow           pass
+led_chain: as designed passes                    pass
+led_chain: planted 8 MHz code fails              pass
+led_chain: planted 3-bit zero fails              pass
+led_chain: planted 2.2 kOhm R2 fails             pass
+mcu_supply: as designed passes                   pass
+mcu_supply: planted 100 kOhm PA12 pull fails     pass
+mcu_supply: planted BOR above VDD min fails      pass
+mcu_supply: planted 104 C board fails            pass
+thermal: as designed passes                      pass
+thermal: planted 300 C/W fails                   pass
+buck_cin: six 10 uF as designed pass             pass
+buck_cin: planted 30 uF need fails               pass
+buck_cin: planted -30 % tolerance fails          pass
+buck_cin: effective() four under, six over 20 uF pass
+buck_cin: C214 listed apart as HF, six bulk counted pass
+buck_cin: every +VIN capacitor named, exit 0     pass
+buck_cin: planted unknown +VIN capacitor exits 2 pass
+buck_cin: planted 100 nF in a bulk place not counted, fails pass
+buck_cin: planted two bulk capacitors fails      pass

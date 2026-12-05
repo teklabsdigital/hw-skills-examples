@@ -1,0 +1,30 @@
+Emission limit records, read 2026-12-03 (BR-04-11) by a plain fetch with no login. Used as a yardstick only: no requirement sets an emissions limit (DC-202).
+
+1. Which standard Australia applies
+Source: ACMA, "ACMA-mandated Electromagnetic Compatibility (EMC) standards", dated FEBRUARY 2020 on its cover, served at
+https://www.acma.gov.au/sites/default/files/2026-07/ACMA-mandated%20EMC%20standards.pdf (copy: datasheets/acma_emc-standards-list_2026-12-03.pdf)
+- Part 1 item G1, p4: AS/NZS 61000.6.3 (EN/IEC 61000-6-3), "Equipment intended for use in a residential, commercial, or light-industrial environment that is not covered by one of the product family standards".
+- Part 1 (product family), p6: AS/NZS CISPR 15 (EN 55015, CISPR 15), "Limits and methods of measurement of radio disturbance characteristics of electrical lighting and similar equipment"; applies to "Lighting equipment, lighting accessories such as ballasts, transformers, dimmers"; remark "Testing above 30MHz mandatory".
+- Part 2 serial 7, p7: AS/NZS CISPR 32 (EN 55032, CISPR 32), "Electromagnetic compatibility of multimedia equipment—Emission requirements"; "AS/NZS CISPR 32 replaces AS/NZS CISPR 13 and AS/NZS CISPR 22".
+Reading: a decorative LED star is lighting equipment, so in Australia AS/NZS CISPR 15 is the standard that would apply (own reading; the list does not name decorative lighting). The CISPR 15 limit tables themselves are sold, not published; not fetched.
+
+2. Radiated limits used (CISPR 32 Class B, as the brief asks)
+Source: Texas Instruments, "A Review of EMI Standards, Part 2 – Radiated Emissions", SSZT671, July 2018 (copyright 2023), https://ti.com/lit/pdf/sszt671 (copy: datasheets/ti_sszt671_emi-standards-radiated_2026-12-03.pdf)
+- Figure 4a, p3, "FCC Part 15 and CISPR 22/32 Radiated Limits", 3 m, QPK, RBW 120 kHz: CISPR 32 Class B QPK 40 dBuV/m from 30 to 230 MHz and 47 dBuV/m from 230 MHz to 1 GHz (read from graph).
+- Figure 4b, p3: above 1 GHz, CISPR 32 Class B AVG 50 dBuV/m from 1 to 3 GHz and 54 dBuV/m from 3 to 6 GHz, at 3 m (read from graph).
+- Figure 3, p3, CISPR 11 Group 1 Class B at 10 m: 30 dBuV/m from 30 to 230 MHz, 37 dBuV/m from 230 MHz to 1 GHz (printed on the graph). Used as the 10 m line, equal to the 3 m line less 10 dB.
+- Text p3: "Class B limits for residential or domestic applications are lower by 6dB to 10dB than Class A limits".
+
+3. Radiated limits, the published text (cross-check)
+Source: 47 CFR 15.109, https://www.law.cornell.edu/cfr/text/47/15.109 (LII e-CFR)
+- (a): "the field strength of radiated emissions from unintentional radiators at a distance of 3 meters shall not exceed": 30-88 MHz 100 uV/m (40.0 dBuV/m); 88-216 MHz 150 uV/m (43.5); 216-960 MHz 200 uV/m (46.0); above 960 MHz 500 uV/m (54.0).
+- (c): "the tighter limit applies at the band edges".
+- (g)(2): limits extrapolated with "an inverse linear distance extrapolation factor (20 dB/decade)".
+
+4. Conducted limits used (AC mains port, as a yardstick for the DC jack)
+Source: 47 CFR 15.107, https://www.law.cornell.edu/cfr/text/47/15.107 (LII e-CFR)
+- (a), 50 uH/50 ohm LISN, Class B: 0.15-0.5 MHz QP 66 to 56 dBuV, AV 56 to 46 dBuV ("Decreases with the logarithm of the frequency"); 0.5-5 MHz QP 56, AV 46; 5-30 MHz QP 60, AV 50. "The lower limit applies at the band edges."
+- These are the same figures as CISPR 22/32 Class B mains-port limits (from memory, not verified; the TI article does not print the conducted table).
+- No DC-port limit was found in a published page; the AC-port line is a yardstick only, since the 12 V plug pack stands between the board and the mains.
+
+Not fetched: CISPR 15 and CISPR 32 themselves (sold by IEC and Standards Australia).

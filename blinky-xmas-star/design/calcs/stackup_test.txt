@@ -1,0 +1,52 @@
+PASS  IPC-2152 fit: 10 A at 20 C gives 513.1 sq mil (smps-us record's own example)  (513.1)
+PASS  IPC-2221 rise solved back to its current  (1.000000 A)
+PASS  IPC-2152 fit rise solved back to its area
+PASS  Hammerstad against TI SCAA082A Table 2 / 1.3.2 (0.5 mm, 1.5 mm, 4.6: 105 ohm, eps_eff 3.046), within 5 %  (107.9 ohm, 3.128)
+PASS  resistivity at 20 C is rho20
+PASS  verdict inside (max)
+PASS  verdict at the margin (max)
+PASS  verdict outside (max)
+PASS  verdict inside (min)
+PASS  verdict at the margin (min)
+PASS  verdict outside (min)
+PASS  pinned +5V drop to the far LED = 0.0674  (0.06741)
+PASS  pinned +5V trunk entry at C825 = 3.495  (3.495)
+PASS  pinned +5V trunk up the stem = 1.607  (1.607)
+PASS  pinned +VIN tracks D101 to buck = 0.747  (0.7468)
+PASS  pinned 12 V lead J101 to D101 = 0.747  (0.7468)
+PASS  pinned Buck GND zone = 2.51  (2.506)
+PASS  pinned Buck SW zone = 1.39  (1.389)
+PASS  pinned Buck VIN zone = 1.8  (1.8)
+PASS  pinned Buck VOUT zone = 3.12  (3.12)
+PASS  pinned Buck input GND zone = 2.06  (2.055)
+PASS  pinned Far LED VDD = 4.785  (4.785)
+PASS  pinned LED data line: R702 against Z0 = 504.9  (504.9)
+PASS  pinned Spacing: 12 V copper (IPC-2221B B2) = 0.161  (0.161)
+PASS  pinned Star +5V plane (front) = 0.0509  (0.05088)
+PASS  pinned Star GND plane (back) = 0.1218  (0.1218)
+PASS  pinned Stem GND (back pour) = 0.1758  (0.1758)
+PASS  pinned Vias: +VIN (each at the full input) = 8.53  (8.526)
+PASS  pinned Vias: buck GND field = 2.3  (2.301)
+PASS  pinned _plane_pF = 74.2  (74.18)
+PASS  pinned verdict counts {'inside': 26, 'at the margin': 1, 'cannot tell': 1, 'info (small)': 1}  ({'inside': 26, 'at the margin': 1, 'cannot tell': 1, 'info (small)': 1})
+PASS  the one item at the margin is the +VIN vias
+PASS  two runs give the same text
+PASS  summary sits above the detail
+PASS  the paragraph names the warmest path from the results
+PASS  planted: stem GND cut to 0.12 mm is outside  (25.7 C)
+PASS  planted: an outside item is counted (exit 1)
+PASS  planted: a 0.11 mm 12 V gap is at the margin
+PASS  planted: a 0.08 mm 12 V gap is outside
+PASS  planted: the VOUT zone necked to 0.40 mm is outside  (11.5 C)
+PASS  planted: a 19 mm SWD line is at the margin
+PASS  planted: a 30 mm SWD line is outside
+PASS  planted: the split scan finds a 0.26 mm neck that a later lost piece hides  (0.26 mm)
+PASS  planted: the old bisection misses that neck (the fault FD-678 names)  (1.99 mm)
+PASS  planted: no change below the top gives the top
+PASS  planted: a change in the first coarse step gives a fine width
+PASS  planted: a change at the first fine step gives 0
+PASS  planted: the buck GND zone necked to the scanned 0.26 mm is outside  (19.8 C)
+PASS  planted: that neck is counted outside (exit 1)
+SKIP  geometry neck (pcbnew not importable; run this file with KiCad's Python too)
+PASS  planted: a missing zone is refused
+stackup_test: 0 failed

@@ -1,0 +1,42 @@
+Record: Wikipedia 'Microstrip', characteristic impedance section: Wheeler and Hammerstad formulas and the effective dielectric constant (excerpt of the article's wikitext, lines 28 to 64)
+Source: https://en.wikipedia.org/w/index.php?title=Microstrip&action=raw
+Read on: 2026-12-04 (BR-04-27), HTTP 200, plain fetch with no login.
+The page itself is not kept here: third-party documents are not committed (DC-012).
+----
+
+== Characteristic impedance ==
+A closed-form approximate expression for the quasi-static [[characteristic impedance]] of a microstrip line was developed by [[Harold Alden Wheeler|Wheeler]]:<ref name="wheeler1964">{{cite journal |first=H. A. |last=Wheeler |author-link=Harold Alden Wheeler |title=Transmission-line properties of parallel wide strips by a conformal-mapping approximation |journal=IEEE Transactions on Microwave Theory and Techniques |volume=MTT-12 |issue= 3|pages=280–289 |date=May 1964|bibcode=1964ITMTT..12..280W |doi=10.1109/TMTT.1964.1125810 }}</ref><ref name="wheeler1965">{{cite journal |first=H. A. |last=Wheeler |author-link=Harold Alden Wheeler |title=Transmission-line properties of parallel strips separated by a dielectric sheet |journal=IEEE Transactions on Microwave Theory and Techniques |volume=MTT-13 |issue= 2|pages=172–185 |date=March 1965|bibcode=1965ITMTT..13..172W |doi=10.1109/TMTT.1965.1125962 }}</ref><ref name="wheeler1977">{{cite journal |first=H. A. |last=Wheeler |author-link=Harold Alden Wheeler |title=Transmission-line properties of a strip on a dielectric sheet on a plane |journal=IEEE Transactions on Microwave Theory and Techniques |volume=MTT-25 |issue= 8|pages=631–647 |date=August 1977|bibcode=1977ITMTT..25..631W |doi=10.1109/TMTT.1977.1129179 }}</ref>
+: <math>Z_\textrm{microstrip} = \frac{Z_{0}}{2 \pi \sqrt{2 (1 + \varepsilon_\text{r})}} \mathrm{ln}\left( 1 + \frac{4 h}{w_\textrm{eff}} \left( \frac{14 + 8/\varepsilon_\text{r}}{11} \frac{4 h}{w_\textrm{eff}} + \sqrt{\left( \frac{14 + 8/\varepsilon_\text{r}}{11} \frac{4 h}{w_\textrm{eff}}\right)^{2} + \pi^{2} \frac{1 + 1/\varepsilon_\text{r}}{2}}\right)\right),</math>
+where {{math|''w''<sub>eff</sub>}} is the ''effective width'', which is the actual width of the strip, plus a correction to account for the non-zero thickness of the metallization:
+: <math>w_\textrm{eff} = w + t \frac{1 + 1/\varepsilon_\text{r}}{2 \pi} \ln\left( \frac{4 e}{\sqrt{\left(\frac{t}{h}\right)^2 + \left(\frac{1}{\pi} \frac{1}{w/t + 11/10}\right)^2}}\right).</math>
+
+Here {{math|''Z''<sub>0</sub>}} is the [[impedance of free space]], {{math|''ε''<sub>r</sub>}} is the [[relative permittivity]] of substrate, {{math|''w''}} is the width of the strip, {{math|''h''}} is the thickness ("height") of substrate, and {{math|''t''}} is the thickness of the strip metallization.
+
+This formula is asymptotic to an exact solution in three different cases:
+# <math>w \gg h</math>, any {{math|''ε''<sub>r</sub>}} (parallel plate transmission line),
+# <math>w \ll h</math>, {{math|''ε''<sub>r</sub> {{=}} 1}} (wire above a ground-plane), and
+# <math>w \ll h</math>, <math>\varepsilon_\text{r} \gg 1</math>.
+
+It is claimed that for most other cases, the error in impedance is less than 1%, and is always less than 2%.<ref name="wheeler1977"/> By covering all aspect-ratios in one formula, Wheeler 1977 improves on Wheeler 1965<ref name="wheeler1965"/> which gives one formula for {{math|''w''/''h'' > 3.3}} and another for {{math|''w''/''h'' ≤ 3.3}} (thus introducing a discontinuity in the result at {{math|''w''/''h'' {{=}} 3.3}}).
+
+[[Harold Alden Wheeler|Harold Wheeler]] disliked both the terms 'microstrip' and 'characteristic impedance', and avoided using them in his papers.
+
+A number of other approximate formulae for the characteristic impedance have been advanced by other authors. However, most of these are applicable to only a limited range of aspect-ratios, or else cover the entire range piecewise.
+
+In particular, the set of equations proposed by Hammerstad,<ref>{{cite conference|title=Equations for Microstrip Circuit Design|conference=1975 5th European Microwave Conference|pages=268–272|author1=E. O. Hammerstad|year=1975|doi=10.1109/EUMA.1975.332206}}</ref> who modifies on Wheeler,<ref name="wheeler1964"/><ref name="wheeler1965"/> are perhaps the most often cited:
+: <math>Z_\textrm{microstrip} =
+\begin{cases}
+\dfrac{Z_0}{2 \pi \sqrt{\varepsilon_\textrm{eff}}} \ln\left( 8 \dfrac{h}{w} + \dfrac{w}{4h} \right), & \text{when }\dfrac{w}{h} \leq 1 \\
+\dfrac{Z_0}{\sqrt{\varepsilon_\textrm{eff}} \left[ \frac{w}{h} + 1.393 + 0.667 \ln\left( \frac{w}{h} + 1.444 \right) \right] }, & \text{when }\dfrac{w}{h} \geq 1
+\end{cases}</math>
+where {{math|''ε''<sub>eff</sub>}} is the effective dielectric constant, approximated as:<ref>{{Cite book |last1=Garg |first1=Ramesh |url=https://ieeexplore.ieee.org/document/9101138 |title=Microstrip Lines and Slotlines |last2=Bahl |first2=Inder |last3=Bozzi |first3=Maurizio |date=2013 |publisher=Artech House |isbn=978-1-60807-535-5 |edition=3rd |location=Boston {{!}} London |publication-date=2013 |pages=95 |language=English}}</ref>
+: <math>\begin{align}
+\varepsilon_\textrm{eff} &=
+\frac{ \varepsilon_\textrm{r} + 1}{2} + \frac{ \varepsilon_\textrm{r} - 1}{2} q \\
+q &= \frac{1}{ \sqrt{1 + 12 (h/w)} } + q_2 \\
+q_2 &= 
+\begin{cases} 
+0.04\bigg(1-\dfrac{w}{h}\bigg)^2, & \text{when }\dfrac{w}{h} \leq 1 \\ 
+0, & \text{when }\dfrac{w}{h} \geq 1 \\
+\end{cases}  .\\
+\end{align}</math>

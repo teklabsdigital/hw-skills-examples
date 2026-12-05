@@ -1,0 +1,193 @@
+(footprint "Fuse_Littelfuse_1812L"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Littelfuse 1812L series PTC, 1812L075/33DR; pads from the maker's Pad Layout (DS-861): 1.78 x 3.15 mm, 3.45 mm apart between inner edges; body A 4.73 x B 3.41 x C 1.55 mm maximum (DS-860)")
+	(tags "Fuse_Littelfuse_1812L")
+	(property "Reference" "REF**"
+		(at 0 -3.075 0)
+		(layer "F.SilkS")
+		(uuid "56a0ece6-aae9-5934-8a82-73959649408c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Fuse_Littelfuse_1812L"
+		(at 0 3.075 0)
+		(layer "F.Fab")
+		(uuid "9c3dcf7e-0f8d-5f4d-8a08-0a5ff3d01450")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1505c9ad-9a29-5660-acc6-988bcec17ff4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9817aea1-5db7-565e-a5f1-6dbbb6436f17")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.475 -1.815)
+		(end 1.475 -1.815)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "76a4387d-d31c-5b18-8cfe-347c9c14dd30")
+	)
+	(fp_line
+		(start -1.475 1.815)
+		(end 1.475 1.815)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7c95c954-6174-5117-89f2-b3d440261237")
+	)
+	(fp_line
+		(start -4.01 -2.08)
+		(end 4.01 -2.08)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ca4fcf53-dfa1-59ce-943b-b18fbfefc8af")
+	)
+	(fp_line
+		(start 4.01 -2.08)
+		(end 4.01 2.08)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ba42d9b5-fefd-54bf-9d6a-cd407eb45a2c")
+	)
+	(fp_line
+		(start 4.01 2.08)
+		(end -4.01 2.08)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b8db0610-938e-58e6-a380-3fcf2aa48a76")
+	)
+	(fp_line
+		(start -4.01 2.08)
+		(end -4.01 -2.08)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e88e7b4b-1510-5567-bcf6-8226c2555b7b")
+	)
+	(fp_line
+		(start -2.365 -1.705)
+		(end 2.365 -1.705)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b3325271-23e4-545a-a99a-2a51262ff5ad")
+	)
+	(fp_line
+		(start 2.365 -1.705)
+		(end 2.365 1.705)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "16ec8844-94c1-51e4-a4b3-70fdc5111373")
+	)
+	(fp_line
+		(start 2.365 1.705)
+		(end -2.365 1.705)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3909b953-ff05-50c2-a2c8-34b3726b34f4")
+	)
+	(fp_line
+		(start -2.365 1.705)
+		(end -2.365 -1.705)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f4e5784e-0a03-5210-8633-5f2a8065c6e0")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "37dbaeac-9ce9-5d2c-8c5b-2a81e213c733")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.615 0)
+		(size 1.78 3.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "54d61f7c-8052-5fca-87ac-8e8b28b4bc0a")
+	)
+	(pad "2" smd rect
+		(at 2.615 0)
+		(size 1.78 3.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "67d47fb1-e089-58d6-9fd6-9adc141f4a00")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/blinky.3dshapes/Fuse_Littelfuse_1812L.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

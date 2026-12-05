@@ -1,0 +1,5 @@
+rail,kind,voltage,source,note
++VIN,supply,10.8 to 24,"J101 through F101 and D101 (SS34), after the input protection","live whenever the adaptor is in: the power switch is on the buck enable (DC-071); 12 V adaptor less 5 % and the diode at the low end (own figure; the adaptor is not read, TC-027), a regulated 24 V adaptor survived at the high end (DC-067, DC-111); loads U201 and the EN divider; D102 (SMAJ24A) clamps it"
++5V,supply,5.0,U201 AP64200SP-13 buck,"4.98 V nominal from the 0.8 V reference and 52.3 k / 10 k (DS-124, DS-002); off when SW601 is off; loads the 50 LEDs, U701, U401 and the 5 V guard; at most 0.98 A at full white (design/calcs/power_budget.py)"
++3V3,supply,3.3,U401 HT7333-A from +5V,"fed only from +5V (DC-090); 3.201 to 3.399 V (DS-537); loads U901, the button and SWD pulls, the SWD VTref sense; about 5.5 mA (design/calcs/power_budget.py)"
+GND,ground,0,,"one ground: J101 sleeve, solid copper on the back (DC-057); the HT7333-A single ground point (DC-115) and the buck's grounding are layout rules at ST7"

@@ -1,0 +1,225 @@
+(footprint "SW_Push_XKB_TS-1187A_ABCD"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "XKB TS-1187A-B-A-B tact switch; pads from the maker's P.C.B LAYOUT TOP VIEW (DS-1031): 7.0 outside and 5.0 inside across, 4.5 outside and 3.0 inside down, so 1.0 x 0.75 mm pads at +/-3.0, +/-1.875 mm; numbered with the drawing's terminal letters A (top left), B (top right), C (bottom left), D (bottom right), A-B and C-D joined inside (DS-1022)")
+	(tags "SW_Push_XKB_TS-1187A_ABCD")
+	(property "Reference" "REF**"
+		(at 0 -3.825 0)
+		(layer "F.SilkS")
+		(uuid "c8b54def-7d62-5aab-ad77-52895f27c3e1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SW_Push_XKB_TS-1187A_ABCD"
+		(at 0 3.825 0)
+		(layer "F.Fab")
+		(uuid "13ce99c4-bdb9-5315-acf4-3e72d4b25ee2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3c6f4c6b-eb0c-5c11-8ae8-ffda8e8f1251")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bf844aac-821a-56d9-8aeb-bb46964da843")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.685 -2.685)
+		(end 2.685 -2.685)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6b8532c4-2eab-5ace-87e3-1efbd3ed89d9")
+	)
+	(fp_line
+		(start 2.685 -1.25)
+		(end 2.685 1.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "48011672-3cbb-58ae-b5e3-6803e8684698")
+	)
+	(fp_line
+		(start -2.685 2.685)
+		(end 2.685 2.685)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c9e00f6e-6703-522e-8e48-f12591ec8476")
+	)
+	(fp_line
+		(start -2.685 -1.25)
+		(end -2.685 1.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4d1c6e52-3224-58bb-8827-f4fe46f413a9")
+	)
+	(fp_line
+		(start -4 -2.83)
+		(end 4 -2.83)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "eaf5db6d-c4b5-5f11-ba92-87465e88d7f6")
+	)
+	(fp_line
+		(start 4 -2.83)
+		(end 4 2.83)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9574896d-5607-5f04-a325-29fa0f4a75a6")
+	)
+	(fp_line
+		(start 4 2.83)
+		(end -4 2.83)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c68b170a-cfaa-5704-a28b-89364902e0f0")
+	)
+	(fp_line
+		(start -4 2.83)
+		(end -4 -2.83)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c3779fa0-ec3e-5050-87e5-f30f39a56dff")
+	)
+	(fp_line
+		(start -2.575 -2.575)
+		(end 2.575 -2.575)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9b81def1-24f7-5eef-b1d7-881854e99664")
+	)
+	(fp_line
+		(start 2.575 -2.575)
+		(end 2.575 2.575)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "196a5620-b374-5754-a261-8bc9ffbdfaee")
+	)
+	(fp_line
+		(start 2.575 2.575)
+		(end -2.575 2.575)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "32a95189-4c20-5f43-a4c0-e6b056aa1d1f")
+	)
+	(fp_line
+		(start -2.575 2.575)
+		(end -2.575 -2.575)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1b85e524-e6e0-5d42-9428-29bc29e5a984")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "eb3acbba-60c8-54f2-8abd-20fe7f13789e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "A" smd rect
+		(at -3 -1.875)
+		(size 1 0.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3c3b368e-e1c0-5211-ace7-254c373b1a33")
+	)
+	(pad "B" smd rect
+		(at 3 -1.875)
+		(size 1 0.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ff99f8b7-ea14-5dd2-ae84-8a65552666dd")
+	)
+	(pad "C" smd rect
+		(at -3 1.875)
+		(size 1 0.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4cb98ac8-01ab-50ec-bfd3-e0947998497d")
+	)
+	(pad "D" smd rect
+		(at 3 1.875)
+		(size 1 0.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "72bad5de-a447-5eab-b41f-4bc493b802b1")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/blinky.3dshapes/SW_Push_XKB_TS-1187A_ABCD.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

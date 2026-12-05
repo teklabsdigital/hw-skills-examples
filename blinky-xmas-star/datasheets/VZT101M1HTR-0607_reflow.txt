@@ -1,0 +1,96 @@
+
+===== page 1 =====
+Product Guide
+Reflow Conditions for SMD Type
+● Recommended Land Pattern and Size
+Unit: mm
+Land size
+Land size
+Case size
+G Y
+G Y Case size
+X G Y X
+4φ 1.0 2.6 10φ 4.0 4.0 2.5
+X
+5φ 1.4 3.0
+12.5φ 4.0 6.0
+1.6
+6.3φ 1.9 3.5 16φ 6.0 7.0 3.2
+8×6.5 2.1 4.0 18φ 6.0 8.0
+: pad
+8φ 3.0 3.5 2.5
+● Recommended Soldering Methods
+Method Reflow soldering Soldering iron Flow soldering
+Advisability Recommended Recommended Not Recommended
+● Reflow Profile for Pb-free Assembly
+● Test Conditions
+Type Non-solid capacitor OP-CAP Hybrid
+Rated Voltage (V) 4 ~ 50 4 ~ 50 63 up 4 ~ 100 160 up --- ---
+Case Diameter (mm) 4 ~ 6.3
+with 4.5 mm 4 ~ 6.3 4 ~ 6.3 8 ~ 18 12.5 up --- ---
+Preheat
+Temp.
+(T1 ~ T2, ℃) 150 ~ 180 150~200 150 ~ 180
+Duration
+Time (t1)
+(max., secs) Temp.
+(T3, ℃) 120 230 217 230 100 217 217 230 217 180 217 230 200 120
+217 230
+Peak
+Time (max., secs) Temp.
+(T4, ℃) t2c t2b t2c t2b t2b t2c t2b t2b t2c t2a t2b t2c
+30 250 90 60 260* 60 250 60 40 250 40 240 70 250 60 260 70 50 250 40
+260
+Time
+(t3, secs) Reflow cycles 5 5 5
+1 2 or less 2 1 2 1
+(1) Method is as follows.
+Reflow soldering condition.
+The following temperature profile
+condition should be observed for
+soldering. (For higher temperature,
+pleases contact us after measuring the
+capacitor’s product temperature profile
+at your side.
+Product temperature will rise slower as
+the product size gets bigger. It is not
+necessary to adjust the reflow furnace
+temperature setting according to the
+product size, for example, φ4 and φ10
+products can be mixed on one PCB for
+reflowing.
+(2) Soldering precautions
+1. Elements related to the reflow soldering
+temperature
+* Product size: The temperature rises
+slower as the size gets bigger.
+* Product location: The center part of
+the PCB tends to have a lower
+temperature than the PCB edges.
+* PCB size: The PCB temperature rises
+slower as the area and/or thickness of
+the PCB gets greater.
+2. Repeated reflowing
+* Avoid reflowing twice if possible.
+* If repeated reflowing is unavoidable,
+contact us after measuring the first
+and the second reflow profiles and
+reflow interval at your side.
+* Do not attempt to reflow three times.
+3. Soldering with soldering iron observe
+the following conditions.
+* The iron tip temperature: 350 ± 5℃
+* Soldering time: 3 +1 / -0 seconds.
+* Please contact our representative if your condition is higher.
+* Please ensure that the capacitor became cold enough to the room temperature (5 ~ 35℃)
+before the second reflow.
+* Consult with us when performing reflow profile in IPC / JEDEC (J-STD-020)
+● Attention for OP-CAP
+Reflow soldering may reduce the capacitance of products before or after soldering even if soldering conditions stipulated in
+Recommendable Reflow Condition are met.
+Though the actual reflow conditions are subject to change depending on the kind of reflow soldering method, please be aware that the peak
+temperature at the top of Al-case and electrode terminals should not exceed peak temperature.
+Particular notice should be given to the time that OP-CAP is heated at 200℃ or higher during reflow.
+If your reflow conditions (temperature and/or duration) exceed the above, OP-CAP may be damaged exhibiting; 50% decrease in
+capacitance, an increase of leakage current, (up to several mA) as well as damage to the exterior of the capacitor.
+All product specifications in the catalog are subject to change without notice. (Cat. 2026E1) 15

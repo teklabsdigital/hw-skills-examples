@@ -1,0 +1,20 @@
+Every capacitor on +VIN (from hardware/blinky.net), and what this check does with it:
+  C101  bulk not fitted -                  not fitted (DC-168): not counted
+  C201  10uF   CL31B106KBHNNNE    10 uF bulk input capacitor (DC-169): counted
+  C202  10uF   CL31B106KBHNNNE    10 uF bulk input capacitor (DC-169): counted
+  C210  10uF   CL31B106KBHNNNE    10 uF bulk input capacitor (DC-169): counted
+  C211  10uF   CL31B106KBHNNNE    10 uF bulk input capacitor (DC-169): counted
+  C212  10uF   CL31B106KBHNNNE    10 uF bulk input capacitor (DC-169): counted
+  C213  10uF   CL31B106KBHNNNE    10 uF bulk input capacitor (DC-169): counted
+  C214  100nF  CC0805KRX7R9BB104  100 nF high-frequency capacitor at U201 VIN pin 2 (DC-272 (1), DC-274 (2)), not bulk: listed, not counted
+Bulk input capacitors counted (fitted, +VIN to GND): C201, C202, C210, C211, C212, C213, 6 x 10 uF CL31B106KBHNNNE
+Nominal: 60.0 uF against DS-176's 20 uF
++VIN                                           change  each, nom   all, -10 %
++VIN lowest, 12 V -5 % less SS34       10.85 V  -49.0 %    5.10 uF     27.54 uF
+12 V                                   12.00 V  -53.5 %    4.65 uF     25.09 uF
+12 V +5 %                              12.60 V  -55.8 %    4.42 uF     23.87 uF
+hot-plug peak, 12.6 V adaptor (BR-03-13) 14.80 V  -63.0 %    3.70 uF     19.98 uF
+wrong 24 V adaptor +5 %                25.20 V  -80.2 %    1.98 uF     10.67 uF
+At 12.6 V: 26.5 uF at nominal tolerance, 23.9 uF at -10 %, against 20 uF (DS-176 read as effective)
+Left out: the temperature change of capacitance (no curve saved for this part), ageing
+inside: effective input capacitance at least 20 uF

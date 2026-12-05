@@ -1,0 +1,20 @@
+Record: Wikipedia 'Capacitance', the parallel-plate capacitor formula and the electric constant (excerpt of the article's wikitext, lines 78 to 92)
+Source: https://en.wikipedia.org/w/index.php?title=Capacitance&action=raw
+Read on: 2026-12-04 (BR-04-27), HTTP 200, plain fetch with no login.
+The page itself is not kept here: third-party documents are not committed (DC-012).
+----
+
+The capacitance can be calculated if the geometry of the conductors and the dielectric properties of the insulator between the conductors are known. Capacitance is proportional to the area of overlap and inversely proportional to the separation between conducting sheets. The closer the sheets are to each other, the greater the capacitance.
+
+An example is the capacitance of a capacitor constructed of two parallel plates both of area  <math display="inline">A</math> separated by a distance <math display="inline">d</math>. If <math display="inline">d</math> is sufficiently small with respect to the smallest chord of <math display="inline">A</math>, there holds, to a high level of accuracy:
+<math display="block">\ C=\varepsilon\frac{A}{d};</math>
+<math display="block">\varepsilon=\varepsilon_0 \varepsilon_\text{r},</math>
+where
+* <math display="inline">C</math> is the capacitance, in farads;
+* <math display="inline">A</math> is the area of overlap of the two plates, in square meters;
+* <math display="inline">\varepsilon_0</math> is the [[vacuum permittivity|electric constant]] {{nowrap|(<math display="inline">\varepsilon_0 \approx 8.854\times 10^{-12} ~ \mathrm{F{\cdot}m^{-1}}</math>);}} 
+* <math display="inline">\varepsilon_\text{r}</math> is the [[relative permittivity]] (also dielectric constant) of the material in between the plates {{nowrap|(<math display="inline">\varepsilon_\text{r} \approx 1</math>}} for air); and
+* <math display="inline">d</math> is the separation between the plates, in meters.
+
+The equation is a good approximation if ''d'' is small compared to the other dimensions of the plates so that the [[electric field]] in the capacitor area is uniform, and the so-called ''fringing field'' around the periphery provides only a small contribution to the capacitance.
+

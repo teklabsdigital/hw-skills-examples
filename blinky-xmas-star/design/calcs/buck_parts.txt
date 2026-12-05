@@ -1,0 +1,17 @@
+RT: Eq. 7 RT[kOhm] = 100000 / fSW[kHz] = 200 kOhm for 500 kHz; fitted 200 kOhm; fSW 450 to 550 kHz (DS-121)
+load: +5V worst 0.980 A at full white (power_budget.py)
+inductor ripple dIL: nominal 0.58 A at 12 V; 0.41 to 1.11 A over VIN 10.8 to 25.2 V, L and fSW corners
+    DS-163 asks dIL 30 % to 40 % of the 2 A maximum load, 0.60 to 0.80 A: nominal at 12 V inside (the datasheet's own Table 1 inductor, DS-049); the corners spread 0.41 to 1.11 A
+inductor peak at full white: 1.53 A, against Isat 12.0 A (DS-1054): inside
+inductor Isat 12.0 A against the converter's current limit max 4.5 A (a short on +5V, DS-116, DC-086): inside
+inductor DCR max 30 mOhm against 'less than 50 mOhm' (DS-168): inside; loss at full white 32 mW
+inductor DC rating 7.5 A against 135 % of the load, 1.32 A (DS-167): inside
+compensation: Eq. 17 (DS-189) with R5 14.0 kOhm and COUT 44 uF nominal gives fC 13.7 kHz; 10 % of fSW min is 45.0 kHz (DS-188): inside
+    Eq. 18 (DS-192) C5 = VOUT COUT / (IOUT R5) at IOUT 2.00 A: 7.8 nF; fitted 5.6 nF (Table 1, DS-049)
+    Eq. 18 (DS-192) C5 = VOUT COUT / (IOUT R5) at IOUT 0.98 A: 16.0 nF; fitted 5.6 nF (Table 1, DS-049)
+output ripple Eq. 10 (DS-177) at the largest dIL: 12.6 mV (COUT nominal, ESR own 5 mOhm)
+input capacitor RMS current at 10.8 V, full white: 0.49 A (own equation I*sqrt(D(1-D))); DS-173 rule of thumb half the maximum load: 0.49 A
+input capacitance 20 uF nominal against 'ceramic of 20 uF or greater' (DS-176): met at nominal (nominal; DC-118)
+terms left out: capacitance under DC bias (DC-118); capacitor ESR (not published; own 5 mOhm); inductance fall with current (graph DS-1055 not read here); FSS jitter +/-6 % (DS-040)
+result: all checks inside their limits
+(exit 0)

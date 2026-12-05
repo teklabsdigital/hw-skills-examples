@@ -1,0 +1,6 @@
+{
+  "project": "blinky",
+  "order_folder": "jlcpcb",
+  "order_options": ["--hand", "--boards", "5"],
+  "checks": ["python3 scripts/checks/through_cap.py --constraint CN-048", "python3 scripts/checks/zone_area.py --constraint CN-034"]
+}

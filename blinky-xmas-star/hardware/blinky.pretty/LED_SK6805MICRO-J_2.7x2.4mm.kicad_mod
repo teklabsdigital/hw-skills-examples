@@ -1,0 +1,285 @@
+(footprint "LED_SK6805MICRO-J_2.7x2.4mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "OPSCO SK6805MICRO-J addressable LED, 2.7 x 2.4 x 1.1 mm; pads from the maker's PCB recommended pad size (DS-651, section 6 p5): four 0.75 x 0.4 mm pads, 1.2 mm between the pad columns and 0.9 mm between the pad rows (inner edges), so centres at +/-0.975, +/-0.65 mm; top view as drawn: 2 DIN top left, 1 GND top right, 3 VDD bottom left, 4 DOUT bottom right (DS-648, DS-651); pin 1 at the chamfered corner (DS-648), marked on the silkscreen. KiCad's LED_SK6805_PLCC4_2.4x2.7mm_P1.3mm is not used: its pads are numbered for another part (1 top left) and are 1.0 x 0.6 mm at 2.0 mm")
+	(tags "LED_SK6805MICRO-J_2.7x2.4mm")
+	(property "Reference" "REF**"
+		(at 0 -2.5 0)
+		(layer "F.SilkS")
+		(uuid "5b1e66a5-b7f6-5e5b-942b-5f5afd4c79a8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LED_SK6805MICRO-J_2.7x2.4mm"
+		(at 0 2.5 0)
+		(layer "F.Fab")
+		(uuid "b3aa7571-8502-5930-b22e-c4d36aba09e8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c1c911e4-4cb1-5a4c-afc9-4e2d3fee9fad")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6c8c0bf1-dbd8-5322-9683-d113cd484b3d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.51 -1.36)
+		(end 1.51 -1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "701e2e0c-8ed2-5327-a56b-076a194a1f64")
+	)
+	(fp_line
+		(start 1.51 -1.36)
+		(end 1.51 -1.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "94946825-2567-5246-b46a-1ec5e04e3555")
+	)
+	(fp_line
+		(start 1.51 -0.2)
+		(end 1.51 0.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "780c301e-37fd-5ee1-8b01-6a41f2829417")
+	)
+	(fp_line
+		(start 1.51 1.1)
+		(end 1.51 1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "563bdb58-9d66-5305-b2b5-5d70650853e3")
+	)
+	(fp_line
+		(start -1.51 1.36)
+		(end 1.51 1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b2481ad3-a824-5b94-9b23-074f50756b8a")
+	)
+	(fp_line
+		(start -1.51 -1.36)
+		(end -1.51 -1.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "30d219ce-6e4a-533b-8d59-c62f01878a5b")
+	)
+	(fp_line
+		(start -1.51 -0.2)
+		(end -1.51 0.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "34f80b1a-0edd-5d30-b659-62b6a219f562")
+	)
+	(fp_line
+		(start -1.51 1.1)
+		(end -1.51 1.36)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4ebda03a-701a-5bb3-8971-34c311b34d1c")
+	)
+	(fp_line
+		(start 1.8 -1.5)
+		(end 1.8 -1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "18a36bff-26c2-5bae-9a95-84bc32869567")
+	)
+	(fp_line
+		(start 1.8 -1.5)
+		(end 1.3 -1.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eb45ba06-6653-55bb-a256-b5bea6d3c9ef")
+	)
+	(fp_line
+		(start -1.85 -1.5)
+		(end 1.85 -1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "555f21eb-42fc-5433-a767-2406f23bd98b")
+	)
+	(fp_line
+		(start 1.85 -1.5)
+		(end 1.85 1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f2287121-b6a8-596b-815c-8aa77e23190e")
+	)
+	(fp_line
+		(start 1.85 1.5)
+		(end -1.85 1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "cd1b46d6-12c8-5c7f-9329-d5fb65ae7868")
+	)
+	(fp_line
+		(start -1.85 1.5)
+		(end -1.85 -1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "80e1adf4-647c-5f5b-8746-cefd2607c35c")
+	)
+	(fp_line
+		(start -1.4 -1.25)
+		(end 1.4 -1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b0e25a15-30b4-51e9-b57a-d7f08dfb2471")
+	)
+	(fp_line
+		(start 1.4 -1.25)
+		(end 1.4 1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "542f807f-1a5f-5dba-a7e3-6ba027934885")
+	)
+	(fp_line
+		(start 1.4 1.25)
+		(end -1.4 1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "22908082-0f23-5fa5-ae8a-bc7d928c5bf9")
+	)
+	(fp_line
+		(start -1.4 1.25)
+		(end -1.4 -1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cf903d4c-2052-59ca-9f9c-8a408fe3dd86")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "c4f482c8-4f88-5da2-811c-2268d4d753ae")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "2" smd rect
+		(at -0.975 -0.65)
+		(size 0.75 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "bcf1bef8-303d-5902-83d4-4a7af340043e")
+	)
+	(pad "1" smd rect
+		(at 0.975 -0.65)
+		(size 0.75 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fdf1f1b1-3854-5134-8d26-0fa5ddecb0d9")
+	)
+	(pad "3" smd rect
+		(at -0.975 0.65)
+		(size 0.75 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "842ae42e-0553-5593-aa9d-257174927596")
+	)
+	(pad "4" smd rect
+		(at 0.975 0.65)
+		(size 0.75 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6bad0741-be3b-5f82-888b-fde114bb10cb")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/blinky.3dshapes/LED_SK6805MICRO-J_2.7x2.4mm.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

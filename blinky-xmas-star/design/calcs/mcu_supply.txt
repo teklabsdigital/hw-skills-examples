@@ -1,0 +1,22 @@
+VDD from +3V3 (ldo_3v3.py)                                       3.099 to 3.515 V  limit 2.0 to 3.6 V (DS-1199)  inside
+  share of the 4.0 V absolute maximum (DS-1186): 88 %; IC supply pins are judged against their operating range (DC-073 item 1, accepted DC-136; FD-259)
+power-on reset released below VDD min                            VPOR max 1.98 V  limit < 3.099 V (DS-1206)  inside
+  BOR level 1: rising 2.05 to 2.18 V, falling 1.95 to 2.08 V; margin to VDD min 0.919 V  usable
+  BOR level 2: rising 2.20 to 2.38 V, falling 2.10 to 2.28 V; margin to VDD min 0.719 V  usable
+  BOR level 3: rising 2.50 to 2.68 V, falling 2.40 to 2.58 V; margin to VDD min 0.419 V  usable
+  BOR level 4: rising 2.80 to 3.00 V, falling 2.70 to 2.90 V; margin to VDD min 0.099 V  usable
+highest BOR rising threshold (level 4) below VDD min             3.00 V  limit < 3.099 V  inside
+VDD fall rate when +5V goes (C on +3V3 / the largest load)       1606 us/V  limit >= 10 us/V (DS-1205)  inside
+  decoupling at VDD: 100 nF + 4.7 uF as DS-1185 draws (the parts are checked on the netlist, not here)
+NRST: RPU 25 to 55 k with C902 90 to 110 nF: time constant 2.25 to 6.05 ms; rises past VIH(NRST) in 2.71 to 7.28 ms after release
+NRST settles above VIH(NRST) at power-on (DS-1252)               3.095 V  limit >= 0.7 VDD max = 2.460 V  inside
+  start-up after +3V3 passes VPOR: tRSTTEMPO 500 us max (DS-1113), then NRST rises as above; the internal reset pulse is at least 20 us (DS-1264)
+PA12 held high by R901 (bootloader RX idle, DS-1173, DS-1545)    2.992 V  limit >= VIH 0.7 VDD max = 2.460 V (DS-1232)  inside
+PA7 output current into R701 and U701 A                          0.36 mA  limit <= 20 mA (DS-1192)  inside
+sum of output currents (PA7 only drives)                         0.36 mA  limit <= 80 mA (DS-1193)  inside
+  PA7 switching current ISW = VDDIO1 x fSW x C (DS-1217): 0.43 mA at most (6.111 MHz, 20 pF with an own 15 pF load), inside the budget's own allowance (power_budget.py)
+junction temperature on a 55 C board (DC-145)                    57.0 C (22.3 mW)  limit <= 105 C (DS-1203)  inside
+  IDD(Run) 4.90 mA max at 48 MHz (DS-1213); budget figure 6.3 mA with peripherals (power_budget.py)
+terms left out: leakage maxima (typical only, DS-1234, taken as the maxima); C901, C903 and C402 loss under DC bias (C402 from ldo_3v3.py; C901 and C903 not known, DC-118); the J-Link's NRST drive (not read); track inductance from C901 and C903 to the pins (board stage, ST7)
+check: all inside
+(exit 0)

@@ -1,0 +1,12 @@
+Junction temperature in C: maker's theta, and with the own two-layer factor 1.5 for the AP64200
+part, case                                        40 C      50 C      70 C      80 C      90 C   limit
+AP64200 12V, 25 % cap, 271 mA (0.12 W)         45/48     55/58     75/78     85/88     95/98       160
+AP64200 12V, full white, 980 mA (0.32 W)       55/62     65/72     85/92     95/102   105/112      160
+SS34 at 12V, full white (0.27 W)               59/59     69/69     89/89     99/99    109/109      125
+AP64200 24V, 25 % cap, 271 mA (0.22 W)         50/55     60/65     80/85     90/95    100/105      160
+AP64200 24V, full white, 980 mA (0.54 W)       64/76     74/86     94/106   104/116   114/126      160
+SS34 at 24V, full white (0.13 W)               49/49     59/59     79/79     89/89     99/99       125
+HT7333-A (16 mW, own theta)                    43/43     53/53     73/73     83/83     93/93       150
+First limit reached (own factor): SS34 at 12V, full white (0.27 W) at 106 C ambient
+Left out: the board's own copper and the star's spread (theta is the maker's test board); the LEDs' own heat raising the local ambient: on the tree-topper the hottest point is the star, not the buck (design/calcs/thermal_topper.py), so TH201 sits on the star's front at the hottest point of the placed board's estimate, with /BUCK_EN and GND run through the neck (DC-181, CN-003), and these junction figures are the stem's parts only; the star's 58.5 C corner at the 25 percent cap in a 40 C room is accepted with a bench check at bring-up, the frame 10 mm (DC-192); inductor ripple loss; temperature effect on efficiency
+all parts inside their limits at 40 C ambient

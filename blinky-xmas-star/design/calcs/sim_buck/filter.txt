@@ -1,0 +1,27 @@
+Input filter option of DC-210: output impedance at +VIN, resonance and Q, and the lead's ripple current (BR-04-13; a calculation, not a simulation)
+  Cin six CL31B106KBHNNNE at 10.85 V: x0.510 of 60 uF = 30.6 uF (maker DC-bias table); converter at full white 5.18 W in from 10.85 V: 0.477 A, negative input resistance -22.7 ohm (constant power, V^2/P)
+  option: L 2.20 uH nominal (1.76 to 2.64), 1.90 uH at 0.5 A read from graph; DCR 0.150 ohm (0.105 to 0.195); C101 100 uF (min 80), ESR 0.34 ohm max at 100 kHz, 0.10 ohm own low figure
+  f0 and Q of the series loop: f0 = 1/(2 pi sqrt(L C)), Q = sqrt(L/C)/R, L = FB101 + cable, C = Cin + C101, R = adaptor + cable + F101 R min + D101 dynamic at 0.477 A + FB101 DCR + C101 ESR share (taken as 0, the least damping); |Z| peak and its Q from the half-power width where |Z| has a peak in 1 kHz to 1 MHz
+  case                                        cable  f0 kHz  Q loop  |Z| peak ohm  f peak kHz  Q |Z|  margin to -22.7 ohm (dB)
+  link, no C101 (fitted build)                A         32.2    0.44        0.366        none      -     35.9
+  link, no C101 (fitted build)                C         21.4    0.32        0.760        none      -     29.5
+  option, L max, DCR min, C min, ESR low      A          8.2    0.37        0.449        none      -     34.1
+  option, L max, DCR min, C min, ESR low      C          7.2    0.23        0.744        none      -     29.7
+  option, L at 0.5 A, DCR nom, C nom, ESR max A          8.5    0.28        0.457        none      -     33.9
+  option, L at 0.5 A, DCR nom, C nom, ESR max C          7.2    0.18        0.694        none      -     30.3
+  option, L nom, DCR nom, C nom, ESR low      A          8.0    0.29        0.473        none      -     33.6
+  option, L nom, DCR nom, C nom, ESR low      C          7.0    0.19        0.726        none      -     29.9
+  lead current per unit converter ripple current at 500 kHz (into the scenario cable B, and into the plug pack and 2 m lead of emissions.py typ):
+  link, no C101 (fitted build)             cable B 0.0026 ( -51.6 dB)   plug pack 0.0032 ( -50.0 dB)
+  option, L max, DCR min, C min, ESR low   cable B 0.0008 ( -61.7 dB)   plug pack 0.0009 ( -61.2 dB)
+  option, L at 0.5 A, DCR nom, C nom, ESR max cable B 0.0010 ( -59.8 dB)   plug pack 0.0011 ( -59.2 dB)
+  option, L nom, DCR nom, C nom, ESR low   cable B 0.0009 ( -60.6 dB)   plug pack 0.0010 ( -60.1 dB)
+  option, L max, DCR min, C min, ESR low   cuts the lead's 500 kHz current by 10.1 dB (cable B), 11.2 dB (plug pack)
+  option, L at 0.5 A, DCR nom, C nom, ESR max cuts the lead's 500 kHz current by 8.2 dB (cable B), 9.2 dB (plug pack)
+  option, L nom, DCR nom, C nom, ESR low   cuts the lead's 500 kHz current by 9.0 dB (cable B), 10.1 dB (plug pack)
+  check 1, closed form: lossless L 3.00 uH with C 130.6 uF peaks at 8.04 kHz, 1/(2 pi sqrt(LC)) = 8.04 kHz: pass
+  check 2, every option case: |Z| peak at least 6 dB under 22.7 ohm (worst 29.7 dB, option, L max, DCR min, C min, ESR low, cable C, Q 0.23): pass
+  check 2b, no option case has a |Z| peak with Q above 1: pass
+  check 3, the option lowers the lead's 500 kHz current in every case: pass
+  left out: the converter's input impedance above its loop bandwidth (taken as -V^2/P at all frequencies, the cautious low-frequency limit); C101's ESR against frequency and temperature (Z(-25 C) / Z(20 C) up to 2 at 120 Hz, more damping when cold); the inductor's saturation in a hot-plug (simulated as corners in scenarios_option.csv); the plug pack's real output impedance
+result: all checks pass

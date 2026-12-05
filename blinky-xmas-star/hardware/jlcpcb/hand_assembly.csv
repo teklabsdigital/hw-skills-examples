@@ -1,0 +1,149 @@
+Step,Designator,Value,Footprint,Side,Type,Stencil,Notes
+1,R201,200k,R_0805_2012Metric,Top,SMD,yes,
+2,R202,52.3k,R_0805_2012Metric,Top,SMD,yes,
+3,R203,10k,R_0805_2012Metric,Top,SMD,yes,
+4,R204,14k,R_0805_2012Metric,Top,SMD,yes,
+5,R205,178k,R_0805_2012Metric,Top,SMD,yes,
+6,R501,100k,R_0805_2012Metric,Top,SMD,yes,
+7,R601,10k,R_0805_2012Metric,Top,SMD,yes,
+8,R602,10k,R_0805_2012Metric,Top,SMD,yes,
+9,R701,10k,R_0805_2012Metric,Top,SMD,yes,
+10,R702,510,R_0805_2012Metric,Top,SMD,yes,
+11,R801,510,R_0805_2012Metric,Top,SMD,yes,
+12,R901,10k,R_0805_2012Metric,Top,SMD,yes,
+13,R902,10k,R_0805_2012Metric,Top,SMD,yes,
+14,TH201,100k NTC B4250,R_0805_2012Metric,Top,SMD,yes,orientation: match pin 1 or the polarity mark
+15,C203,22uF,C_0805_2012Metric,Top,SMD,yes,
+16,C204,22uF,C_0805_2012Metric,Top,SMD,yes,
+17,C205,100nF,C_0805_2012Metric,Top,SMD,yes,
+18,C206,5.6nF,C_0805_2012Metric,Top,SMD,yes,
+19,C209,100nF,C_0805_2012Metric,Top,SMD,yes,
+20,C214,100nF,C_0805_2012Metric,Top,SMD,yes,
+21,C501,100nF,C_0805_2012Metric,Top,SMD,yes,
+22,C601,2.2uF,C_0805_2012Metric,Top,SMD,yes,
+23,C701,100nF,C_0805_2012Metric,Top,SMD,yes,
+24,C801,100nF,C_0805_2012Metric,Top,SMD,yes,
+25,C802,100nF,C_0805_2012Metric,Top,SMD,yes,
+26,C803,100nF,C_0805_2012Metric,Top,SMD,yes,
+27,C804,100nF,C_0805_2012Metric,Top,SMD,yes,
+28,C805,100nF,C_0805_2012Metric,Top,SMD,yes,
+29,C806,100nF,C_0805_2012Metric,Top,SMD,yes,
+30,C807,100nF,C_0805_2012Metric,Top,SMD,yes,
+31,C808,100nF,C_0805_2012Metric,Top,SMD,yes,
+32,C809,100nF,C_0805_2012Metric,Top,SMD,yes,
+33,C810,100nF,C_0805_2012Metric,Top,SMD,yes,
+34,C811,100nF,C_0805_2012Metric,Top,SMD,yes,
+35,C812,100nF,C_0805_2012Metric,Top,SMD,yes,
+36,C813,100nF,C_0805_2012Metric,Top,SMD,yes,
+37,C814,100nF,C_0805_2012Metric,Top,SMD,yes,
+38,C815,100nF,C_0805_2012Metric,Top,SMD,yes,
+39,C816,100nF,C_0805_2012Metric,Top,SMD,yes,
+40,C817,100nF,C_0805_2012Metric,Top,SMD,yes,
+41,C818,100nF,C_0805_2012Metric,Top,SMD,yes,
+42,C819,100nF,C_0805_2012Metric,Top,SMD,yes,
+43,C820,100nF,C_0805_2012Metric,Top,SMD,yes,
+44,C821,100nF,C_0805_2012Metric,Top,SMD,yes,
+45,C822,100nF,C_0805_2012Metric,Top,SMD,yes,
+46,C823,100nF,C_0805_2012Metric,Top,SMD,yes,
+47,C824,100nF,C_0805_2012Metric,Top,SMD,yes,
+48,C825,100nF,C_0805_2012Metric,Top,SMD,yes,
+49,C826,100nF,C_0805_2012Metric,Bottom,SMD,yes,
+50,C827,100nF,C_0805_2012Metric,Bottom,SMD,yes,
+51,C828,100nF,C_0805_2012Metric,Bottom,SMD,yes,
+52,C829,100nF,C_0805_2012Metric,Bottom,SMD,yes,
+53,C830,100nF,C_0805_2012Metric,Bottom,SMD,yes,
+54,C831,100nF,C_0805_2012Metric,Bottom,SMD,yes,
+55,C832,100nF,C_0805_2012Metric,Bottom,SMD,yes,
+56,C833,100nF,C_0805_2012Metric,Bottom,SMD,yes,
+57,C834,100nF,C_0805_2012Metric,Bottom,SMD,yes,
+58,C835,100nF,C_0805_2012Metric,Bottom,SMD,yes,
+59,C836,100nF,C_0805_2012Metric,Bottom,SMD,yes,
+60,C837,100nF,C_0805_2012Metric,Bottom,SMD,yes,
+61,C838,100nF,C_0805_2012Metric,Bottom,SMD,yes,
+62,C839,100nF,C_0805_2012Metric,Bottom,SMD,yes,
+63,C840,100nF,C_0805_2012Metric,Bottom,SMD,yes,
+64,C841,100nF,C_0805_2012Metric,Bottom,SMD,yes,
+65,C842,100nF,C_0805_2012Metric,Bottom,SMD,yes,
+66,C843,100nF,C_0805_2012Metric,Bottom,SMD,yes,
+67,C844,100nF,C_0805_2012Metric,Bottom,SMD,yes,
+68,C845,100nF,C_0805_2012Metric,Bottom,SMD,yes,
+69,C846,100nF,C_0805_2012Metric,Bottom,SMD,yes,
+70,C847,100nF,C_0805_2012Metric,Bottom,SMD,yes,
+71,C848,100nF,C_0805_2012Metric,Bottom,SMD,yes,
+72,C849,100nF,C_0805_2012Metric,Bottom,SMD,yes,
+73,C850,100nF,C_0805_2012Metric,Bottom,SMD,yes,
+74,C901,100nF,C_0805_2012Metric,Top,SMD,yes,
+75,C902,100nF,C_0805_2012Metric,Top,SMD,yes,
+76,C903,4.7uF,C_0805_2012Metric,Top,SMD,yes,
+77,D601,5V ESD,D_SOD-323_HandSoldering,Top,SMD,yes,orientation: match pin 1 or the polarity mark
+78,C201,10uF,C_1206_3216Metric,Top,SMD,yes,
+79,C202,10uF,C_1206_3216Metric,Top,SMD,yes,
+80,C210,10uF,C_1206_3216Metric,Top,SMD,yes,
+81,C211,10uF,C_1206_3216Metric,Top,SMD,yes,
+82,C212,10uF,C_1206_3216Metric,Top,SMD,yes,
+83,C213,10uF,C_1206_3216Metric,Top,SMD,yes,
+84,C401,10uF,C_1206_3216Metric,Top,SMD,yes,
+85,C402,10uF,C_1206_3216Metric,Top,SMD,yes,
+86,FB101,0R link,L_1206_3216Metric,Top,SMD,yes,
+87,D101,40V 3A Schottky,D_SMA,Top,SMD,yes,orientation: match pin 1 or the polarity mark
+88,D102,24V TVS,D_SMA,Top,SMD,yes,orientation: match pin 1 or the polarity mark
+89,F101,0.75A hold,Fuse_Littelfuse_1812L,Top,SMD,yes,
+90,D801,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+91,D802,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+92,D803,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+93,D804,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+94,D805,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+95,D806,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+96,D807,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+97,D808,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+98,D809,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+99,D810,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+100,D811,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+101,D812,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+102,D813,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+103,D814,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+104,D815,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+105,D816,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+106,D817,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+107,D818,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+108,D819,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+109,D820,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+110,D821,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+111,D822,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+112,D823,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+113,D824,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+114,D825,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+115,D826,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Bottom,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+116,D827,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Bottom,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+117,D828,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Bottom,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+118,D829,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Bottom,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+119,D830,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Bottom,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+120,D831,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Bottom,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+121,D832,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Bottom,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+122,D833,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Bottom,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+123,D834,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Bottom,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+124,D835,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Bottom,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+125,D836,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Bottom,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+126,D837,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Bottom,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+127,D838,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Bottom,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+128,D839,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Bottom,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+129,D840,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Bottom,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+130,D841,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Bottom,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+131,D842,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Bottom,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+132,D843,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Bottom,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+133,D844,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Bottom,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+134,D845,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Bottom,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+135,D846,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Bottom,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+136,D847,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Bottom,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+137,D848,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Bottom,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+138,D849,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Bottom,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+139,D850,SK6805MICRO-J,LED_SK6805MICRO-J_2.7x2.4mm,Bottom,SMD,yes,"orientation: match pin 1 or the polarity mark; moisture level 5: keep dry, bake if exposed"
+140,U701,74AHCT1G125,SC-74A-5_1.55x2.9mm_P0.95mm,Top,SMD,yes,orientation: match pin 1 or the polarity mark
+141,L201,10uH,L_Bourns_SRP1038A,Top,SMD,yes,
+142,U401,3.3V LDO,SOT-89-3_TabNoNet,Top,SMD,yes,orientation: match pin 1 or the polarity mark
+143,U201,AP64200,Diodes_SO-8EP,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; exposed pad: solder it, check for voids"
+144,J501,2x5 1.27mm SWD,PinHeader_2x05_P1.27mm_Amphenol_20021121,Top,SMD,yes,orientation: match pin 1 or the polarity mark
+145,SW602,tact button,SW_Push_XKB_TS-1187A_ABCD,Top,SMD,yes,orientation: match pin 1 or the polarity mark
+146,SW601,slide switch,SW_SPDT_Shouhan_MSK12C02_T4,Top,SMD,yes,orientation: match pin 1 or the polarity mark
+147,U901,STM32C011F6P6,TSSOP-20_4.4x6.5mm_P0.65mm,Top,SMD,yes,"orientation: match pin 1 or the polarity mark; fine pitch 0.65 mm; moisture level 3: keep dry, bake if exposed"
+148,J101,12V jack 2.0mm pin,DC-044A-2.5A-2.0,Top,THT,no,orientation: match pin 1 or the polarity mark; solder after the SMD parts

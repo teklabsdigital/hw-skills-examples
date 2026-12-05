@@ -1,0 +1,123 @@
+Saved as text from the maker's part data sheet page, fetched 2026-12-02 (BR-02-04)
+URL: https://weblib.samsungsem.com/mlcc/mlcc-ec-data-sheet.do?partNumber=CL21A226MAQNNN
+
+CL21A226MAQNNN | MLCC | Component Library | SAMSUNG ELECTRO-MECHANICS
+SAMSUNG ELECTRO-MECHANICS Component Library
+SAMSUNG ELECTRO-MECHANICS
+Component
+Center
+Product Search
+MLCC
+Basic Search
+Lineup Search
+Cross Reference
+Power Inductor
+Basic Search
+Lineup Search
+Tantalum
+Basic Search
+Lineup Search
+Chip Resistor
+Basic Search
+Silicon Capacitor
+Basic Search
+Component Library
+MLCC
+Power Inductor
+Tantalum
+Converter Simulation Tool
+Buck Converter Simulation
+Design Support Tools
+S-parameter
+Linear Technology LTspice
+Cadence Pspice
+Synopsys Hspice
+Cadence AWR
+SIMetrix/SIMPLIS
+Keysight ADS
+Cadence Sigrity Power SI
+Ansys Slwave
+Technical Resources
+Product News
+Technical Articles
+Video Library
+Product Catalog
+Support
+FAQ
+Inquiry
+Certificate
+Product Environmental Certificate
+Environment/Safety/Quality
+Sales Partners
+Korea
+Greater China
+Japan
+Southeast Asia
+Americas
+Europe
+Sales Representatives
+Americas
+About Us
+Company
+Company Information
+CEO Message
+Global Network
+History & Awards
+IR
+Earnings Release
+Financial Information
+Shareholder
+Corporate Governance
+IR Archives
+Stocks
+Sustainable Management
+Newsroom
+ENG
+ENG
+CHN
+close
+MLCC
+(Multi Layer Ceramic Capacitor)
+CL21A226MAQNNN
+Specifications
+Specifications data
+Property
+Nominal
+Capacitance
+Capacitance
+Tolerance
+Rated Vdc
+TCC
+Size
+Length
+Width
+Thickness
+Value
+22.0uF
+±20%
+25.0Vdc
+X5R
+0805(unit:inch),
+2012(unit:mm)
+2.00±0.15mm
+1.25±0.15mm
+1.25±0.15mm
+Data Graph
+Graphs for the item are not supported
+Any data in this sheet are subject to change, modify or discontinue without notice. The data sheets include the typical data for design reference only.
+If there is any question regarding the data sheets, please contact our sales personnel or application engineers.
+Created :
+2026/12/02 18:13:35
+KST (Korea Standard Time), UTC/GMT +9 hours
+Copyright. SAMSUNG ELECTRO-MECHANICS All rights reserved. (Version 5.0)
+MLCC
+(Multi Layer Ceramic Capacitor)
+CL21A226MAQNNN
+Data Graph
+Graphs for the item are not supported
+Any data in this sheet are subject to change, modify or discontinue without notice. The data sheets include the typical data for design reference only.
+If there is any question regarding the data sheets, please contact our sales personnel or application engineers.
+Created :
+2026/12/02 18:13:35
+KST (Korea Standard Time), UTC/GMT +9 hours
+Copyright. SAMSUNG ELECTRO-MECHANICS All rights reserved. (Version 5.0)

@@ -1,0 +1,17 @@
+topper_5v as designed                                            exit 0, expected 0: ok
+topper_5v, planted: +5V plane necked to 0.05 mm (drop over)      exit 1, expected 1: ok
+topper_5v, planted: GND plane necked to 0.05 mm (drop over)      exit 1, expected 1: ok
+topper_5v, planted pass: planes cut once at full width           exit 0, expected 0: ok
+topper_5v, planted: planes cut once and 0.3 mm wide              exit 1, expected 1: ok
+topper_5v, planted: no LED decoupling (dip over the target)      exit 1, expected 1: ok
+topper_data as designed                                          exit 0, expected 0: ok
+topper_data, planted: 60 ohm series resistor (below Z0)          exit 1, expected 1: ok
+topper_data, planted: 5.1 kOhm series resistor (T0H moved)       exit 1, expected 1: ok
+thermal_topper as designed (TH201 on the stem: F1)               exit 1, expected 1: ok
+thermal_topper, planted pass: forced air h 40 W/m2K              exit 0, expected 0: ok
+board_area as designed (10 mm frame holds the stack)             exit 0, expected 0: ok
+board_area, planted: 9 mm frame (under the floor)                exit 1, expected 1: ok
+board_area, planted: 11 mm frame (not the narrowest)             exit 1, expected 1: ok
+board_area, planted: stack of 11.1 mm in a 10 mm frame           exit 1, expected 1: ok
+thermal_topper, planted pass: solid star, forced air             exit 0, expected 0: ok
+tests: 16, failed: 0

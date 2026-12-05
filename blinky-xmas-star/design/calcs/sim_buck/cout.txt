@@ -1,0 +1,7 @@
+COUT under DC bias at VOUT 4.98 V (calculation, not simulation)
+  CL21A226MAQNNNE x0.489, CL31B106KBHNNNE x0.852 (datasheets/*_dc-bias.txt, 25 C)
+  C203 + C204 effective: 21.5 uF (nominal 44 uF); every +5V capacitor effective: 35.1 uF
+  nominal 44 uF        Eq.17 fC  13.7 kHz (limit 45.0 kHz, DS-188)  Eq.18 C5  7.8 nF at 2 A, 16.0 nF at 0.977 A (fitted 5.6 nF)  Eq.10 ripple 12.6 mV
+  C203+C204 derated    Eq.17 fC  28.0 kHz (limit 45.0 kHz, DS-188)  Eq.18 C5  3.8 nF at 2 A,  7.8 nF at 0.977 A (fitted 5.6 nF)  Eq.10 ripple 19.9 mV
+  whole rail derated   Eq.17 fC  17.1 kHz (limit 45.0 kHz, DS-188)  Eq.18 C5  6.2 nF at 2 A, 12.8 nF at 0.977 A (fitted 5.6 nF)  Eq.10 ripple 14.3 mV
+  left out: COUT tolerance and temperature; capacitors along the LED chain counted fully in the 'whole rail' line although they sit away from the converter

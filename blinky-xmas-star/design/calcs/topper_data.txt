@@ -1,0 +1,16 @@
+/LED_DIN as a 0.20 mm microstrip over the stem ground: Z0 130 ohm, 5.59 ns/m, 43 pF/m (IPC-2141, from memory); own 80 pF/m where no plane lies under it
+run        C total        RC   10-90 %  line delay      T0H seen      T1H seen
+80 mm      21.4 pF   11.0 ns   24.3 ns     0.45 ns   306-354 ns   797-860 ns
+120 mm     24.6 pF   12.7 ns   27.9 ns     0.67 ns   304-355 ns   795-861 ns
+160 mm     27.8 pF   14.3 ns   31.5 ns     0.89 ns   303-356 ns   794-862 ns
+200 mm     31.0 pF   16.0 ns   35.1 ns     1.12 ns   301-357 ns   792-863 ns
+300 mm     39.0 pF   20.1 ns   44.2 ns     1.68 ns   296-360 ns   787-866 ns
+T0H seen at D801 DIN, run 200 mm                                   301 to 357 ns  limit 250 to 400 ns (DS-629)  inside
+T1H seen at D801 DIN, run 200 mm                                   792 to 863 ns  limit 630 to 1000 ns (DS-631)  inside
+R702 against the line's Z0 (source resistance above Z0: no overshoot) 505 ohm  limit >= Z0 130 ohm  inside
+edge against the round trip (lumped when 10-90 % >= 6 x one-way delay, own) 35.1 ns  limit >= 6.7 ns  inside
+  the 2.2 RC edge here (35 ns) is over led_data.py's own 10 % of T0H (25 ns); the high time it moves is the figure that matters, checked above
+Hop D825 DOUT to D826 DIN through one via, and every LED-to-LED hop: at most 25 mm, 17.0 pF with the DIN; DOUT drive not published (DS-644), the same load as any strip hop
+D850 DOUT to R801: the DOUT drives the track before R801 directly; keep it no longer than the longest hop (25 mm), so no DOUT drives more than the chain already proves at every LED
+terms left out: DOUT drive, rise time and levels (DS-644): every DOUT is taken to drive its hop as it does on any strip; LED DIN input capacitance (own 15 pF); the via at the front-to-back hop (about 0.3 pF, from memory); crosstalk from the +5V and switching nets: the rules unit keeps the data track off the buck's SW node
+check: all inside

@@ -1,0 +1,9 @@
+module,sheet,ref_block,purpose
+Power input,frame:Power input,100-199,"12 V barrel jack, resettable fuse, reverse-polarity diode and input TVS, in that order (FR-02, QC-08)"
+Buck 5V,frame:Buck 5V,200-299,"AP64200 buck from +VIN to +5V for the LEDs and the logic, enabled by the power switch, with the heat-guard thermistor as the low leg of its enable divider (FR-01, FR-05, DC-132, DC-138)"
+3V3 supply,frame:3V3 supply,400-499,"HT7333-A from +5V to +3V3 for the microcontroller (DC-070, DC-090)"
+SWD header,frame:SWD header,500-599,"10-pin 1.27 mm SWD header for the user's J-Link, with VTref decoupling and the SWDIO pull-up; pins 3, 5 and 9 to GND (FR-09, DC-099, DC-149)"
+User controls,frame:User controls,600-699,"power slide switch on the buck enable and the pattern button with its pull-up, filter and ESD diode (FR-05, FR-06)"
+LED data buffer,frame:LED data buffer,700-799,"74AHCT1G125 lifting the 3.3 V LED data to 5 V, with the reset pull-down and the series R1 (DC-094, DC-106, DC-107)"
+LED chain,frame:LED chain,800-899,"50 SK6805MICRO-J in one chain, 5 to each edge, each with its 100 nF, series R2 at the end and a chain-end test pad (FR-01, DC-072)"
+Microcontroller,frame:Microcontroller,900-999,"STM32C011F6P6 Cortex-M0+ with 100 nF and 4.7 uF at VDD and the NRST capacitor, no BOOT0 jumper (DC-130, DC-140, DC-142); pins PA0 BTN, PA7 LED_DATA, PA13 SWDIO, PA14 SWCLK, PF2 NRST (DC-139); edge nets generic (FR-04, DC-100)"

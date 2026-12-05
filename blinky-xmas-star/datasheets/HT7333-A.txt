@@ -1,0 +1,352 @@
+
+===== page 1 =====
+HT73xx Series
+Low Power Consumption LDO
+Features
+•
+•
+•
+•
+•
+•
+•
+•
+Ultra low quiescent current: 3.5µA (typ.)
+High input voltage (up to 12V)
+Output voltage: 1.8V, 2.5V, 2.7V, 3.0V, 3.3V, 3.5V,
+4.15V, 5.0V
+Output voltage accuracy: tolerance ±3%
+Maximum output current: 250mA
+Low dropout voltage
+Low temperature coefficient
+3-pin SOT89 package
+Applications
+•
+Battery-powered equipment
+•
+Voltage regulator for microprocessor
+•
+Voltage regulator for LAN cards
+•
+Wireless Communication equipment
+•
+Audio/Video equipment
+General Description
+The HT73xx series is a set of three-terminal, low
+power, high voltage regulators implemented in
+CMOS technology. The series features extremely
+low quiescent current which is typically 3.5µA .
+They allow input voltages as high as 12V. The device
+provides large current with a significantly small
+dropout voltage.
+The HT73xx consists of a high-precision voltage
+reference, an error correction circuit, and a current
+limited output driver. They are available with several
+fixed output voltages ranging from 1.8V to 5.0V.
+CMOS technology ensures low dropout voltage
+and low current consumption. Although designed
+primarily as fixed voltage regulators, these devices
+can be used with external components to generate
+variable voltages and currents.
+Selection Table
+Part No. Output Voltage Package Marking
+HT7318 1.8V
+HT7325 2.5V
+HT7327 2.7V
+HT7330 3.0V
+SOT89 73xx-A (for SOT89)
+HT7333 3.3V
+HT7335 3.5V
+HT7341 4.15V
+HT7350 5.0V
+Note: ″xx″ stands for output voltages.
+Rev. 1.80 1 March 19, 2019
+===== page 2 =====
+HT73xx
+Block Diagram
+8 1
+8 7 6
+8 H A B
+/ ,
+Pin Assignment
+SOT89
+73xx-A
+1 2 3
+GND VIN VOUT
+Pin Description
+Pin No.
+Pin Name Description
+SOT89
+1 GND Ground pin
+2 VIN Input pin
+3 VOUT Output pin
+Absolute Maximum Ratings*
+Supply Voltage .......................... VSS−0.3V to VSS+14V
+Storage Temperature ...........................−50°C to 125°C
+Operating Temperature .........................−40°C to 85°C
+Power Consumption . ........................................500mW
+Maximum Junction Temperature........................ 150°C
+Note: These are stress ratings only. Stresses exceeding the range specified under ″Absolute Maximum Ratings″
+may cause substantial damage to the device. Functional operation of this device at other conditions beyond
+those listed in the specification is not implied and prolonged exposure to extreme conditions may affect
+device reliability.
+The guaranteed specifications apply only for the test conditions listed.
+Rev. 1.80 2 March 19, 2019
+===== page 3 =====
+HT73xx
+Electrical Characteristics
+HT7318, +1.8V Output Type
+Ta=25°C
+Test Conditions
+Symbol Parameter
+Min. Typ. Max. Unit
+VIN Conditions
+VOUT Output Voltage 2.8V IOUT=40mA 1.746 1.800 1.854 V
+IOUT(MAX) Maximum Output Current 2.8V VOUT ≥ 1.62V 150 — — mA
+∆VOUT
+* Load Regulation 2.8V 1mA ≤ IOUT ≤ 60mA— 45 90 mV
+VDROP
+** Dropout Voltage — IOUT=40mA ISS Quiescent Current 2.8V No load — 3.5 VIN , 8 7 6
+, 8 1 8 7 6 Line Regulation —
+— — Input Voltage — 170 — mV
+7 µA
+IOUT=40mA
+2.8V ≤ VIN ≤ 12V— 0.2 0.3 %/V
+— — 12 V
+, 8 7 6
+, 6 = Temperature Coefficient 2.8V IOUT=40mA
+−40°C < Ta < 85°C— ±0.7 — mV/°C
+HT7325, +2.5V Output Type
+Ta=25°C
+Test Conditions
+Symbol Parameter
+Min. Typ. Max. Unit
+VIN Conditions
+VOUT Output Voltage 3.5V IOUT=40mA 2.425 2.500 2.575 V
+IOUT(MAX) Maximum Output Current 3.5V VOUT ≥ 2.25V 180 — — mA
+∆VOUT
+* Load Regulation 3.5V 1mA ≤ IOUT ≤ 60mA— 45 90 mV
+VDROP
+** Dropout Voltage — IOUT=40mA ISS Quiescent Current 3.5V No load — 3.5 VIN , 8 7 6
+, 8 1 8 7 6 Line Regulation —
+— — Input Voltage — 110 — mV
+7.0 µA
+IOUT=40mA
+3.5V ≤ VIN ≤ 12V— 0.2 0.3 %/V
+— — 12 V
+, 8 7 6
+, 6 = Temperature Coefficient 3.5V IOUT=40mA
+−40°C < Ta < 85°C— ±0.7 — mV/°C
+HT7327, +2.7V Output Type
+Ta=25°C
+Test Conditions
+Symbol Parameter
+Min. Typ. Max. Unit
+VIN Conditions
+VOUT Output Voltage 3.7V IOUT=40mA 2.619 2.700 2.781 V
+IOUT(MAX) Maximum Output Current 3.7V VOUT ≥ 2.43V 200 — — mA
+3.7V 45 — IOUT=40mA 3.7V ∆VOUT
+* Load Regulation VDROP
+** Dropout Voltage ISS Quiescent Current 1mA ≤ IOUT ≤ 80mA— — 100 — 3.5 , 8 7 6
+, 8 1 8 7 6 Line Regulation —
+No load IOUT=40mA
+3.7V ≤ VIN ≤ 12V— 0.2 VIN , 8 7 6
+, 6 = Input Voltage Temperature Coefficient — — 3.7V — — IOUT=40mA
+−40°C < Ta < 85°C— ±0.7 90 mV
+— mV
+7.0 µA
+0.3 %/V
+12 V
+— mV/°C
+Rev. 1.80 3 March 19, 2019
+===== page 4 =====
+HT73xx
+HT7330, +3.0V Output Type
+Ta=25°C
+Test Conditions
+Symbol Parameter
+Min. Typ. Max. Unit
+VIN Conditions
+VOUT Output Voltage 4.0V IOUT=40mA 2.910 3.000 3.090 V
+IOUT(MAX) Maximum Output Current 4.0V VOUT ≥ 2.70V 250 — — mA
+∆VOUT
+* Load Regulation 4.0V 1mA ≤ IOUT ≤ 80mA— 45 90 mV
+VDROP
+** Dropout Voltage — IOUT=40mA — 95 — mV
+ISS Quiescent Current 4.0V No load — 3.5 7.0 µA
+IOUT=40mA
+4.0V ≤ VIN ≤ 12V— VIN , 8 7 6
+, 8 1 8 7 6 Line Regulation —
+— — 0.2 0.3 %/V
+Input Voltage — — 12 V
+, 8 7 6
+, 6 = Temperature Coefficient 4.0V IOUT=40mA
+−40°C < Ta < 85°C— ±0.7 — mV/°C
+HT7333, +3.3V Output Type
+Ta=25°C
+Test Conditions
+Symbol Parameter
+Min. Typ. Max. Unit
+VIN Conditions
+VOUT Output Voltage 4.3V IOUT=40mA 3.201 3.300 3.399 V
+IOUT(MAX) Maximum Output Current 4.3V VOUT ≥ 2.97V 250 — — mA
+∆VOUT
+* Load Regulation 4.3V 1mA ≤ IOUT ≤ 80mA— 45 90 mV
+VDROP
+** Dropout Voltage — IOUT=40mA — 90 — mV
+ISS Quiescent Current 4.3V No load — 3.5 7.0 µA
+IOUT=40mA
+4.3V ≤ VIN ≤ 12V— VIN , 8 7 6
+, 8 1 8 7 6 Line Regulation —
+— — 0.2 0.3 %/V
+Input Voltage — — 12 V
+, 8 7 6
+, 6 = Temperature Coefficient 4.3V IOUT=40mA
+−40°C < Ta < 85°C— ±0.7 — mV/°C
+HT7335, +3.5V Output Type
+Ta=25°C
+Test Conditions
+Symbol Parameter
+Min. Typ. Max. Unit
+VIN Conditions
+VOUT Output Voltage 4.5V IOUT=40mA 3.395 3.500 3.605 V
+IOUT(MAX) Maximum Output Current 4.5V VOUT ≥ 3.15V 250 — — mA
+4.5V 45 — IOUT=40mA 4.5V ∆VOUT
+* Load Regulation VDROP
+** Dropout Voltage ISS Quiescent Current 1mA ≤ IOUT ≤ 80mA— — 80 — 3.5 , 8 7 6
+, 8 1 8 7 6 Line Regulation —
+No load IOUT=40mA
+4.5V ≤ VIN ≤ 12V— 0.2 VIN , 8 7 6
+, 6 = Input Voltage Temperature Coefficient — — 4.5V — — IOUT=80mA
+−40°C < Ta < 85°C— ±0.7 90 mV
+— mV
+7.0 µA
+0.3 %/V
+12 V
+— mV/°C
+Rev. 1.80 4 March 19, 2019
+===== page 5 =====
+HT73xx
+HT7341, +4.15V Output Type
+Ta=25°C
+Test Conditions
+Symbol Parameter
+Min. Typ. Max. Unit
+VIN Conditions
+VOUT Output Voltage 5.15V IOUT=40mA 4.025 4.150 4.275 V
+IOUT(MAX) Maximum Output Current 5.15V VOUT ≥ 3.74V 250 — — mA
+∆VOUT
+* Load Regulation 5.15V 1mA ≤ IOUT ≤ 80mA— 45 90 mV
+VDROP
+** Dropout Voltage — IOUT=40mA — 60 — mV
+ISS Quiescent Current 5.15V No load — 3.5 7.0 µA
+IOUT=40mA
+6.0V ≤ VIN ≤ 12.0V— VIN , 8 7 6
+, 8 1 8 7 6 Line Regulation —
+— — 0.2 0.3 %/V
+Input Voltage — — 12 V
+, 8 7 6
+, 6 = Temperature Coefficient 5.15V IOUT=80mA
+−40°C < Ta < 85°C— ±0.7 — mV/°C
+HT7350, +5.0V Output Type
+Ta=25°C
+Test Conditions
+Symbol Parameter
+Min. Typ. Max. Unit
+VIN Conditions
+VOUT Output Voltage 6.0V IOUT=40mA 4.850 5.000 5.150 V
+IOUT(MAX) Maximum Output Current 6.0V VOUT ≥ 4.50V 250 — — mA
+∆VOUT
+* Load Regulation 6.0V 1mA ≤ IOUT ≤ 100mA— 45 90 mV
+VDROP
+** Dropout Voltage — IOUT=40mA — 60 — mV
+ISS Quiescent Current 6.0V No load — 3.5 7.0 µA
+IOUT=40mA
+6.0V ≤ VIN ≤ 12.0V— 0.2 0.3 %/V
+VIN Input Voltage — — 12 V
+, 8 7 6
+, 6 = Temperature Coefficient 6.0V — mV/°C
+, 8 7 6
+, 8 1 8 7 6 Line Regulation —
+— — IOUT=80mA
+−40°C < Ta < 85°C— ±0.7 Note: ″*″ Regulation is measured at constant junction temperature, using pulsed ON time.
+″**″ Dropout is measured at constant junction temperature, using pulsed ON time, and the criterion is VOUT
+inside target value ±2%.
+Application Circuits
+8 1 8 1 8 7 6 8 7 6
+0 6 % ! N N
+5 A H E A I
++ .
+/ ,
++ +
+5 E C A F E J / ,
++ .
+Rev. 1.80 5 March 19, 2019
+===== page 6 =====
+HT73xx
+Package Information
+Note that the package information provided here is for consultation purposes only. As this information may be
+updated at regular intervals users are reminded to consult the Holtek website for the latest version of the Package/
+Carton Information.
+Additional supplementary information with regard to packaging is listed below. Click on the relevant section to be
+transferred to the relevant website page.
+•
+•
+•
+Package Information (include Outline Dimensions, Product Tape and Reel Specifications)
+The Operation Instruction of Packing Materials
+Carton information
+Rev. 1.80 6 March 19, 2019
+===== page 7 =====
+HT73xx
+3-pin SOT89 Outline Dimensions
+)
+*
+1
++
+-
+,
+/
+.
+0
+Dimensions in inch
+Symbol
+Min. Nom. Max.
+A 0.173 — 0.185
+B 0.053 — 0.072
+C 0.090 — 0.106
+D 0.031 — 0.047
+E 0.155 — 0.173
+F 0.014 — 0.019
+G 0.017 — 0.022
+H — 0.059 BSC —
+I 0.055 — 0.063
+J 0.014 — 0.017
+Dimensions in mm
+Symbol
+Min. Nom. Max.
+A 4.40 — 4.70
+B 1.35 — 1.83
+C 2.29 — 2.70
+D 0.80 — 1.20
+E 3.94 — 4.40
+F 0.36 — 0.48
+G 0.44 — 0.56
+H — 1.50 BSC —
+I 1.40 — 1.60
+J 0.35 — 0.44
+Rev. 1.80 7 March 19, 2019
+===== page 8 =====
+HT73xx
+Copyright© 2019 by HOLTEK SEMICONDUCTOR INC.
+The information appearing in this Data Sheet is believed to be accurate at the time
+of publication. However, Holtek assumes no responsibility arising from the use of
+the specifications described. The applications mentioned herein are used solely
+for the purpose of illustration and Holtek makes no warranty or representation that
+such applications will be suitable without further modification, nor recommends
+the use of its products for application that may present a risk to human life due to
+malfunction or otherwise. Holtek's products are not authorized for use as critical
+components in life support devices or systems. Holtek reserves the right to alter
+its products without prior notification. For the most up-to-date information, please
+visit our web site at http://www.holtek.com.
+Rev. 1.80 8 March 19, 2019

@@ -1,0 +1,2005 @@
+
+===== page 1 =====
+TN1433
+Technical note
+Reference device marking schematics for STM32 microcontrollers and
+microprocessors
+Introduction
+This document provides the most probable(1) device marking example for every package code(2) encountered in STM32
+general-purpose microcontrollers or microprocessors.
+The package code is a unique package identifier that can be found:
+• in this document, between parenthesis, at the end of each section title
+• in this document, as a fragment of the index located at each figure bottom-right corner
+• in the product datasheet, between parenthesis, at the end of each section title, or as a fragment of the index located at
+the bottom-right corner of package outline figures.
+(1): Some slight package marking variations may be encountered between different products using the same package, and
+even between two identical products (in case of multiple assembly plants for instance). Nevertheless, the pin 1 / ball A1
+localisation instructions provided in this document apply invariably.
+(2): Except wafer level chip scale packages (WLCSP) that remain described in the product datasheet.
+TN1433 - Rev 7 - December 2025
+For further information, contact your local STMicroelectronics sales office.
+www.st.com
+===== page 2 =====
+TN1433
+General information
+1 General information
+Note: This document applies to STM32 Arm®-based general-purpose microcontrollers or microprocessors.
+Arm is a registered trademark of Arm Limited (or its subsidiaries) in the US and/or elsewhere.
+TN1433 - Rev 7 page 2/84
+===== page 3 =====
+TN1433
+Device markings for SO packages
+2 Device markings for SO packages
+2.1 Device marking for SO8N 4.9 × 6 mm (O7)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+Figure 1. SO8N marking example (package top view)
+Product
+identification(1)
+Revision code
+Y WW
+Date code
+Pin 1 identifier
+O7_SO8N_DM_V5
+1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+TN1433 - Rev 7 page 3/84
+===== page 4 =====
+TN1433
+Device markings for TSSOP packages
+3 Device markings for TSSOP packages
+3.1 Device marking for TSSOP14 5 × 4.4 mm (6R)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+Figure 2. TSSOP14 marking example (package top view)
+Product
+identification(1)
+Date code
+Y WW Revision code
+Pin 1 identifier
+6R_TSSOP14_DM_V2
+3.2 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for TSSOP20 6.5 × 4.4 mm (YA)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+TN1433 - Rev 7 page 4/84
+===== page 5 =====
+1. TN1433 - Rev 7 TN1433
+Device markings for TSSOP packages
+Figure 3. TSSOP20 marking example (package top view)
+Product
+identification(1)
+Pin 1 identifier
+Y WW Revision code
+Date code
+YA_TSSOP20_DM_V4
+Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+page 5/84
+===== page 6 =====
+TN1433
+Device markings for LQFP packages
+4 Device markings for LQFP packages
+4.1 Device marking for LQFP32 7 × 7 mm (5V)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+Figure 4. LQFP32 marking example (package top view)
+2D matrix
+code
+Product
+identification(1)
+Revision code
+Y
+WW
+Pin 1 identifier
+Date code
+5V_LQFP32_DM_V3
+4.2 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for LQFP44 10 × 10 mm (4Y)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+TN1433 - Rev 7 page 6/84
+===== page 7 =====
+TN1433
+Device markings for LQFP packages
+Figure 5. LQFP44 marking example (package top view)
+Product
+identification (1)
+2D matrix
+code
+Revision code
+Y WW
+Date code
+Pin 1 identifier
+4Y_LQFP44_DM_V3
+1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+4.3 Device marking for LQFP48 7 × 7 mm (5B)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+Figure 6. LQFP48 marking example (package top view)
+2D matrix
+code
+Product
+identification(1)
+Revision code
+Y WW
+Pin 1 identifier
+Date code
+5B_LQFP48_DM_V3
+TN1433 - Rev 7 page 7/84
+===== page 8 =====
+4.4 4.5 TN1433
+Device markings for LQFP packages
+1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for LQFP64 10 × 10 mm (5W)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+Figure 7. LQFP64 marking example (package top view)
+Revision code
+Product
+identification(1)
+Y WW
+Date code
+Pin 1 identifier
+5W_LQFP64_DM_V3
+1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for LQFP64 14 × 14 mm (1R)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+TN1433 - Rev 7 page 8/84
+===== page 9 =====
+TN1433
+Device markings for LQFP packages
+Figure 8. LQFP64 marking example (package top view)
+2D
+matrix
+code
+Product
+identification (1)
+Revision code
+Y WW Date code
+Pin 1 identifier
+1R_LQFP64_DM_V3
+1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+4.6 Device marking for LQFP80 12 × 12 mm (9X)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+Figure 9. LQFP80 marking example (package top view)
+Product
+identification(1) 2D
+matrix
+code
+Revision code
+Y
+WW
+Date code
+Pin 1 identifier
+9X_LQFP80_DM_V3
+TN1433 - Rev 7 page 9/84
+===== page 10 =====
+4.7 4.8 TN1433
+Device markings for LQFP packages
+1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for LQFP80 12 × 12 mm (C03F)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+Figure 10. LQFP80 marking example (package top view)
+Product
+identification(1) 2D
+matrix
+code
+Revision code
+Y
+WW
+Date code
+Pin 1 identifier
+C03F_LQFP80_DM_V1
+1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for LQFP80 14 × 14 mm (1S)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+TN1433 - Rev 7 page 10/84
+===== page 11 =====
+TN1433
+Device markings for LQFP packages
+Figure 11. LQFP80 marking example (package top view)
+Revision code
+Product
+identification (1)
+Y
+WW
+Date code
+Pin 1 identifier
+1S_LQFP80_DM_V2
+1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+4.9 Device marking for LQFP100 14 × 14 mm (1L)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+Figure 12. LQFP100 marking example (package top view)
+Product
+identification(1)
+2D
+matrix
+code
+Revision code
+Date code
+Y WW
+Pin 1 identifier
+1L_LQFP100_DM_V3
+TN1433 - Rev 7 page 11/84
+===== page 12 =====
+4.10 4.11 TN1433
+Device markings for LQFP packages
+1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for LQFP100 14 × 14 mm (OS)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+Figure 13. LQFP100 marking example (package top view)
+Product
+identification(1)
+2D
+matrix
+code
+Revision code
+Date code
+Y WW
+Pin 1 identifier
+OS_LQFP100_DM_V1
+1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for LQFP128 14 × 14 mm (TC)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+TN1433 - Rev 7 page 12/84
+===== page 13 =====
+TN1433
+Device markings for LQFP packages
+Figure 14. LQFP128 marking example (package top view)
+2D
+matrix
+code
+Product
+identification(1)
+Revision code
+Y
+WW
+Date code
+Pin 1 identifier
+TC_LQFP128_DM_V5
+1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+4.12 Device marking for LQFP128 14 × 14 mm (MT)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+TN1433 - Rev 7 page 13/84
+===== page 14 =====
+TN1433
+Device markings for LQFP packages
+Figure 15. LQFP128 marking example (package top view)
+2D
+matrix
+code
+Product
+identification(1)
+Revision code
+Y
+WW
+Date code
+Pin 1 identifier
+MT_LQFP128_DM_V1
+1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+4.13 Device marking for LQFP144 20 × 20 mm (1A)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+TN1433 - Rev 7 page 14/84
+===== page 15 =====
+TN1433
+Device markings for LQFP packages
+Figure 16. LQFP144 marking example (package top view)
+2D
+matrix
+code
+Product
+identification(1)
+Revision code
+Y WW
+Date code
+Pin 1 identifier
+1A_LQFP144_DM_V2
+1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+4.14 Device marking for LQFP176 24 × 24 mm (1T)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+TN1433 - Rev 7 page 15/84
+===== page 16 =====
+TN1433
+Device markings for LQFP packages
+Figure 17. LQFP176 marking example (package top view)
+2D matrix
+code
+Product
+identification(1)
+Revision code
+Y WW Date code
+Pin 1 identifier
+1T_LQFP176_DM_V2
+4.15 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for LQFP208 28 × 28 mm (UH)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+TN1433 - Rev 7 page 16/84
+===== page 17 =====
+1. TN1433 - Rev 7 TN1433
+Device markings for LQFP packages
+Figure 18. LQFP208 marking example (package top view)
+2D
+matrix
+code
+Product
+identification(1)
+Revision code
+Y
+WW
+Date code
+Pin 1 identifier
+UH_LQFP208_DM_V3
+Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+page 17/84
+===== page 18 =====
+TN1433
+Device markings for TQFP packages
+5 Device markings for TQFP packages
+5.1 Device marking for TQFP48 7 × 7 mm (ES)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+Figure 19. TQFP48 marking example (package top view)
+Product
+identification(1)
+2D matrix
+code
+Date code
+Y WW
+Pin 1 identifier
+Revision code
+ES_TQFP48_DM_V1
+5.2 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for TQFP64 10 × 10 mm (9I)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+TN1433 - Rev 7 page 18/84
+===== page 19 =====
+1. TN1433 - Rev 7 TN1433
+Device markings for TQFP packages
+Figure 20. TQFP64 marking example (package top view)
+Product
+identification(1)
+2D matrix
+code
+Revision code
+Y
+WW
+Date code
+Pin 1 identifier
+9I_TQFP64_DM_V1
+Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+page 19/84
+===== page 20 =====
+TN1433
+Device markings for UFQFPN packages
+6 Device markings for UFQFPN packages
+6.1 Device marking for UFQFPN20 3 × 3 mm (A0A5)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+Figure 21. UFQFPN20 marking example (package top view)
+Product
+identification(1)
+Y WW Revision code
+Pin 1 identifier
+Date code
+A0A5_UFQFPN20_DM_V3
+6.2 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for UFQFPN24 4 × 4 mm (998Z)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+TN1433 - Rev 7 page 20/84
+===== page 21 =====
+TN1433
+Device markings for UFQFPN packages
+Figure 22. UFQFPN24 marking example (package top view)
+Product
+identification(1)
+WW
+Y
+Date code
+Pin 1 identifier
+D806_UFQFPN24_DM_V1
+6.3 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for UFQFPN28 4 × 4 mm (A0B0)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+TN1433 - Rev 7 page 21/84
+===== page 22 =====
+TN1433
+Device markings for UFQFPN packages
+Figure 23. UFQFPN28 marking example (package top view)
+Product
+identification(1)
+Revision
+code
+Y
+WW
+Date code
+Pin 1 identifier
+A0B0_UFQFPN28_DM_V4
+1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+6.4 Device marking for UFQFPN32 5 × 5 mm (A09E)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+TN1433 - Rev 7 page 22/84
+===== page 23 =====
+TN1433
+Device markings for UFQFPN packages
+Figure 24. UFQFPN32 marking example (package top view)
+Product
+identification(1)
+Y
+WW
+Date code
+Revision code
+Pin 1 identifier
+A09E_UFQFPN32_DM_V3
+6.5 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for UFQFPN32 5 × 5 mm (A0B8)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+TN1433 - Rev 7 page 23/84
+===== page 24 =====
+TN1433
+Device markings for UFQFPN packages
+Figure 25. UFQFPN32 marking example (package top view)
+Product
+identification(1)
+Date code
+WW
+Y Revision code
+Pin 1 identifier
+A0B8_UFQFPN32_DM_V2
+6.6 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for UFQFPN48 6 × 6 mm (A0F2)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+TN1433 - Rev 7 page 24/84
+===== page 25 =====
+TN1433
+Device markings for UFQFPN packages
+Figure 26. UFQFPN48 marking example (package top view)
+Product
+identification(1)
+Y WW Revision
+code
+Date code
+Pin 1 identifier
+A0F2_UFQFPN48_DM_V1
+6.7 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for UFQFPN48 7 × 7 mm (A0B9)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+TN1433 - Rev 7 page 25/84
+===== page 26 =====
+1. TN1433 - Rev 7 TN1433
+Device markings for UFQFPN packages
+Figure 27. UFQFPN48 marking example (package top view)
+Product
+identification(1)
+Y WW
+Date code
+Revision
+code
+Pin 1 identifier
+A0B9_UFQFPN48_DM_V4
+Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+page 26/84
+===== page 27 =====
+TN1433
+Device markings for VFQFPN packages
+7 Device markings for VFQFPN packages
+7.1 Device marking for VFQFPN32 5 × 5 mm (42)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+Figure 28. VFQFPN32 marking example (package top view)
+Product
+identification(1)
+Y WW Date code
+Revision code
+Pin 1 identifier
+42_VFQFPN32_DM_V3
+7.2 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for VFQFPN36 6 × 6 mm (ZR)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+TN1433 - Rev 7 page 27/84
+===== page 28 =====
+TN1433
+Device markings for VFQFPN packages
+Figure 29. VFQFPN36 marking example (package top view)
+Product
+identification(1)
+Y WW
+Date code
+Revision code
+Pin 1 identifier
+ZR_VFQFPN36_DM_V3
+7.3 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for VFQFPN48 6 × 6 mm (A0BE)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+TN1433 - Rev 7 page 28/84
+===== page 29 =====
+TN1433
+Device markings for VFQFPN packages
+Figure 30. VFQFPN48 marking example (package top view)
+Product
+identification(1)
+WW
+Y Revision code
+Date code
+Pin 1 identifier
+A0BE_VFQFPN48_DM_V1
+7.4 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for VFQFPN68 8 × 8 mm (B029)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+TN1433 - Rev 7 page 29/84
+===== page 30 =====
+1. TN1433 - Rev 7 TN1433
+Device markings for VFQFPN packages
+Figure 31. VFQFPN68 marking example (package top view)
+Product
+identification(1)
+Revision code
+Y
+WW
+Date code
+Pin 1 identifier
+B029_VFQFPN68_DM_V6
+Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+page 30/84
+===== page 31 =====
+TN1433
+Device markings for LFBGA packages
+8 Device markings for LFBGA packages
+8.1 Device marking for LFBGA36 6 × 6 mm (AL)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+Figure 32. LFBGA36 marking example (package top view)
+Product
+identification(1)
+Y WW
+Date code
+Revision code
+Ball A1 identifier
+AL_LFBGA36_DM_V2
+8.2 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for LFBGA100 10 × 10 mm (H0)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 31/84
+===== page 32 =====
+TN1433
+Device markings for LFBGA packages
+Figure 33. LFBGA100 marking example (package top view)
+Revision code
+Product
+identification(1)
+Y WW
+Date code
+Ball A1 identifier
+H0_LFBGA100_DM_V3
+1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+8.3 Device marking for LFBGA144 10 × 10 mm (X3)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+Figure 34. LFBGA144 marking example (package top view)
+Product
+identification(1)
+Y WW
+Date code
+Revision code
+Ball A1 identifier
+X3_LFBGA144_DM_V3
+TN1433 - Rev 7 page 32/84
+===== page 33 =====
+8.4 8.5 TN1433
+Device markings for LFBGA packages
+1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for LFBGA289 14 × 14 mm (B0ED)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+Figure 35. LFBGA289 marking example (package top view)
+Product identification(1)
+Revision code
+Y
+WW
+Date code
+Ball A1 identifier
+B0ED_LFBGA289_DM_V2
+1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for LFBGA354 16 × 16 mm (B02Z)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 33/84
+===== page 34 =====
+TN1433
+Device markings for LFBGA packages
+Figure 36. LFBGA354 marking example (package top view)
+Product
+identification(1)
+Revision code
+Y
+WW
+Date code
+Ball A1 identifier
+B02Z_LFBGA354_DM_V2
+8.6 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for LFBGA448 18 × 18 mm (B032)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 34/84
+===== page 35 =====
+1. TN1433 - Rev 7 TN1433
+Device markings for LFBGA packages
+Figure 37. LFBGA448 marking example (package top view)
+Product
+identification(1)
+Revision code
+Y
+WW
+Ball A1 identifier
+Date code
+B032_LFBGA448_DM_V2
+Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+page 35/84
+===== page 36 =====
+TN1433
+Device markings for TFBGA packages
+9 Device markings for TFBGA packages
+9.1 Device marking for TFBGA64 5 × 5 mm (R8)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+Figure 38. TFBGA64 marking example (package top view)
+Product
+identification(1)
+Y WW
+Date code
+Revision code
+Ball A1 identifier
+R8_TFBGA64_DM_V4
+9.2 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for TFBGA100 8 × 8 mm (A08Q)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 36/84
+===== page 37 =====
+TN1433
+Device markings for TFBGA packages
+Figure 39. TFBGA100 marking example (package top view)
+Product
+identification(1)
+Revision code
+Y WW
+Date code
+Ball A1 identifier
+A08Q_TFBGA100_DM_V5
+9.3 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for TFBGA169 7 × 7 mm (B0MA)
+The following figure gives an example of the locations and orientation of the marking areas versus ball 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball 1 is always located at bottom left.
+TN1433 - Rev 7 page 37/84
+===== page 38 =====
+TN1433
+Device markings for TFBGA packages
+Figure 40. TFBGA169 marking example (package top view)
+Product
+identification(1)
+Revision code
+Y
+WW
+Ball 1 identifier
+Date code
+B0MA_TFBGA169_DM_V1
+9.4 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for TFBGA216 13 × 13 mm (A0L2)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 38/84
+===== page 39 =====
+TN1433
+Device markings for TFBGA packages
+Figure 41. TFBGA216 marking example (package top view)
+Product
+identification(1)
+Revision code
+Y WW
+Date code
+Ball A1 identifier
+A0L2_TFBGA216_DM_V2
+9.5 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for TFBGA225 13 × 13 mm (B04V)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 39/84
+===== page 40 =====
+TN1433
+Device markings for TFBGA packages
+Figure 42. TFBGA225 marking example (package top view)
+Product
+identification(1)
+Revision code
+Y WW
+Date code
+Ball A1 identifier
+B04V_TFBGA225_DM_V2
+9.6 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for TFBGA257 10 × 10 mm (B02Y)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 40/84
+===== page 41 =====
+TN1433
+Device markings for TFBGA packages
+Figure 43. TFBGA257 marking example (package top view)
+Product
+identification(1)
+Revision code
+Y WW
+Date code
+Ball A1 identifier
+B02Y_TFBGA257_DM_V2
+9.7 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for TFBGA240+25 14 × 14 mm (A07U)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 41/84
+===== page 42 =====
+TN1433
+Device markings for TFBGA packages
+Figure 44. TFBGA240+25 marking example (package top view)
+Product
+identification(1)
+Revision code
+Y WW
+Date code
+Ball A1 identifier
+A07U_TFBGA240+25_DM_V4
+9.8 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for TFBGA289 9 × 9 mm (B0EB)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 42/84
+===== page 43 =====
+TN1433
+Device markings for TFBGA packages
+Figure 45. TFBGA289 marking example (package top view)
+Product
+identification(1)
+Revision code
+Y
+WW Date code
+Ball A1 identifier
+B0EB_TFBGA289_DM_V1
+9.9 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for TFBGA289 14 × 14 mm (B0NY)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 43/84
+===== page 44 =====
+TN1433
+Device markings for TFBGA packages
+Figure 46. TFBGA289 marking example (package top view)
+Product
+identification(1)
+Revision code
+Y
+WW Date code
+Ball A1 identifier
+B0NY_TFBGA289_DM_V1
+9.10 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for TFBGA320 11 × 11 mm (B0EC)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 44/84
+===== page 45 =====
+TN1433
+Device markings for TFBGA packages
+Figure 47. TFBGA320 marking example (package top view)
+Product
+identification(1)
+Revision code
+Y
+WW Date code
+Ball A1 identifier
+B0EC_TFBGA320_DM_V1
+9.11 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for TFBGA361 12 × 12 mm (B031)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 45/84
+===== page 46 =====
+TN1433
+Device markings for TFBGA packages
+Figure 48. TFBGA361 marking example (package top view)
+Product
+identification (1)
+Revision code
+Y
+WW Date code
+Ball A1 identifier
+B031_TFBGA361_DM_V1
+9.12 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for TFBGA361 16 × 16 mm (B0N8)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 46/84
+===== page 47 =====
+TN1433
+Device markings for TFBGA packages
+Figure 49. TFBGA361 marking example (package top view)
+Product
+identification(1)
+Revision code
+Y
+WW Date code
+Ball A1 identifier
+B0N8_TFBGA361_DM_V1
+9.13 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for TFBGA436 18 × 18 mm (B0D1)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 47/84
+===== page 48 =====
+1. TN1433 - Rev 7 TN1433
+Device markings for TFBGA packages
+Figure 50. TFBGA436 marking example (package top view)
+Product
+identification (1)
+Revision code
+Y WW Date code
+Ball A1 identifier
+B0D1_TFBGA436_DM_V2
+Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+page 48/84
+===== page 49 =====
+10 10.1 10.2 TN1433
+Device markings for UFBGA packages
+Device markings for UFBGA packages
+Device marking for UFBGA59 5 × 5 mm (B0FS)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+Figure 51. UFBGA59 marking example (package top view)
+Product
+identification(1)
+Date code
+Y
+WW Revision code
+Ball A1 identifier
+B0FS_UFBGA59_DM_V3
+1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for UFBGA64 5 × 5 mm (A019)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 49/84
+===== page 50 =====
+TN1433
+Device markings for UFBGA packages
+Figure 52. UFBGA64 marking example (package top view)
+Product
+identification(1)
+Y
+WW
+Revision code
+Date code
+Ball A1 identifier
+A019_UFBGA64_DM_V3
+10.3 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for UFBGA73 5 × 5 mm (B08E)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 50/84
+===== page 51 =====
+TN1433
+Device markings for UFBGA packages
+Figure 53. UFBGA73 marking example (package top view)
+Product
+identification(1)
+WW
+Y Revision code
+Date code
+Ball A1 identifier
+B08E_UFBGA73_DM_V4
+10.4 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for UFBGA81 5 × 5 mm (B0B8)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 51/84
+===== page 52 =====
+TN1433
+Device markings for UFBGA packages
+Figure 54. UFBGA81 marking example (package top view)
+Product
+identification(1)
+WW
+Y Revision code
+Date code
+Ball A1 identifier
+B0B8_UFBGA81_DM_V1
+10.5 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for UFBGA100 7 × 7 mm (A0C2)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 52/84
+===== page 53 =====
+TN1433
+Device markings for UFBGA packages
+Figure 55. UFBGA100 marking example (package top view)
+Product
+identification(1)
+Y WW
+Revision code
+Date code
+Ball A1 identifier
+A0C2_UFBGA100_DM_V3
+10.6 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for UFBGA121 6 × 6 mm (B0CU)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 53/84
+===== page 54 =====
+TN1433
+Device markings for UFBGA packages
+Figure 56. UFBGA121 marking example (package top view)
+Product
+identification(1)
+Y WW Revision code
+Date code
+Ball A1 identifier
+B0CU_UFBGA121_DM_V3
+10.7 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for UFBGA129 7 × 7 mm (B09R)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 54/84
+===== page 55 =====
+TN1433
+Device markings for UFBGA packages
+Figure 57. UFBGA129 marking example (package top view)
+Product
+identification(1)
+Y WW Revision code
+Date code
+Ball A1 identifier
+B09R_UFBGA129_DM_V4
+10.8 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for UFBGA132 7 × 7 mm (A0G8)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 55/84
+===== page 56 =====
+TN1433
+Device markings for UFBGA packages
+Figure 58. UFBGA132 marking example (package top view)
+Product
+identification(1)
+Y WW Revision code
+Date code
+Ball A1 identifier
+A0G8_UFBGA132_DM_V4
+10.9 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for UFBGA144 7 × 7 mm (A0AS)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 56/84
+===== page 57 =====
+TN1433
+Device markings for UFBGA packages
+Figure 59. UFBGA144 marking example (package top view)
+Product
+identification(1)
+Y WW Revision code
+Date code
+Ball A1 identifier
+A0AS_UFBGA144_DM_V4
+10.10 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for UFBGA144 10 × 10 mm (A02Y)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 57/84
+===== page 58 =====
+TN1433
+Device markings for UFBGA packages
+Figure 60. UFBGA144 marking example (package top view)
+Product
+identification(1)
+Revision code
+Y WW
+Date code
+Ball A1 identifier
+A02Y_UFBGA144_DM_V3
+10.11 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for UFBGA169 7 × 7 mm (A0YV)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at top left.
+TN1433 - Rev 7 page 58/84
+===== page 59 =====
+TN1433
+Device markings for UFBGA packages
+Figure 61. UFBGA169 marking example (package top view)
+Ball A1 identifier
+Product
+identification(1)
+Y WW Revision code
+Date code
+A0YV_UFBGA169_DM_V5
+10.12 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for UFBGA176+25 10 × 10 mm (A0E7)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 59/84
+===== page 60 =====
+1. TN1433 - Rev 7 TN1433
+Device markings for UFBGA packages
+Figure 62. UFBGA176+25 marking example (package top view)
+Revision code
+Product
+identification(1)
+Y WW
+Date code
+Ball A1 identifier
+A0E7_UFBGA176+25_DM_V4
+Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+page 60/84
+===== page 61 =====
+11 11.1 11.2 TN1433
+Device markings for VFBGA packages
+Device markings for VFBGA packages
+Device marking for VFBGA142 8 × 8 mm (B0GM)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+Figure 63. VFBGA142 marking example (package top view)
+Product
+identification(1)
+Revision code
+Y
+WW Date code
+Ball A1 identifier
+B0GM_VFBGA142_DM_V1
+1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for VFBGA169 6 × 6 mm (B0LA)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 61/84
+===== page 62 =====
+TN1433
+Device markings for VFBGA packages
+Figure 64. VFBGA169 marking example (package top view)
+Product
+identification(1)
+Y
+WW
+Revision code
+Date code
+Ball A1 identifier
+B0LA_VFBGA169_DM_V1
+11.3 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for VFBGA178 12 × 12 mm (B0GL)
+The following figure gives an example of the locations and orientation of the marking areas versus ball 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball 1 is always located at bottom left.
+TN1433 - Rev 7 page 62/84
+===== page 63 =====
+TN1433
+Device markings for VFBGA packages
+Figure 65. VFBGA178 marking example (package top view)
+Product
+identification(1)
+Revision code
+Y
+WW
+Date code
+Ball 1 identifier
+B0GL_VFBGA178_DM_V1
+11.4 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for VFBGA198 10 × 10 mm (B0GJ)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 63/84
+===== page 64 =====
+TN1433
+Device markings for VFBGA packages
+Figure 66. VFBGA198 marking example (package top view)
+Product
+identification(1)
+Revision code
+Y
+WW Date code
+Ball A1 identifier
+B0GJ_VFBGA198_DM_V1
+11.5 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for VFBGA223 10 × 10 mm (B0GK)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 64/84
+===== page 65 =====
+TN1433
+Device markings for VFBGA packages
+Figure 67. VFBGA223 marking example (package top view)
+Product
+identification(1)
+Revision code
+Y WW
+Date code
+Ball A1 identifier
+B0GK_VFBGA223_DM_V1
+11.6 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for VFBGA225 8 × 8 mm (B0P6)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 65/84
+===== page 66 =====
+TN1433
+Device markings for VFBGA packages
+Figure 68. VFBGA225 marking example (package top view)
+2D matrix
+code
+Product
+identification(1)
+Revision code
+Y WW
+Date code
+Ball A1 identifier
+B0P6_VFBGA225_DM_V1
+1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+11.7 Device marking for VFBGA264 14 × 14 mm (B0GH)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 66/84
+===== page 67 =====
+TN1433
+Device markings for VFBGA packages
+Figure 69. VFBGA264 marking example (package top view)
+Product
+identification(1)
+Revision code
+Y WW
+Date code
+Ball A1 identifier
+B0GH_VFBGA264_DM_V1
+11.8 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for VFBGA273 11 × 11 mm (B0P7)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 67/84
+===== page 68 =====
+TN1433
+Device markings for VFBGA packages
+Figure 70. VFBGA273 marking example (package top view)
+Product
+identification(1)
+Revision code
+Y
+WW Date code
+Ball A1 identifier
+B0P7_VFBGA273_DM_V2
+11.9 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for VFBGA361 10 × 10 mm (B09U)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 68/84
+===== page 69 =====
+TN1433
+Device markings for VFBGA packages
+Figure 71. VFBGA361 marking example (package top view)
+Product
+identification(1)
+Revision code
+Y WW
+Date code
+Ball A1 identifier
+B09U_VFBGA361_DM_V1
+11.10 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for VFBGA424 14 × 14 mm (B0MP)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 69/84
+===== page 70 =====
+TN1433
+Device markings for VFBGA packages
+Figure 72. VFBGA424 marking example (package top view)
+Product
+identification(1)
+Revision code
+Y WW
+Date code
+Ball A1 identifier
+B0MP_VFBGA424_DM_V1
+11.11 1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for VFBGA436 18 × 18 mm (B0MS)
+The following figure gives an example of the locations and orientation of the marking areas versus ball A1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, ball A1 is always located at bottom left.
+TN1433 - Rev 7 page 70/84
+===== page 71 =====
+1. TN1433 - Rev 7 TN1433
+Device markings for VFBGA packages
+Figure 73. VFBGA436 marking example (package top view)
+Product
+identification(1)
+Revision code
+Y WW
+Date code
+Ball A1 identifier
+B0MS_VFBGA436_DM_V1
+Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+page 71/84
+===== page 72 =====
+12 12.1 12.2 TN1433
+Device markings for SiP-LGA packages
+Device markings for SiP-LGA packages
+Device marking for SiP-LGA76 8 × 10.5 mm (B0N2)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+Figure 74. SiP-LGA76 marking example (package top view)
+2D matrix
+code
+Product
+identification(1)
+Certification
+marking
+Y
+WW
+Revision code
+Date code
+Pin 1 identifier
+B0N2_SiP-LGA76_DM_V1
+1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+Device marking for SiP-LGA77 6.5 × 10 mm (B0HQ)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+TN1433 - Rev 7 page 72/84
+===== page 73 =====
+TN1433
+Device markings for SiP-LGA packages
+Figure 75. SiP-LGA77 marking example (package top view)
+Product
+identification(1)
+2D matrix code
+Certification
+marking
+Y
+WW
+Revision code
+Date code
+Pin 1 identifier
+B0HQ_SiP-LGA77_DM_V1
+1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+12.3 Device marking for SiP-LGA86 7.3 × 11 mm (B0CQ)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+TN1433 - Rev 7 page 73/84
+===== page 74 =====
+TN1433
+Device markings for SiP-LGA packages
+Figure 76. SiP-LGA86 marking example (package top view)
+Product
+identification(1)
+2D matrix
+code
+Certification
+marking
+Y
+WW
+Revision code
+Date code
+Pin 1 identifier
+B0CQ_SiP-LGA86_DM_V1
+1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+12.4 Device marking for SiP-LGA92 10 × 10 mm (B0HB)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+TN1433 - Rev 7 page 74/84
+===== page 75 =====
+TN1433
+Device markings for SiP-LGA packages
+Figure 77. SiP-LGA92 marking example (package top view)
+2D matrix
+code
+Product
+identification(1)
+Revision code
+Y
+WW
+Date code
+Pin 1 identifier
+B0HB_SiP-LGA92_DM_V1
+1. Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+12.5 Device marking for SiP-LGA141 11.1 × 13.4 mm (B0TS)
+The following figure gives an example of the locations and orientation of the marking areas versus pin 1 and
+allows engineering samples to be identified.
+With the device text markings oriented as shown below, pin 1 is always located at bottom left.
+TN1433 - Rev 7 page 75/84
+===== page 76 =====
+1. TN1433 - Rev 7 TN1433
+Device markings for SiP-LGA packages
+Figure 78. SiP-LGA141 marking example (package top view)
+2D matrix
+code
+Product
+identification(1)
+Certification
+marking
+Y
+WW
+Revision code
+Date code
+Pin 1 identifier
+B0TS_SiP-LGA141_DM_V1
+Parts marked as “ES”, “E” or accompanied by an engineering sample notification letter, are not yet qualified
+and therefore not approved for use in production. ST is not responsible for any consequences resulting from
+such use. In no event is ST liable for the customer using any of these engineering samples in production. ST’s
+Quality department must be contacted prior to any decision to use these engineering samples to run a
+qualification activity.
+page 76/84
+===== page 77 =====
+TN1433
+Revision history
+Table 1. Document revision history
+Date Version Changes
+13-Jan-2023 1 Initial release.
+29-Jun-2023 2
+The whole document has been updated with the exception of the figures that
+kept the same index (same vertical text in bottom right corner) as in Rev 1 of
+the document.
+19-Sep-2023 3
+Updated Section Introduction .
+Grouped similar package types into corresponding level 1 sections.
+Added following device marking sections:
+• Section 6.6: Device marking for UFQFPN48 6 × 6 mm (A0F2)
+• Section 7.3: Device marking for VFQFPN48 6 × 6 mm (A0BE)
+• Section 10.4: Device marking for UFBGA81 5 × 5 mm (B0B8)
+• Section 11.3: Device marking for VFBGA178 12 × 12 mm (B0GL)
+• Section 11.5: Device marking for VFBGA223 10 × 10 mm (B0GK)
+• Section 11.7: Device marking for VFBGA264 14 × 14 mm (B0GH)
+• Section 12.2: Device marking for SiP-LGA77 6.5 × 10 mm (B0HQ)
+22-Apr-2024 4
+Added following device marking sections:
+• Section 11.9: Device marking for VFBGA361 10 × 10 mm (B09U)
+• Section 11.10: Device marking for VFBGA424 14 × 14 mm (B0MP)
+• Section 11.11: Device marking for VFBGA436 18 × 18 mm (B0MS)
+16-Jul-2024 5
+Added following device marking sections:
+• Section 9.9: Device marking for TFBGA289 14 × 14 mm (B0NY)
+• Section 9.12: Device marking for TFBGA361 16 × 16 mm (B0N8)
+• Section 11.2: Device marking for VFBGA169 6 × 6 mm (B0LA)
+• Section 11.4: Device marking for VFBGA198 10 × 10 mm (B0GJ)
+• Section 11.8: Device marking for VFBGA273 11 × 11 mm (B0P7)
+26-Sep-2025 6
+Added following device marking sections:
+• Section 4.7: Device marking for LQFP80 12 × 12 mm (C03F)
+• Section 4.10: Device marking for LQFP100 14 × 14 mm (OS)
+• Section 4.12: Device marking for LQFP128 14 × 14 mm (MT)
+• Section 5.1: Device marking for TQFP48 7 × 7 mm (ES)
+• Section 5.2: Device marking for TQFP64 10 × 10 mm (9I)
+• Section 6.2: Device marking for UFQFPN24 4 × 4 mm (998Z)
+• Section 11.6: Device marking for VFBGA225 8 × 8 mm (B0P6)
+• Section 12.1: Device marking for SiP-LGA76 8 × 10.5 mm (B0N2)
+• Section 12.5: Device marking for SiP-LGA141 11.1 × 13.4 mm (B0TS)
+01-Dec-2025 7
+Updated following device marking sections:
+• Section 4.1: Device marking for LQFP32 7 × 7 mm (5V)
+• Section 4.2: Device marking for LQFP44 10 × 10 mm (4Y)
+• Section 4.3: Device marking for LQFP48 7 × 7 mm (5B)
+• Section 4.5: Device marking for LQFP64 14 × 14 mm (1R)
+• Section 4.6: Device marking for LQFP80 12 × 12 mm (9X)
+• Section 4.9: Device marking for LQFP100 14 × 14 mm (1L)
+• Section 4.11: Device marking for LQFP128 14 × 14 mm (TC)
+• Section 4.13: Device marking for LQFP144 20 × 20 mm (1A)
+• Section 4.14: Device marking for LQFP176 24 × 24 mm (1T)
+• Section 4.15: Device marking for LQFP208 28 × 28 mm (UH)
+TN1433 - Rev 7 page 77/84
+===== page 78 =====
+TN1433
+Contents
+Contents
+1 General information . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .2
+2 Device markings for SO packages . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .3
+2.1 Device marking for SO8N 4.9 × 6 mm (O7) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+3 Device markings for TSSOP packages . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .4
+3.1 Device marking for TSSOP14 5 × 4.4 mm (6R) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+3.2 Device marking for TSSOP20 6.5 × 4.4 mm (YA) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+4 Device markings for LQFP packages . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .6
+4.1 Device marking for LQFP32 7 × 7 mm (5V). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+4.2 Device marking for LQFP44 10 × 10 mm (4Y). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+4.3 Device marking for LQFP48 7 × 7 mm (5B). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+4.4 Device marking for LQFP64 10 × 10 mm (5W) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+4.5 Device marking for LQFP64 14 × 14 mm (1R) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+4.6 Device marking for LQFP80 12 × 12 mm (9X). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+4.7 Device marking for LQFP80 12 × 12 mm (C03F) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+4.8 Device marking for LQFP80 14 × 14 mm (1S). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+4.9 Device marking for LQFP100 14 × 14 mm (1L). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+4.10 Device marking for LQFP100 14 × 14 mm (OS) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+4.11 Device marking for LQFP128 14 × 14 mm (TC) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+4.12 Device marking for LQFP128 14 × 14 mm (MT) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+4.13 Device marking for LQFP144 20 × 20 mm (1A) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+4.14 Device marking for LQFP176 24 × 24 mm (1T). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+4.15 Device marking for LQFP208 28 × 28 mm (UH) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+5 Device markings for TQFP packages . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .18
+5.1 Device marking for TQFP48 7 × 7 mm (ES) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+5.2 Device marking for TQFP64 10 × 10 mm (9I) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+6 Device markings for UFQFPN packages. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .20
+6.1 Device marking for UFQFPN20 3 × 3 mm (A0A5) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+6.2 Device marking for UFQFPN24 4 × 4 mm (998Z). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+6.3 Device marking for UFQFPN28 4 × 4 mm (A0B0) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
+6.4 Device marking for UFQFPN32 5 × 5 mm (A09E) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22
+6.5 Device marking for UFQFPN32 5 × 5 mm (A0B8) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23
+6.6 Device marking for UFQFPN48 6 × 6 mm (A0F2). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24
+6.7 Device marking for UFQFPN48 7 × 7 mm (A0B9) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25
+7 Device markings for VFQFPN packages . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .27
+TN1433 - Rev 7 page 78/84
+===== page 79 =====
+TN1433
+Contents
+8 Device markings for LFBGA packages . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .31
+9 Device markings for TFBGA packages . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .36
+10 7.1 7.2 7.3 7.4 8.1 8.2 8.3 8.4 8.5 8.6 9.1 9.2 9.3 9.4 9.5 9.6 9.7 9.8 9.9 9.10 9.11 9.12 9.13 10.1 10.2 10.3 10.4 10.5 10.6 10.7 10.8 10.9 10.10 Device marking for VFQFPN32 5 × 5 mm (42) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+Device marking for VFQFPN36 6 × 6 mm (ZR). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+Device marking for VFQFPN48 6 × 6 mm (A0BE) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 28
+Device marking for VFQFPN68 8 × 8 mm (B029). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 29
+Device marking for LFBGA36 6 × 6 mm (AL) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31
+Device marking for LFBGA100 10 × 10 mm (H0) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31
+Device marking for LFBGA144 10 × 10 mm (X3) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+Device marking for LFBGA289 14 × 14 mm (B0ED) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 33
+Device marking for LFBGA354 16 × 16 mm (B02Z) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 33
+Device marking for LFBGA448 18 × 18 mm (B032) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34
+Device marking for TFBGA64 5 × 5 mm (R8) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36
+Device marking for TFBGA100 8 × 8 mm (A08Q). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36
+Device marking for TFBGA169 7 × 7 mm (B0MA) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 37
+Device marking for TFBGA216 13 × 13 mm (A0L2) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 38
+Device marking for TFBGA225 13 × 13 mm (B04V). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 39
+Device marking for TFBGA257 10 × 10 mm (B02Y). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 40
+Device marking for TFBGA240+25 14 × 14 mm (A07U) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 41
+Device marking for TFBGA289 9 × 9 mm (B0EB). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 42
+Device marking for TFBGA289 14 × 14 mm (B0NY) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 43
+Device marking for TFBGA320 11 × 11 mm (B0EC). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 44
+Device marking for TFBGA361 12 × 12 mm (B031) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 45
+Device marking for TFBGA361 16 × 16 mm (B0N8). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 46
+Device marking for TFBGA436 18 × 18 mm (B0D1). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 47
+Device markings for UFBGA packages . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .49
+Device marking for UFBGA59 5 × 5 mm (B0FS). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 49
+Device marking for UFBGA64 5 × 5 mm (A019) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 49
+Device marking for UFBGA73 5 × 5 mm (B08E). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 50
+Device marking for UFBGA81 5 × 5 mm (B0B8). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 51
+Device marking for UFBGA100 7 × 7 mm (A0C2). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 52
+Device marking for UFBGA121 6 × 6 mm (B0CU) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 53
+Device marking for UFBGA129 7 × 7 mm (B09R). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 54
+Device marking for UFBGA132 7 × 7 mm (A0G8) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 55
+Device marking for UFBGA144 7 × 7 mm (A0AS) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 56
+Device marking for UFBGA144 10 × 10 mm (A02Y) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 57
+TN1433 - Rev 7 page 79/84
+===== page 80 =====
+TN1433
+Contents
+10.11 Device marking for UFBGA169 7 × 7 mm (A0YV) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 58
+10.12 Device marking for UFBGA176+25 10 × 10 mm (A0E7) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 59
+11 Device markings for VFBGA packages . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .61
+11.1 Device marking for VFBGA142 8 × 8 mm (B0GM) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 61
+11.2 Device marking for VFBGA169 6 × 6 mm (B0LA). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 61
+11.3 Device marking for VFBGA178 12 × 12 mm (B0GL) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 62
+11.4 Device marking for VFBGA198 10 × 10 mm (B0GJ) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 63
+11.5 Device marking for VFBGA223 10 × 10 mm (B0GK) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 64
+11.6 Device marking for VFBGA225 8 × 8 mm (B0P6). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 65
+11.7 Device marking for VFBGA264 14 × 14 mm (B0GH) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 66
+11.8 Device marking for VFBGA273 11 × 11 mm (B0P7) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 67
+11.9 Device marking for VFBGA361 10 × 10 mm (B09U) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 68
+11.10 Device marking for VFBGA424 14 × 14 mm (B0MP) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 69
+11.11 Device marking for VFBGA436 18 × 18 mm (B0MS) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 70
+12 Device markings for SiP-LGA packages . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .72
+12.1 Device marking for SiP-LGA76 8 × 10.5 mm (B0N2) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 72
+12.2 Device marking for SiP-LGA77 6.5 × 10 mm (B0HQ). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 72
+12.3 Device marking for SiP-LGA86 7.3 × 11 mm (B0CQ). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 73
+12.4 Device marking for SiP-LGA92 10 × 10 mm (B0HB) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 74
+12.5 Device marking for SiP-LGA141 11.1 × 13.4 mm (B0TS) . . . . . . . . . . . . . . . . . . . . . . . . . . . . 75
+Revision history . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .77
+List of tables . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .81
+List of figures. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .82
+TN1433 - Rev 7 page 80/84
+===== page 81 =====
+TN1433
+List of tables
+List of tables
+Table 1. Document revision history . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 77
+TN1433 - Rev 7 page 81/84
+===== page 82 =====
+TN1433
+List of figures
+List of figures
+Figure 1. Figure 2. Figure 3. Figure 4. Figure 5. Figure 6. Figure 7. Figure 8. Figure 9. Figure 10. Figure 11. Figure 12. Figure 13. Figure 14. Figure 15. Figure 16. Figure 17. Figure 18. Figure 19. Figure 20. Figure 21. Figure 22. Figure 23. Figure 24. Figure 25. Figure 26. Figure 27. Figure 28. Figure 29. Figure 30. Figure 31. Figure 32. Figure 33. Figure 34. Figure 35. Figure 36. Figure 37. Figure 38. Figure 39. Figure 40. Figure 41. Figure 42. Figure 43. Figure 44. Figure 45. Figure 46. Figure 47. Figure 48. Figure 49. Figure 50. Figure 51. Figure 52. Figure 53. SO8N marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+TSSOP14 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+TSSOP20 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+LQFP32 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+LQFP44 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+LQFP48 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+LQFP64 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+LQFP64 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+LQFP80 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+LQFP80 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+LQFP80 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+LQFP100 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+LQFP100 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+LQFP128 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+LQFP128 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+LQFP144 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+LQFP176 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+LQFP208 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+TQFP48 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+TQFP64 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+UFQFPN20 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+UFQFPN24 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
+UFQFPN28 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22
+UFQFPN32 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23
+UFQFPN32 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24
+UFQFPN48 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25
+UFQFPN48 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26
+VFQFPN32 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+VFQFPN36 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 28
+VFQFPN48 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 29
+VFQFPN68 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30
+LFBGA36 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31
+LFBGA100 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+LFBGA144 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+LFBGA289 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 33
+LFBGA354 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34
+LFBGA448 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 35
+TFBGA64 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36
+TFBGA100 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 37
+TFBGA169 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 38
+TFBGA216 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 39
+TFBGA225 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 40
+TFBGA257 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 41
+TFBGA240+25 marking example (package top view). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 42
+TFBGA289 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 43
+TFBGA289 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 44
+TFBGA320 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 45
+TFBGA361 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 46
+TFBGA361 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 47
+TFBGA436 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 48
+UFBGA59 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 49
+UFBGA64 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 50
+UFBGA73 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 51
+TN1433 - Rev 7 page 82/84
+===== page 83 =====
+TN1433
+List of figures
+Figure 54. Figure 55. Figure 56. Figure 57. Figure 58. Figure 59. Figure 60. Figure 61. Figure 62. Figure 63. Figure 64. Figure 65. Figure 66. Figure 67. Figure 68. Figure 69. Figure 70. Figure 71. Figure 72. Figure 73. Figure 74. Figure 75. Figure 76. Figure 77. Figure 78. UFBGA81 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 52
+UFBGA100 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 53
+UFBGA121 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 54
+UFBGA129 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 55
+UFBGA132 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 56
+UFBGA144 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 57
+UFBGA144 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 58
+UFBGA169 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 59
+UFBGA176+25 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 60
+VFBGA142 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 61
+VFBGA169 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 62
+VFBGA178 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 63
+VFBGA198 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 64
+VFBGA223 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 65
+VFBGA225 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 66
+VFBGA264 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 67
+VFBGA273 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 68
+VFBGA361 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 69
+VFBGA424 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 70
+VFBGA436 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 71
+SiP-LGA76 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 72
+SiP-LGA77 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 73
+SiP-LGA86 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 74
+SiP-LGA92 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 75
+SiP-LGA141 marking example (package top view) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 76
+TN1433 - Rev 7 page 83/84
+===== page 84 =====
+TN1433
+IMPORTANT NOTICE – READ CAREFULLY
+STMicroelectronics NV and its subsidiaries (“ST”) reserve the right to make changes, corrections, enhancements, modifications, and improvements to ST
+products and/or to this document at any time without notice.
+In the event of any conflict between the provisions of this document and the provisions of any contractual arrangement in force between the purchasers and
+ST, the provisions of such contractual arrangement shall prevail.
+The purchasers should obtain the latest relevant information on ST products before placing orders. ST products are sold pursuant to ST’s terms and
+conditions of sale in place at the time of order acknowledgment.
+The purchasers are solely responsible for the choice, selection, and use of ST products and ST assumes no liability for application assistance or the design of
+the purchasers’ products.
+No license, express or implied, to any intellectual property right is granted by ST herein.
+Resale of ST products with provisions different from the information set forth herein shall void any warranty granted by ST for such product.
+If the purchasers identify an ST product that meets their functional and performance requirements but that is not designated for the purchasers' market
+segment, the purchasers shall contact ST for more information.
+ST and the ST logo are trademarks of ST. For additional information about ST trademarks, refer to www.st.com/trademarks. All other product or service names
+are the property of their respective owners.
+Information in this document supersedes and replaces information previously supplied in any prior versions of this document.
+© 2025 STMicroelectronics – All rights reserved
+TN1433 - Rev 7 page 84/84

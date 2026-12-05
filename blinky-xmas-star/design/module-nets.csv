@@ -1,0 +1,8 @@
+net,modules,note
+BUCK_EN,Buck 5V;User controls,"AP64200 EN (pin 3), set by the EN divider R205/R206 with C209; SW601 pulls it to GND for off (DC-071, DC-079, DC-085); a high-impedance node routed from the buck to the switch at the edge"
+LED_DATA,Microcontroller;LED data buffer,"3.3 V push-pull data from the SPI1 MOSI pin (or a timer channel with DMA) into the buffer's A input; held low by R701 while the microcontroller is in reset (DC-094); single-wire LED code, bit times 0.25 to 1.00 us (DS-629, DS-631)"
+LED_DIN,LED data buffer;LED chain,"5 V data from the buffer's Y output through R702 (series R1, about 500 ohm, DS-639, DC-107) into DIN of the first LED"
+BTN,User controls;Microcontroller,"pattern button, active low: 10 kOhm pull-up to +3V3 (DC-057), filter, series resistor and ESD diode (marked default, return item 12)"
+SWDIO,SWD header;Microcontroller,"SWD data (header pin 2), pulled up on the board (DC-099, DS-330)"
+SWCLK,SWD header;Microcontroller,"SWD clock (header pin 4); the part's own pull-down after reset (DS-261)"
+NRST,SWD header;Microcontroller,"reset, active low (header pin 10), driven by the probe; pull-up and capacitor at the microcontroller (DS-472)"

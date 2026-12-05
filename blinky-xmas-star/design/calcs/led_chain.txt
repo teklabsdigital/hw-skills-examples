@@ -1,0 +1,25 @@
+HSI low: SPI 5.930 MHz, code period 1.349 us
+  T0H (0 code high)                                            0.337 us  limit 0.25 to 0.40 us (DS-629)  inside
+  T1H (1 code high)                                            0.843 us  limit 0.63 to 1.00 us (DS-631)  inside
+  T0L (0 code low)                                             1.012 us  limit >= 0.80 us (DS-630)  inside
+  T1L (1 code low)                                             0.506 us  limit >= 0.20 us (DS-632)  inside
+  code period                                                  1.349 us  limit >= 1.20 us (DS-628)  inside
+  longest low inside a frame                                   1.012 us  limit < 20 us (DS-636)  inside
+HSI high: SPI 6.111 MHz, code period 1.309 us
+  T0H (0 code high)                                            0.327 us  limit 0.25 to 0.40 us (DS-629)  inside
+  T1H (1 code high)                                            0.818 us  limit 0.63 to 1.00 us (DS-631)  inside
+  T0L (0 code low)                                             0.982 us  limit >= 0.80 us (DS-630)  inside
+  T1L (1 code low)                                             0.491 us  limit >= 0.20 us (DS-632)  inside
+  code period                                                  1.309 us  limit >= 1.20 us (DS-628)  inside
+  longest low inside a frame                                   0.982 us  limit < 20 us (DS-636)  inside
+frame for 50 LEDs: 1.90 ms at the slowest clock (data 1.62 ms + reset 280 us)
+frames per second the chain can take                           527  limit >= 30 (DS-600)  inside
+LEDs in the chain                                              50  limit < 1024 at 30 frames per second (DS-600)  inside
+first DIN edge through R702 (led_data.py)                      17.0 ns  limit <= 10 % of T0H min = 25 ns (own)  inside
+chain-end edge at TP801 through R801 with a probe              34.0 ns  limit <= 25 % of T0H min = 62.5 ns (own: a 0 code still reads at the pad)  inside
+last DOUT into a shorted TP801 through R801: 10.1 mA (no DOUT rating published, DS-644; R801 is the datasheet's protective R2, DS-637, DS-639)
++5V at every LED (copper drop left out)                        4.85 to 5.12 V  limit 3.7 to 5.5 V (DS-621)  inside
+  margin to 5.5 V: 0.38 V; IC supply pins are judged against their operating range (DC-073 item 1, accepted DC-136)
+terms left out: DOUT drive strength, rise time and output levels of each LED (DS-644: none published); the chain is taken to regenerate the code at each LED, as DS-599 and the Figure of section 11 show (a reading); the delay through each LED (not published); the +5V copper drop to the far LEDs (board stage, ST7); the track capacitance between LEDs (board stage)
+check: all inside
+(exit 0)

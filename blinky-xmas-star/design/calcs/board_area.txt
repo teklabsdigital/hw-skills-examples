@@ -1,0 +1,92 @@
+Parts counted from hardware/blinky.net: 158 with a footprint (reserved and not-fitted positions included)
+  on the star (LEDs and their capacitors on both faces, TH201 on the front): 101, with gap 1224 mm2
+  on the stem's front: 57, courtyards 1064 mm2, with gap 1296 mm2
+Courtyards read (place, footprint: count x width x height mm):
+  star, Capacitor_SMD:C_0805_2012Metric: 50 x 3.40 x 1.96
+  star, Resistor_SMD:R_0805_2012Metric: 1 x 3.36 x 1.90
+  star, blinky:LED_SK6805MICRO-J_2.7x2.4mm: 50 x 3.70 x 3.00
+  stem, Capacitor_SMD:CP_Elec_6.3x7.7: 1 x 9.40 x 7.10
+  stem, Capacitor_SMD:C_0805_2012Metric: 14 x 3.40 x 1.96
+  stem, Capacitor_SMD:C_1206_3216Metric: 8 x 4.60 x 2.30
+  stem, Diode_SMD:D_SMA: 2 x 7.00 x 3.50
+  stem, Diode_SMD:D_SOD-323_HandSoldering: 1 x 4.00 x 1.90
+  stem, Inductor_SMD:L_1206_3216Metric: 1 x 4.70 x 2.40
+  stem, Package_SO:Diodes_SO-8EP: 1 x 7.00 x 5.10
+  stem, Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm: 1 x 7.70 x 7.00
+  stem, Package_TO_SOT_SMD:SC-74A-5_1.55x2.9mm_P0.95mm: 1 x 4.40 x 3.40
+  stem, Resistor_SMD:R_0805_2012Metric: 14 x 3.36 x 1.90
+  stem, TestPoint:TestPoint_Pad_D1.5mm: 6 x 2.50 x 2.50
+  stem, blinky:DC-044A-2.5A-2.0: 1 x 12.55 x 12.20
+  stem, blinky:Fuse_Littelfuse_1812L: 1 x 8.02 x 4.16
+  stem, blinky:L_Bourns_SRP1038A: 1 x 14.60 x 11.10
+  stem, blinky:PinHeader_2x05_P1.27mm_Amphenol_20021121: 1 x 7.30 x 6.84
+  stem, blinky:SOT-89-3_TabNoNet: 1 x 5.60 x 5.20
+  stem, blinky:SW_Push_XKB_TS-1187A_ABCD: 1 x 8.00 x 5.66
+  stem, blinky:SW_SPDT_Shouhan_MSK12C02_T4: 1 x 9.40 x 5.05
+
+Star: 125 mm tip to tip across the sharp lines, tip radius 65.72 mm, inner radius 25.10 mm, height 118.9 mm; solid 4848 mm2 a face; hollow (DC-188) with a 10 mm frame 3588 mm2 a face (74 % of solid); parts with gap about 612 mm2 a face (17.1 % of the frame)
+  tips rounded 1.5 mm (DC-189): each tip 3.35 mm shorter, so 118.6 mm across the side tips as cut
+  cutout: the star offset 10.0 mm inward (scale 0.5076): tip radius 33.36 mm, inner radius 12.74 mm, corners rounded 1.0 mm
+Frame stack on one face, outer edge to cutout, at an LED with its capacitor beside it (DC-189):
+  LED centre 3.00 mm in (LED_INSET), inner pad edge 3.85 mm
+    3.85 to   4.01 mm  clearance, LED inner pad (DOUT) to the front +5V plane             CN-006 Default clearance
+    4.01 to   4.82 mm  +5V plane past the LED (holds a back element's 0.81 mm +5V via, DC-201) CN-007 via 0.81
+    4.82 to   4.98 mm  clearance, via to the back GND plane round it                      CN-006
+    4.98 to   5.28 mm  copper to the cutout's edge                                        fab-capabilities.csv edge_clearance rule 0.3
+    0.00 to   0.30 mm  copper to the outer edge                                           fab-capabilities.csv edge_clearance rule 0.3
+    0.30 to   0.50 mm  /BUCK_EN to TH201 (DC-181), the outermost front lane (DC-201)      CN-005 Default width
+    0.50 to   0.66 mm  clearance, /BUCK_EN to the data track                              CN-006
+    0.66 to   0.86 mm  data track passing the capacitor, in a gap in the plane (DC-201)   CN-005
+    0.86 to   1.02 mm  clearance, data track to the capacitor's GND pad                   CN-006
+    1.02 to   3.92 mm  100 nF 0805 across the frame, GND pad outer, +5V pad inner (its +5V pad joins the plane) C_0805_2012Metric pads
+  needed 5.28 mm (inner run 5.28; outer run 3.92 reaches the plane's edge past the LED at 4.01); narrowest whole mm not under 10: 10 mm; drawn 10.0 mm
+  LED centres: nearest the cutout's sharp line 7.00 mm (D811), nearest the outer sharp line 3.00 mm (D821)
+frame check: pass
+Stem: 30 mm wide; its sides meet the lower points' edges at y = 36.00 mm (10.90 mm below the star's bottom inner corner); length measured from that line to the bottom edge
+Gap 0.50 mm; routing allowance 40 % of the stem's free area; own figures: courtyard to edge 0.5 mm, grip bands 2 x 30 x 8 mm, strain slot keep-out 4 x 8 mm
+  length   stem mm2   free mm2      used   routing
+    40 mm       1200        633   204.7 %  -104.7 %  OVER
+    45 mm       1350        778   166.6 %   -66.6 %  OVER
+    50 mm       1500        923   140.4 %   -40.4 %  OVER
+    55 mm       1650       1068   121.3 %   -21.3 %  OVER
+    60 mm       1800       1213   106.8 %    -6.8 %  OVER
+    65 mm       1950       1358    95.4 %     4.6 %  OVER
+    70 mm       2100       1503    86.2 %    13.8 %  OVER
+    75 mm       2250       1648    78.6 %    21.4 %  OVER
+    80 mm       2400       1793    72.3 %    27.7 %  OVER
+    85 mm       2550       1938    66.9 %    33.1 %  OVER
+    90 mm       2700       2083    62.2 %    37.8 %  OVER
+    95 mm       2850       2228    58.2 %    41.8 %  meets
+   100 mm       3000       2373    54.6 %    45.4 %  meets
+   105 mm       3150       2518    51.5 %    48.5 %  meets
+
+Stem length: 95 mm (smallest in 5 mm steps meeting the allowance)
+  stem 2850 mm2; taken out: edges 110, grip bands 480, strain slot 32; free 2228 mm2; parts with gap 1296 mm2 = 58.2 %, routing 41.8 %
+  board as cut (tips rounded): 193.4 mm tall (top tip y = -62.36, stem bottom y = 131.00), 118.6 mm wide; 125 mm and 196.7 mm across the sharp lines
+Left out: the ceramic parts' 5 mm keep-out round the slots and the neck band (only ceramic parts are kept out, and resistors, ICs and test pads may sit there); the jack's plug outside the outline (the jack points down out of the bottom edge, so no strip is kept on the board); silkscreen; the floor plan's channels (BR-04-08)
+
+Floor plan (BR-04-10): the stem's zones, parts with gap 0.5 mm against the zone's free area (inside the 0.5 mm edge strip, less the grip bands, the slot keep-outs and J101's courtyard box; grid 0.2 mm)
+zone      free mm2     parts    fill  routing  parts
+LEDDRV         143        74   52.1 %   47.9 %  C701 R701 R702 R801 TP701 TP801 U701
+BUTTON         160        91   57.1 %   42.9 %  C601 D601 R601 R602 SW602
+MCU            406       257   63.4 %   36.6 %  C401 C402 C501 C901 C902 C903 J501 R501 R901 R902 TP401 U401 U901
+BUCK           686       444   64.8 %   35.2 %  C201 C202 C203 C204 C205 C206 C207 C208 C209 C210 C211 C212 C213 C214 L201 R201 R202 R203 R204 R205 R206 TP201 U201
+INPUT          657       263   40.0 %   60.0 %  C101 D101 D102 F101 FB101 SW601 TP101 TP102
+stem          2052      1130   55.1 %   44.9 %
+parts with no zone: none; stem parts in no stem zone: none
+STAR_LEDS and TH201_SPOT: 101 parts, with gap 1224 mm2 over two faces of 7175 mm2 (17.1 %)
+bypass (DC-204): 13 rows (the last covers C801 to C850); each capacitor on its pin's net and in its IC's zone: yes
+  BUCK      C201          U201.2            +VIN            entry 6
+  BUCK      C202          U201.2            +VIN            entry 5
+  BUCK      C210          U201.2            +VIN            entry 4
+  BUCK      C211          U201.2            +VIN            entry 3
+  BUCK      C212          U201.2            +VIN            entry 2
+  BUCK      C213          U201.2            +VIN            entry 1
+  BUCK      C205          U201.1            Net-(U201-BST)  entry -
+  MCU       C401          U401.2            +5V             entry 1
+  MCU       C402          U401.3            +3V3            entry 1
+  MCU       C903          U901.4            +3V3            entry 1
+  MCU       C901          U901.4            +3V3            entry 2
+  LEDDRV    C701          U701.5            +5V             entry 1
+  STAR_LEDS C801 to C850  D801.3 to D850.3  +5V             entry 1
+design/floorplan.csv: matches this script's floor plan

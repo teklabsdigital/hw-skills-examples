@@ -1,0 +1,267 @@
+(footprint "SW_SPDT_Shouhan_MSK12C02_T4"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "SHOU HAN MSK12C02 slide switch; pads from the maker's mounting reference (DS-1010) as KiCad 10 Button_Switch_SMD:SW_SPDT_Shouhan_MSK12C02 places them (the drawing turned 180 degrees), with the four mounting tabs numbered 4, the drawing's terminal 4 (DS-997, design/pins.csv), in place of KiCad's SH; terminals 0.6 x 1.3 mm, tabs 1.05 x 0.7 mm, post holes 0.85 mm")
+	(tags "SW_SPDT_Shouhan_MSK12C02_T4")
+	(property "Reference" "REF**"
+		(at 0 -4.1 0)
+		(layer "F.SilkS")
+		(uuid "8b3ea237-931d-5f87-b788-df324979be7a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SW_SPDT_Shouhan_MSK12C02_T4"
+		(at 0 2.95 0)
+		(layer "F.Fab")
+		(uuid "833f8a4d-68b2-56d4-b3e1-06c344858f82")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ad172505-2f39-5d43-9ca5-5c343aeb6bfd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "75ba4f6a-a619-5659-b26c-3293a68e2ebb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.7 -1.56)
+		(end 0.2 -1.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c1374a56-5abc-59e5-be8b-759a7460c47d")
+	)
+	(fp_line
+		(start 1.3 -1.56)
+		(end 1.7 -1.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b6678851-cdb8-5a50-ad1e-fcf6928601ef")
+	)
+	(fp_line
+		(start 4.21 -0.5)
+		(end 4.21 0.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0efa1b3d-9bda-504d-8227-fdf386df4353")
+	)
+	(fp_line
+		(start -2.9 1.56)
+		(end 2.9 1.56)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "390b30ac-82ea-5133-bdbd-1578a229df43")
+	)
+	(fp_line
+		(start -4.21 -0.5)
+		(end -4.21 0.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3871a10b-4940-53df-b76c-cce03c3287f3")
+	)
+	(fp_line
+		(start -4.7 -3.1)
+		(end 4.7 -3.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3be5a6ec-30f7-592e-a706-66c0624246f7")
+	)
+	(fp_line
+		(start 4.7 -3.1)
+		(end 4.7 1.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "dd336bdb-6f65-5245-8799-eafb618fa1d5")
+	)
+	(fp_line
+		(start 4.7 1.95)
+		(end -4.7 1.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0ec71de4-3212-528d-ab98-c016a96a778b")
+	)
+	(fp_line
+		(start -4.7 1.95)
+		(end -4.7 -3.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "cec865b7-4e75-5d0b-91e2-68b4cb783afe")
+	)
+	(fp_line
+		(start -4.1 -1.45)
+		(end 4.1 -1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "43b119ee-c789-53ae-b0b9-a458d41b0d9c")
+	)
+	(fp_line
+		(start 4.1 -1.45)
+		(end 4.1 1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8ab9a7eb-1999-50ad-b898-9a1b8d5d4721")
+	)
+	(fp_line
+		(start 4.1 1.45)
+		(end -4.1 1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e1ee2cbd-ec94-5fd9-a9ed-400add64bfeb")
+	)
+	(fp_line
+		(start -4.1 1.45)
+		(end -4.1 -1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0a50483d-2965-5f89-8205-fadc710cb86b")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "dd0a3a83-db73-58c7-9675-bebdb427ea19")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.25 -1.95)
+		(size 0.6 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ec5b8b5e-ae1f-57e3-8fee-d00e21a626fa")
+	)
+	(pad "2" smd rect
+		(at 0.75 -1.95)
+		(size 0.6 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2e185cc6-e399-5d48-a87b-1faf47bd6be2")
+	)
+	(pad "3" smd rect
+		(at 2.25 -1.95)
+		(size 0.6 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "cec51c36-5727-5591-b751-690c8700a7d6")
+	)
+	(pad "4" smd rect
+		(at -3.675 -1.1)
+		(size 1.05 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2f0cf54b-97bc-5946-afbf-0b28f4cb2ed2")
+	)
+	(pad "4" smd rect
+		(at -3.675 1.1)
+		(size 1.05 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "311b403b-c26e-54f7-89d4-59e8b6e99124")
+	)
+	(pad "4" smd rect
+		(at 3.675 -1.1)
+		(size 1.05 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6fa27d6f-5271-510d-a0e9-c1488084d096")
+	)
+	(pad "4" smd rect
+		(at 3.675 1.1)
+		(size 1.05 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "60749206-ad5f-5f37-987c-bd88f596f20d")
+	)
+	(pad "" np_thru_hole circle
+		(at -1.5 0)
+		(size 0.85 0.85)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(uuid "5b933667-9df7-5d59-b3bc-75f17c0ec6fe")
+	)
+	(pad "" np_thru_hole circle
+		(at 1.5 0)
+		(size 0.85 0.85)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(uuid "2e33fea7-a439-5dfd-a135-9ed85b497fc6")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/blinky.3dshapes/SW_SPDT_Shouhan_MSK12C02_T4.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,256 @@
+
+===== page 1 =====
+SS32 THRU SS3200
+Reverse Voltage - 20 to 200 Volts Forward Current - 3.0 Ampere
+SURFACE MOUNT SCHOTTKY BARRIER RECTIFIER
+Features
+DO-214AC/SMA
+
+
+
+
+
+
+
+The plastic package carries Underwriters Laboratory
+Flammability Classification 94V-0
+For surface mounted applications
+Metal silicon junction,majority carrier conduction
+Low power loss,high efficiency
+Built-in strain relief,ideal for automated placement
+High forward surge current capability
+High temperature soldering guaranteed:
+250 °C/10 seconds at terminals
+0.067 (1.70)
+0.051 (1.30)
+0.110(2.80)
+0.090(2.30)
+0.177(4.50)
+0.150(3.80)
+0.012(0.305)
+0.006(0.152)
+0.097(2.45)
+0.073(1.85)
+0.061(1.55)
+0.029(0.75)
+0.008(0.20)
+0.002(0.05
+)
+Mechanical Data
+0.209(5.30)
+Case : JEDEC DO-214AC/SMA molded plastic body
+Terminals : Solderable per MIL-STD-750,Method 2026
+Polarity : Color band denotes cathode end Mounting
+Position : Any
+Weight : 0.0018 ounce, 0.064 grams
+0.184(4.70)
+Dimensions in inches and (millimeters)
+Maximum Ratings And Electrical Characteristics
+Ratings at 25 C ambient temperature unless otherwise specified.
+Single phase half-wave 60Hz,resistive or inductive load,for capacitive load current derate by 20%.
+Parameter
+SYMBOLS MDD
+SS32
+MDD
+SS33
+MDD
+SS34
+MDD
+SS35
+MDD
+SS36
+MDD
+SS38
+MDD
+SS310
+MDD
+SS3150
+MDD
+SS3200
+UNITS
+Marking Code
+Maximum repetitive peak reverse voltage VRMM 20 30 40 50 60 80 RR
+100 150 200 V
+Maximum RMS voltage VRMS 14 21 28 35 42 56 70 105 140 V
+Maximum DC blocking voltage VDC 20 30 40 50 60 80 100 150 200 V
+Maximum average forward rectified current
+at TL(see fig.1)
+I(AV) 3.0 A
+Peak forward surge current
+8.3ms single half sine-wave
+superimposed onrated load (JEDEC Method)
+IFSM 80 A
+Maximum instantaneous forward voltage at 3.0A VF 0.55 0.70 0.85 0.95 V
+Maximum DCreverse current TA=25℃
+at rated DCblocking voltage TA=125℃ 0.5 0.3
+IR
+mA
+5 3.0
+Typical junction capacitance (NOTE 1) CJ 250 180 pF
+Typical thermal resistance (NOTE 2) RJA 70 ℃/W
+Operating junction temperature range TJ -55 to +125 ℃
+Storage temperature range TSTG -55 to +150 ℃
+Note:1.Measured at 1MHz and applied reverse voltage of 4.0V D.C.
+2.P.C.B. mounted with 0.2x0.2”(5.0x5.0mm) copper pad areas
+http://www.microdiode.com Rev:2024A5 Page :1
+===== page 2 =====
+SS32 THRU SS3200
+Reverse Voltage - 20 to 200 Volts Forward Current - 3.0 Ampere
+Typical Characterisitics
+Fig.1 Forward Current Derating Curve
+3.5
+Average Forward Current (A)
+3.0
+2.4
+1.8
+1.2
+0.6
+0.0
+Fig.2 Typical Reverse Characteristics
+Single phase half-wave 60 Hz
+resistive or inductive load
+Instaneous Reverse Current ( μA)
+104
+103
+102
+101
+100
+TJ=100°C
+TJ=75°C
+SS32~SS36
+SS38~SS3200
+TJ=25°C
+25 50 75 100 125 150
+Lead Temperature (°C)
+Fig.3 Typical Forward Characteristic
+0
+20 40 60 80
+100
+Percent of Rated Peak Reverse Voltage（%）
+Fig.4 Typical Junction Capacitance
+Instaneous Forward Current (A)
+20
+10
+1.0
+0.1
+TJ=25°C
+SS32~SS35
+SS36
+SS38/SS310
+SS3150/SS3200
+Junction Capacitance (pF)
+1000
+500
+200
+100
+20
+10
+SS32~SS35
+SS36~SS3200
+0.6
+0 0.4 1.4
+0.2 0.8 1.0 1.2 1.8
+1.6
+Instaneous Forward Voltage (V)
+1
+0.1 10
+Reverse Voltage (V)
+100
+Fig.5 Maximum Non-Repetitive Peak
+Forward Surage Current
+Fig.5- Typical Transient Thermal Impedance
+Peak Forward Surage Current (A)
+100
+80
+60
+40
+20
+00
+8.3 ms Single (JEDEC Method)
+Half Sine Wave
+1
+10 100
+Number of Cycles at 60Hz
+Transient Thermal Impedance（°C/W）
+100
+10
+1
+0.01 100
+0.1 1 10
+t, Pulse Duration（sec）
+The curve above is for reference only.
+http://www.microdiode.com Rev:2024A5
+Page :2
+===== page 3 =====
+SS32 THRU SS3200
+Reverse Voltage - 20 to 200 Volts Forward Current - 3.0 Ampere
+Packing information
+unit:mm
+P0
+Item Symbol Tolerance SMA
+P1
+d
+Carrier width A 0.1 2.80
+E
+Carrier length B 0.1 5.33
+F
+Carrier depth C 0.1 2.36
+W
+B
+Sprocket hole d 0.05 1.50
+13" Reel outside diameter D 2.0 330.00
+13" Reel inner diameter D1 min 50.00
+7" Reel outside diameter D 2.0 178.00
+A
+P
+7" Reel inner diameter D1 min 62.00
+Feed hole diameter D2 0.5 13.00
+Sprocket hole position E 0.1 1.75
+Punch hole position F 0.1 5.50
+D2
+D1
+Punch hole pitch P 0.1 4.00
+T
+Sprocket hole pitch P0 0.1 4.00
+Embossment center P1 0.1 2.00
+C
+Overall tape thickness T 0.1 0.28
+W1
+Tape width W 0.3 12.00
+D
+Reel width W1 1.0 18.00
+Note:Devices are packed in accor dance with EIA standar RS-481-A and specifications listed above.
+Reel packing
+PACKAGE REEL SIZE REEL
+(pcs)
+COMPONENT
+SPACING
+(m/m)
+BOX
+(pcs)
+INNER
+BOX
+(m/m)
+REEL
+DIA,
+(m/m)
+CARTON
+SIZE
+(m/m)
+CARTON
+(pcs)
+APPROX.
+GROSS WEIGHT
+(kg)
+SMA 7" 2,000 4.0 4,000 183*155*183 178 382*356*392 80,000 16.0
+SMA 11" 5,000 4.0 10,000 290*290*38 330 310*310*360 80,000 11.0
+SMA 13" 7,500 4.0 15,000 335*335*38 330 350*330*360 120,000 14.5
+Suggested Pad Layout
+Symbol Unit (mm) Unit (inch)
+A 1.68 0.066
+B 1.52 0.060
+C 3.93 0.154
+D 2.41 0.095
+E 5.45 0.215
+http://www.microdiode.com Rev:2024A5
+Page :3

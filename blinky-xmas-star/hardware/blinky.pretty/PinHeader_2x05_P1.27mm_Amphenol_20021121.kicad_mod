@@ -1,0 +1,241 @@
+(footprint "PinHeader_2x05_P1.27mm_Amphenol_20021121"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Amphenol 20021121-00010C4LF 2 x 5 1.27 mm SMD header without post; pads from the maker's RECOMMENDED PCB LAYOUT (DS-1039): 0.76 wide, 6.30 outside to outside, 2.40 inside, 1.27 pitch, so 1.95 x 0.76 mm pads at +/-2.175 mm; odd pins one row, pin 2 beside pin 1 (DS-1036); the post holes are for the product with post only, so none; drawing turned 90 degrees, pin 1 top left")
+	(tags "PinHeader_2x05_P1.27mm_Amphenol_20021121")
+	(property "Reference" "REF**"
+		(at 0 -4.425 0)
+		(layer "F.SilkS")
+		(uuid "ff03324e-f0d2-526b-830a-a6f8d80f60cf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "PinHeader_2x05_P1.27mm_Amphenol_20021121"
+		(at 0 4.425 0)
+		(layer "F.Fab")
+		(uuid "a80a6670-9c5e-5f9a-870f-3fcb82505c85")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5901ce10-1539-52b0-81d9-b68f551fc703")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4d872f7e-2d11-5102-af73-be227611c5a5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.825 -3.285)
+		(end 1.825 -3.285)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d18109b2-8f17-58fe-b642-eae95d4ad64a")
+	)
+	(fp_line
+		(start -1.825 3.285)
+		(end 1.825 3.285)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "175cbe48-dd62-562b-bae5-9fb964f4b610")
+	)
+	(fp_line
+		(start -3.65 -3.42)
+		(end 3.65 -3.42)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6b5141b8-3153-532e-8720-2efd7148cb72")
+	)
+	(fp_line
+		(start 3.65 -3.42)
+		(end 3.65 3.42)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "86529a6d-0bd5-5e8a-837a-a10447e010f5")
+	)
+	(fp_line
+		(start 3.65 3.42)
+		(end -3.65 3.42)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6a11c998-0596-5138-b8f0-021f0a95b2ee")
+	)
+	(fp_line
+		(start -3.65 3.42)
+		(end -3.65 -3.42)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2f0e376d-e7b0-5ab7-96ac-1348c0d72445")
+	)
+	(fp_line
+		(start -1.715 -3.175)
+		(end 1.715 -3.175)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "28f7a3df-f7c2-5642-aee4-27ac95235ff4")
+	)
+	(fp_line
+		(start 1.715 -3.175)
+		(end 1.715 3.175)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bf6da8ea-2d0c-5248-9bdf-8c77b8a0d17e")
+	)
+	(fp_line
+		(start 1.715 3.175)
+		(end -1.715 3.175)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4f7775fa-2cb5-5aab-ac58-d75acc211823")
+	)
+	(fp_line
+		(start -1.715 3.175)
+		(end -1.715 -3.175)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1299be46-611b-5a98-a06c-03ffd6d11745")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "48ce473f-4b15-5314-8e4a-117c2ecb758b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.175 -2.54)
+		(size 1.95 0.76)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "62d8bb47-b08d-589e-9990-86946b62891e")
+	)
+	(pad "2" smd rect
+		(at 2.175 -2.54)
+		(size 1.95 0.76)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "72a36c0c-ea22-511a-9f62-6ebef59fb896")
+	)
+	(pad "3" smd rect
+		(at -2.175 -1.27)
+		(size 1.95 0.76)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fdb382a7-a782-5f02-9d66-2ebc0ef5639d")
+	)
+	(pad "4" smd rect
+		(at 2.175 -1.27)
+		(size 1.95 0.76)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9293f14e-f3ee-52f2-b75d-009cf8fd6d79")
+	)
+	(pad "5" smd rect
+		(at -2.175 0)
+		(size 1.95 0.76)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b722217b-27e1-5253-9523-dc0e64f46931")
+	)
+	(pad "6" smd rect
+		(at 2.175 0)
+		(size 1.95 0.76)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2529ea40-968f-5a89-af91-d9079e50071a")
+	)
+	(pad "7" smd rect
+		(at -2.175 1.27)
+		(size 1.95 0.76)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3e09c764-5c66-5f30-8cac-b9b7e892d8e2")
+	)
+	(pad "8" smd rect
+		(at 2.175 1.27)
+		(size 1.95 0.76)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6476fdbc-1d53-5bfe-a3a4-53f3b5f1edf4")
+	)
+	(pad "9" smd rect
+		(at -2.175 2.54)
+		(size 1.95 0.76)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0fd126d3-fdeb-59a9-b302-9df7a89a8fc7")
+	)
+	(pad "10" smd rect
+		(at 2.175 2.54)
+		(size 1.95 0.76)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5e3736d2-4350-55cb-95fb-abb7cf6edcdf")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_1.27mm.3dshapes/PinHeader_2x05_P1.27mm_Vertical_SMD.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

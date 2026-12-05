@@ -1,0 +1,36 @@
+# KiCad and generated files stay byte-exact on checkout: no line-ending conversion
+*.kicad_sch    -text
+*.kicad_pcb    -text
+*.kicad_pro    -text
+*.kicad_dru    -text
+*.kicad_sym    -text
+*.kicad_mod    -text
+*.kicad_wks    -text
+*.net          -text
+*.cir          -text
+*.gbr          -text
+*.gbrjob       -text
+*.drl          -text
+*-job.gbrjob   -text
+fp-lib-table   -text
+sym-lib-table  -text
+*.csv          -text
+*.json         -text
+
+# Generated files: marked as generated in diffs
+hardware/**/*.kicad_sch    linguist-generated
+hardware/**/*.kicad_pcb    linguist-generated
+hardware/**/*.kicad_pro    linguist-generated
+hardware/**/*.kicad_dru    linguist-generated
+hardware/**/*.net          linguist-generated
+hardware/**/*_bom.csv      linguist-generated
+sim/**/*.cir               linguist-generated
+
+# Binary files
+*.pdf  binary
+*.png  binary
+*.jpg  binary
+*.mp4  binary
+*.step binary
+*.wrl  binary
+*.zip  binary
