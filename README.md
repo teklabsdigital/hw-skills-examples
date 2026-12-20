@@ -12,7 +12,7 @@ Each example is the public record of one board, from its requirements to the fil
 
 | Board | What it is | Status |
 |---|---|---|
-| [Blinky Xmas Star](blinky-xmas-star/) | A Christmas tree star with 50 colour LEDs and one button, powered by a 12 V plug pack | Files checked by JLCPCB; not yet built or tested |
+| [Blinky Xmas Star](blinky-xmas-star/) | A Christmas tree star with 50 colour LEDs and one button, powered by a 12 V plug pack | One built and running; bring-up checks not yet all recorded |
 | [OBD2 dongle](https://github.com/teklabsdigital/hw-obd2-dongle) | A Bluetooth adapter for a vehicle's diagnostic port (in its own repository) | |
 
 Each board's folder has its own README. Start there.

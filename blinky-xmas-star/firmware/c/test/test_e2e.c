@@ -375,9 +375,12 @@ static const press_t k_a_presses[] = {
     { 1000u, 1300u },                       /* tap: pattern 2              */
     { 8000u, 10500u },                      /* 2.5 s: Max -> Low -> Medium  */
     { 17000u, 38000u },                     /* 21 s: reset at 20 s          */
-    { 42000u, 42300u }, { 42600u, 42900u }, { 43200u, 43500u }, { 43800u, 44100u },
-    { 44400u, 44700u }, { 45000u, 45300u }, { 45600u, 45900u }, { 46200u, 46500u },
-    { 46800u, 47100u }, { 47400u, 47700u }, /* ten taps: sleep              */
+    { 42000u, 42150u }, { 42300u, 42450u }, { 42600u, 42750u }, { 42900u, 43050u },
+    { 43200u, 43350u }, { 43500u, 43650u }, { 43800u, 43950u }, { 44100u, 44250u },
+    { 44400u, 44550u }, { 44700u, 44850u }, { 45000u, 45150u }, { 45300u, 45450u },
+    { 45600u, 45750u }, { 45900u, 46050u }, { 46200u, 46350u }, { 46500u, 46650u },
+    { 46800u, 46950u }, { 47100u, 47250u }, { 47400u, 47550u }, { 47700u, 47850u },
+    { 48000u, 48150u }, { 48300u, 48450u }, /* PATTERN_SLEEP (22) taps: sleep */
     { 60000u, 61500u },                     /* hold from sleep: wake at 1 s */
     { 68000u, 68300u },                     /* tap: pattern 2, save cut     */
 };
@@ -391,7 +394,7 @@ static const cp_t k_a_cps[] = {
     { 37100u, CP_FLASH, 0u, L_MAX },        /* written at once              */
     { 38100u, CP_CUR, 0u, L_MAX },          /* release ignored              */
     { 40500u, CP_BLINKS, 60u, 0u },         /* three 0.5 s white blinks     */
-    { 48000u, CP_CUR, 10u, L_MAX },         /* sleep                        */
+    { 48600u, CP_CUR, PATTERN_SLEEP, L_MAX }, /* sleep                      */
     { 61600u, CP_CUR, 0u, L_MAX },          /* woke at the 1 s mark         */
     { 61600u, CP_SLEPT, 5u, 0u },           /* low-power idle while asleep  */
     { 67500u, CP_FLASH, 0u, L_MAX },

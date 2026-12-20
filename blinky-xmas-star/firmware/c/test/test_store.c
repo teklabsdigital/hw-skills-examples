@@ -169,7 +169,7 @@ static void test_blank_and_invalid(void)
 
     /* A record with a correct CRC but an impossible payload is ignored. */
     sim_blank();
-    w0 = (5u << 8) | 0x0Cu;              /* pattern 13: does not exist */
+    w0 = (5u << 8) | 0x4Fu;              /* pattern 32: does not exist */
     w1 = store_crc32_word(w0);
     fl = sim_flash();
     CHECK(fl.program64(NULL, 0u, w0, w1));

@@ -380,7 +380,10 @@ __PORT__
   /* Shorter chip names for narrow phone screens; the full name stays in the
      accessible label, the tooltip and everywhere else on the page. */
   var SHORT = { 'Candlelight': 'Candle', 'Candy cane': 'Candy', 'Holly and berries': 'Holly',
-                'Five-point carousel': 'Carousel', 'Classic bulbs': 'Bulbs', 'Gold shimmer': 'Shimmer' };
+                'Five-point carousel': 'Carousel', 'Classic bulbs': 'Bulbs', 'Gold shimmer': 'Shimmer',
+                'Starry night': 'Stars', 'Marquee lights': 'Marquee', 'Rainbow ribbon': 'Rainbow',
+                'Breathing star': 'Breathe', 'Snow globe': 'Globe', 'Sugar plum': 'Plum',
+                'Jingle bells': 'Jingle', 'Star of Bethlehem': 'Bethlehem', 'Twin comets': 'Twins' };
   function chipLabel(b, full, short) {
     var lbl = document.createElement('span');
     lbl.className = 'lbl';

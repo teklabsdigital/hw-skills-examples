@@ -10,12 +10,12 @@ It is one of the [hw-skills examples](../README.md). The whole board was designe
 
 **[Try it in your browser](https://teklabsdigital.github.io/hw-skills-examples/blinky-xmas-star/firmware/sim/preview.html)**: see the star's light patterns, made by its own firmware code, and press its button. A tap moves to the next pattern; a hold steps the brightness, as the [firmware README](firmware/README.md#the-button) describes. If the page does not open, download [firmware/sim/preview.html](firmware/sim/preview.html) and open it in your browser.
 
-> **Status: Fabrication files made and checked, and JLCPCB's own file check passed; not yet built or tested.**
+> **Status: One star built and running (2026-12-20); the full bring-up checks are not yet recorded.**
 >
 > - An AI assistant drew this design. A human engineer directed it and made the key decisions.
 > - The board review is finished and the engineer accepted the board. The files for the board maker are made, read back and checked against the board, and JLCPCB's file check took them without error; [docs/reviews.md](docs/reviews.md) says what the reviews found and what changed.
-> - No board has been made. Nothing has been measured on a bench. The numbers in the design are calculations from datasheet values; the 12 V input was simulated with a stand-in model of the power converter.
-> - The firmware builds and is tested on a computer, but has not run on a real star.
+> - The first star is built. Its smoke test passed (the 5 V converter and the 3.3 V regulator work, with no unusual current draw), the firmware runs on all 50 LEDs, and the heat cut-out worked when tested. The other checks in [docs/bring-up.md](docs/bring-up.md) are not yet recorded, so most numbers in the design are still calculations from datasheet values; the 12 V input was simulated with a stand-in model of the power converter.
+> - The firmware runs on the first star, and is also tested on a computer down to the register writes.
 > - It is a one-off for personal use, not a product. Do not leave it running unattended on a tree until your own board has passed the checks in [docs/bring-up.md](docs/bring-up.md).
 
 ## How it works
@@ -27,7 +27,7 @@ In plain words, from the plug to the lights:
 3. **5 V to 3.3 V.** A small linear regulator makes 3.3 V from the 5 V for the microcontroller.
 4. **The brain.** A microcontroller (a small, cheap processor, here an STM32C011) runs the light patterns. It sends the colour of every LED down one data wire. A buffer chip lifts that signal from 3.3 V to the 5 V the LEDs expect.
 5. **The LEDs.** The 50 LEDs are "addressable": each has a tiny chip inside that takes its own colour from the data and passes the rest on to the next LED. The chain runs round the front of the star and then round the back.
-6. **The button.** A tap moves to the next pattern; a hold changes the brightness. There are ten patterns and a sleep pattern, and the star remembers the last one. Brightness is capped at 25 % of the LEDs' full power, which keeps the star cool. See all the patterns in your browser with the [previewer](https://teklabsdigital.github.io/hw-skills-examples/blinky-xmas-star/firmware/sim/preview.html), or download [firmware/sim/preview.html](firmware/sim/preview.html) and open it.
+6. **The button.** A tap moves to the next pattern; a hold changes the brightness. There are 22 patterns and a sleep pattern, and the star remembers the last one. Brightness is capped at 25 % of the LEDs' full power, which keeps the star cool. See all the patterns in your browser with the [previewer](https://teklabsdigital.github.io/hw-skills-examples/blinky-xmas-star/firmware/sim/preview.html), or download [firmware/sim/preview.html](firmware/sim/preview.html) and open it.
 7. **The heat guard.** A heat sensor (a thermistor) on the star turns the 5 V off if the star gets too hot, at about 58 to 74 °C. It is a second guard, in case the brightness cap fails.
 8. **Programming.** A small 10-pin socket takes a standard SWD programmer (SWD is the chip's two-wire programming port), such as a J-Link, to load the firmware.
 
@@ -118,7 +118,7 @@ The board rules, the stack-up and every constraint the board is checked against 
 
 The board review is finished; the checks it leaves for the first board are in [docs/bring-up.md](docs/bring-up.md), with the order options and the soldering cautions. In short:
 
-- **Not built yet.** JLCPCB's own file check took the order files without error, but no board has been made and nothing has been measured.
+- **One star built.** Its smoke test, the firmware and the heat cut-out work; the other checks in [docs/bring-up.md](docs/bring-up.md) are not yet recorded.
 - **The power socket's centre pin.** The socket's drawing does not say clearly which pad is the centre pin. Four sources point to pad 4, which the board uses, but none is certain. Meter one socket before soldering ([DC-276](docs/decisions.md#the-power-sockets-centre-pin-dc-276)).
 - **Heat.** At the 25 % brightness cap in a 40 °C room the star's hottest estimate is about 58 °C: over the 55 °C running ceiling, and at the heat guard's lowest trip point, so on a very hot day the star may switch itself off at normal brightness. This was accepted, with a bench check at bring-up ([DC-192](docs/decisions.md#hollow-star-heat-accepted-dc-192)). If the cap were lost (a firmware fault) at full white, the heat guard is what stops the star passing the LEDs' 80 °C rating. Bring-up test: warm TH201 with hot air and check that the 5 V turns off.
 - **Radio noise.** No limit applies to a personal one-off, but the estimate shows the converter's switching noise on the power lead is well over the usual limit for household electronics around the AM radio band (that limit is used here only as a yardstick), and the radiated noise is over the line near 150 MHz in the worst case. Bring-up check: hold an AM radio near the lead and the stem; if it hisses, fit the input filter (FB101, C101). See [docs/calculations/emissions.md](docs/calculations/emissions.md).
@@ -126,7 +126,6 @@ The board review is finished; the checks it leaves for the first board are in [d
 - **No over-voltage guard on 5 V.** A failed converter would put 12 V on the LEDs. Accepted.
 - **A 24 V adapter** is survived, not supported: some parts run past 80 % of their rating in that case only.
 - **Simulation** used a stand-in for the AP64200 (the maker's model could not be downloaded); the converter's output stage and control loop were not simulated.
-- **Firmware** has not run on hardware.
 
 ## How to build
 

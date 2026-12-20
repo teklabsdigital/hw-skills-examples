@@ -41,6 +41,8 @@ CLAUDE.local.md
 _autosave-*
 *-backups/
 fp-info-cache
+# KiCad 10 local history (a git repository of its own)
+.history/
 
 # Footprint and 3D model of a power socket no longer used: the schematic
 # script still writes them, nothing in the design reads them

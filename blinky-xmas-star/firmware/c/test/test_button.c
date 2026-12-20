@@ -315,7 +315,7 @@ static void test_save_rule(void)
     CHECK(s_saves == 1u);
     CHECK(s_app.saved.pattern == 1u);
 
-    /* Eleven quick taps come back to the same pattern: nothing to save. */
+    /* PATTERN_COUNT quick taps come back to the same pattern: nothing to save. */
     sim_start(3u, BRIGHT_MAX);
     for (i = 0u; i < PATTERN_COUNT; i++) {
         (void)sim_hold(150u);
@@ -362,6 +362,19 @@ static void test_settings_pack(void)
         }
     }
     CHECK(accepted == PATTERN_COUNT * BRIGHT_COUNT);
+    /* Records written by the first firmware (pattern in bits 0-3, level in
+     * bits 4-5) read back as the same pattern and level. */
+    ok = 1;
+    for (p = 0u; p < 11u; p++) {
+        for (l = 0u; l < BRIGHT_COUNT; l++) {
+            if (!settings_unpack((uint8_t)(p | (l << 4)), &back) ||
+                back.pattern != p || back.level != l) {
+                ok = 0;
+            }
+        }
+    }
+    CHECK(ok);
+    CHECK(!settings_payload_ok(0x80u));
     s = settings_default();
     CHECK(s.pattern == 0u && s.level == BRIGHT_MAX);
 }

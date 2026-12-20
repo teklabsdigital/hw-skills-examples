@@ -19,8 +19,8 @@
 
 #define FRAME_PERIOD_MS   20u   /* 50 frames per second                    */
 
-#define PATTERN_COUNT     11u   /* 10 Christmas patterns + sleep           */
-#define PATTERN_SLEEP     10u   /* index of the sleep pattern (pattern 11) */
+#define PATTERN_COUNT     23u   /* 22 Christmas patterns + sleep           */
+#define PATTERN_SLEEP     22u   /* index of the sleep pattern (pattern 23) */
 
 /* Button timing (user decision, relayed by the coordinator). */
 #define HOLD_STEP_MS    1000u   /* brightness step every second of a hold  */

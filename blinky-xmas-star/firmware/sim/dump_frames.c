@@ -2,7 +2,7 @@
  * dump_frames.c - runs the real pattern, encoder and app code (the same C
  * files as the firmware) on the host and writes, as JSON on stdout:
  *
- *  - for each of the 11 patterns and each of the 4 brightness levels,
+ *  - for each of the 23 patterns and each of the 4 brightness levels,
  *    500 frames (10 s at 50 frames per second) exactly as the encoder
  *    sends them: each frame is encoded with led_encode_frame() and the
  *    encoded SPI bytes are decoded back to the 0..63 values the LEDs

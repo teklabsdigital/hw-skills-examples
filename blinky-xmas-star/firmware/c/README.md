@@ -5,10 +5,10 @@ what it remembers), how to load it onto the star, and the browser previewer
 are in the [firmware README](../README.md). This page covers building and
 testing it. Run every command here from this folder, `firmware/c/`.
 
-> **Not yet tried on a real star.** The firmware builds for the chip with
-> the Arm GNU Toolchain, and it is tested on a computer down to the register
-> writes (see "Tests"), but it **has not run on hardware**. See "What the
-> tests cannot check" before you trust it.
+> **Running on the first star** since 2026-12-20, loaded with a J-Trace PRO
+> (see the [firmware README](../README.md#flashing-over-swd)). It is also
+> tested on a computer down to the register writes (see "Tests"); "What the
+> tests cannot check" lists what only the bench can show.
 
 ## Build
 
@@ -37,9 +37,9 @@ Without `ARM_GNU`, `make` uses `arm-none-eabi-gcc` from your `PATH`, and stops
 with a clear message if it finds neither. Build output goes to `build/`
 (ignored by git).
 
-Last build: program 8,244 bytes of the 28 KB code area (the last 4 KB of
-flash are kept for the remembered setting), 1,804 bytes of the 6 KB RAM
-(the largest part is the 1,208-byte LED frame), leaving 4.3 KB for the stack;
+Last build: program 12,184 bytes of the 28 KB code area (the last 4 KB of
+flash are kept for the remembered setting), 1,868 bytes of the 6 KB RAM
+(the largest part is the 1,208-byte LED frame), leaving 4.2 KB for the stack;
 the deepest call chain needs well under 0.5 KB (`-fstack-usage`).
 
 ### Toolchain to install
@@ -103,11 +103,15 @@ memory error or undefined behaviour stops the run.
 
 **1. Unit tests** (`test/test_*.c`, the portable code):
 
-- every byte of every frame at or below 63 of 255 (25 %), for all 11
+- every byte of every frame at or below 63 of 255 (25 %), for all 23
   patterns at all 4 brightness levels, over thousands of frames;
 - the LED bit timing against the SK6805 limits over the whole oscillator
   range;
 - the same pattern gives exactly the same frames twice;
+- every pattern swings from dark to bright: in 30 s, at least half the LEDs
+  drop to 50 or below and reach 200 or more (of 255, brightest channel);
+- the remembered setting byte holds all 23 patterns, and records written by
+  the first (11-pattern) firmware read back unchanged;
 - tap, 1 to 5 s holds, every 1 s boundary up to 20 s (1 ms either side), the
   20 s reset and its blinks, holding from sleep, the 5 s save rule;
 - the flash store: blank and garbage memory, appending, full pages, and power

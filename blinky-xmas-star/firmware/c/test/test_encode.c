@@ -216,7 +216,7 @@ static void test_cap_every_pattern_every_level(void)
     unsigned bad = 0u;
     unsigned frames = 0u;
 
-    test_section("Every frame byte <= 63: all 11 patterns x 4 levels x 3000 frames");
+    test_section("Every frame byte <= 63: all 23 patterns x 4 levels x 3000 frames");
     for (p = 0u; p < PATTERN_COUNT; p++) {
         for (lv = 0u; lv < BRIGHT_COUNT; lv++) {
             pattern_start(&ctx, (uint8_t)p);

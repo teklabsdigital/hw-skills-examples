@@ -11,32 +11,73 @@ from the firmware is `instructions.md` in this folder; every version follows it.
 | [sim/](sim/) | The browser previewer, and the check that compares the previewer's copy of the button logic with the C code |
 | `instructions.md` | What the firmware must and can do with this hardware |
 
-> **Not yet tried on a real star.** The C version builds for the chip with
-> the Arm GNU Toolchain, and it is tested on a computer down to the register
-> writes (see the [C README](c/README.md#tests)), but it **has not run on
-> hardware**. See "What the tests cannot check" there before you trust it.
+> **Running on the first star.** The C version was loaded onto the first
+> built star on 2026-12-20 with a SEGGER J-Trace PRO, and runs: all 50 LEDs,
+> the button, and the heat cut-out (tested by warming the thermistor). It is
+> also tested on a computer down to the register writes (see the
+> [C README](c/README.md#tests)); "What the tests cannot check" there lists
+> what only the bench can show.
 
 ## The patterns
 
 A tap on the button moves to the next pattern; after the last it wraps to the
-first.
+first. Every pattern swings properly from dark to bright: after the first star
+was built, patterns that only shimmered round the middle (Gold shimmer,
+Snowfall, Aurora and others) were deepened, and a test now checks it for
+every pattern.
 
-1. **Candlelight**: warm white, each LED flickering gently on its own.
-2. **Candy cane**: red and white stripes turning slowly round the outline.
+1. **Candlelight**: warm white, each LED flickering on its own, with sudden
+   draughts that nearly blow it out.
+2. **Candy cane**: red and white stripes turning slowly round the outline,
+   with a dark seam between them so the twist shows.
 3. **Starburst**: one tip flashes bright gold and the light runs down both
    arms and fades; the five tips take turns.
-4. **Holly and berries**: deep green, with red "berries" popping on at random
-   and fading out.
-5. **Snowfall**: cool blue, with white sparkles that appear and melt away.
+4. **Holly and berries**: green leaves rustling from deep shade to bright,
+   with red "berries" popping on at random and fading out.
+5. **Snowfall**: blue drifting between deep night and bright ice, with white
+   flakes that flash on and melt back through blue.
 6. **Five-point carousel**: each point its own colour (red, green, gold,
-   blue, white), the colours stepping round the points once a second.
-7. **Aurora**: slow green, teal and violet waves sweeping round the star.
+   blue, white), the colours stepping round the points once a second, dipping
+   to dark at each step.
+7. **Aurora**: curtains of green, teal, deep blue and violet sweeping round
+   the star, with dark sky between them.
 8. **Comet**: a gold comet with a fading tail circling the outline; the front
    and the back turn the same way for whoever is looking.
 9. **Classic bulbs**: old-style coloured bulbs (red, green, blue, orange,
-   white in a repeating order), each fading in and out at its own pace.
-10. **Gold shimmer**: a soft gold glow with brighter glints travelling round.
-11. **Sleep**: all LEDs off, and the chip in a low-power wait.
+   white in a repeating order), each fading right down and up again at its
+   own pace.
+10. **Gold shimmer**: gold flickering deep, from nearly dark to bright, with
+    pale glints travelling round.
+11. **Fireworks**: rockets climb the outline from the neck to a tip and burst
+    in red, green, gold, blue, violet, pink or white, crackling as they fade.
+12. **Starry night**: a deep night sky with stars slowly twinkling up and
+    away, and a shooting star across the top every 9 seconds.
+13. **Marquee lights**: red, green and gold theatre bulbs chasing round, one
+    in three lit, changing direction every 8 seconds.
+14. **Yule log**: firelight, glowing embers at the bottom of the star and
+    flames licking up, with flare-ups.
+15. **Rainbow ribbon**: a rainbow turning round the outline, with bands of
+    light and shade running the other way.
+16. **Tinsel**: a low warm glow full of sharp silver, gold and ice glints.
+17. **Breathing star**: the whole star breathes in from dark to bright and out
+    again, tips first, a new colour each breath.
+18. **Snow globe**: a dark winter night with a band of snowflakes drifting
+    down the star, again and again.
+19. **Sugar plum**: plum, pink and violet waves with deep troughs, sprinkled
+    with fairy dust.
+20. **Jingle bells**: the star flashes the rhythm of "Jingle bells, jingle
+    bells, jingle all the way", a point per note in the note's colour and the
+    whole star on the long notes.
+21. **Star of Bethlehem**: the top tip blazes white-gold and waves of light
+    roll down from it to the neck.
+22. **Twin comets**: a red comet and a green one circling opposite ways,
+    flaring gold where they pass.
+23. **Sleep**: all LEDs off, and the chip in a low-power wait.
+
+Patterns 1 to 10 keep their numbers from the first firmware, so a star
+updated from it starts on the same pattern it remembered. Only Sleep moved
+(from 11 to 23): a star left asleep under the first firmware wakes on
+Fireworks after the update.
 
 In the C version, each pattern is one function in
 `c/src/portable/patterns.c`, with a one-line
@@ -107,7 +148,9 @@ With an ST-LINK (STM32CubeProgrammer command line):
 STM32_Programmer_CLI -c port=SWD mode=UR -w build/star.hex -v -rst
 ```
 
-(These command lines are from memory and not checked.) The two `w4` lines stop the hardware watchdog from resetting the chip while
+(The J-Link lines were run on the first star on 2026-12-20, with J-Link
+software V10.14 and a J-Trace PRO; the ST-LINK line is from memory and not
+checked.) The two `w4` lines stop the hardware watchdog from resetting the chip while
 the debugger has it halted (once the option bytes below are set, the
 watchdog runs from power-on). The firmware sets the same bit itself each
 time it starts. **After the first programming of a new chip, switch the

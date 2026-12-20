@@ -78,7 +78,9 @@ static void test_mirror_patterns(void)
 {
     static pattern_ctx_t ctx;
     rgb_t leds[NUM_LEDS];
-    static const uint8_t mirrored[] = { 1u, 2u, 5u, 6u, 7u };  /* 0-based */
+    /* 0-based: candy cane, starburst, carousel, aurora, comet, fireworks,
+     * marquee, rainbow, breathing, jingle bells, Bethlehem, twin comets. */
+    static const uint8_t mirrored[] = { 1u, 2u, 5u, 6u, 7u, 10u, 12u, 14u, 16u, 19u, 20u, 21u };
     uint32_t k;
     uint32_t f;
     uint32_t p;
@@ -99,6 +101,63 @@ static void test_mirror_patterns(void)
     CHECK(ok);
 }
 
+static uint8_t peak(rgb_t c)
+{
+    uint8_t m = c.r;
+    if (c.g > m) {
+        m = c.g;
+    }
+    if (c.b > m) {
+        m = c.b;
+    }
+    return m;
+}
+
+/* The user's ask after the first star was built: every pattern should swing
+ * properly from dark to bright, not shimmer round the middle. In 30 s, at
+ * least half the LEDs must both drop to 50 or below (looks dark after the
+ * gamma) and reach 200 or more, judged on each LED's brightest channel. */
+static void test_dark_to_bright(void)
+{
+    static pattern_ctx_t ctx;
+    rgb_t leds[NUM_LEDS];
+    uint8_t lo[NUM_LEDS];
+    uint8_t hi[NUM_LEDS];
+    uint8_t p;
+    uint32_t f;
+    uint32_t i;
+
+    test_section("Each Christmas pattern swings from dark to bright on most LEDs");
+    for (p = 0u; p < PATTERN_COUNT; p++) {
+        unsigned deep = 0u;
+        if (p == PATTERN_SLEEP) {
+            continue;
+        }
+        memset(lo, 255, sizeof lo);
+        memset(hi, 0, sizeof hi);
+        pattern_start(&ctx, p);
+        for (f = 0u; f < 1500u; f++) {
+            pattern_render(&ctx, p, leds);
+            for (i = 0u; i < NUM_LEDS; i++) {
+                uint8_t v = peak(leds[i]);
+                if (v < lo[i]) {
+                    lo[i] = v;
+                }
+                if (v > hi[i]) {
+                    hi[i] = v;
+                }
+            }
+        }
+        for (i = 0u; i < NUM_LEDS; i++) {
+            if (lo[i] <= 50u && hi[i] >= 200u) {
+                deep++;
+            }
+        }
+        CHECK_MSG(deep >= NUM_LEDS / 2u, "pattern %u (%s): only %u of 50 LEDs go dark-to-bright",
+                  p + 1u, g_patterns[p].name, deep);
+    }
+}
+
 static void test_stepping_and_wrap(void)
 {
     app_t a;
@@ -108,7 +167,7 @@ static void test_stepping_and_wrap(void)
     uint32_t i;
     int ok = 1;
 
-    test_section("Taps step 1..11 and wrap to 1; frame follows within one step");
+    test_section("Taps step through every pattern and wrap to 1; frame follows within one step");
     app_init(&a, settings_default(), t);
     for (i = 1u; i <= 2u * PATTERN_COUNT; i++) {
         app_button_edge(&a, true, t);
@@ -135,5 +194,6 @@ void suite_patterns(void)
     test_determinism();
     test_patterns_look_alive();
     test_mirror_patterns();
+    test_dark_to_bright();
     test_stepping_and_wrap();
 }

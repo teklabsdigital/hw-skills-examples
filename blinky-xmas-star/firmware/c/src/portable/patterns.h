@@ -1,5 +1,5 @@
 /*
- * patterns.h - the 11 light patterns (10 Christmas patterns + sleep).
+ * patterns.h - the 23 light patterns (22 Christmas patterns + sleep).
  * Plain C11, integer maths, no hardware access.
  *
  * To replace a pattern: write a new function with the pattern_fn_t
@@ -23,6 +23,8 @@ typedef struct {
     uint16_t a[NUM_LEDS];    /* free per-LED state for the pattern        */
     uint16_t b[NUM_LEDS];
     uint8_t  c[NUM_LEDS];
+    uint8_t  d[NUM_LEDS];
+    uint16_t v[8];           /* free whole-pattern state                  */
 } pattern_ctx_t;
 
 typedef void (*pattern_fn_t)(pattern_ctx_t *ctx, rgb_t out[NUM_LEDS]);

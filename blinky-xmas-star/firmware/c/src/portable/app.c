@@ -13,14 +13,23 @@ settings_t settings_default(void)
     return s;
 }
 
+/* Payload byte: bits 0-3 pattern bits 0-3, bits 4-5 level, bit 6 pattern
+ * bit 4, bit 7 always 0. The first firmware stored patterns 0..10 with bit 6
+ * at 0, so its records read back unchanged. */
+static uint8_t payload_pattern(uint8_t payload)
+{
+    return (uint8_t)((payload & 0x0Fu) | ((payload >> 2) & 0x10u));
+}
+
 uint8_t settings_pack(settings_t s)
 {
-    return (uint8_t)((s.pattern & 0x0Fu) | ((s.level & 0x03u) << 4));
+    return (uint8_t)((s.pattern & 0x0Fu) | ((s.pattern & 0x10u) << 2) |
+                     ((s.level & 0x03u) << 4));
 }
 
 bool settings_payload_ok(uint8_t payload)
 {
-    return (payload & 0x0Fu) < PATTERN_COUNT && (payload & 0xC0u) == 0u;
+    return payload_pattern(payload) < PATTERN_COUNT && (payload & 0x80u) == 0u;
 }
 
 bool settings_unpack(uint8_t payload, settings_t *s)
@@ -28,7 +37,7 @@ bool settings_unpack(uint8_t payload, settings_t *s)
     if (!settings_payload_ok(payload)) {
         return false;
     }
-    s->pattern = (uint8_t)(payload & 0x0Fu);
+    s->pattern = payload_pattern(payload);
     s->level = (uint8_t)((payload >> 4) & 0x03u);
     return true;
 }
