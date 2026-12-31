@@ -2,7 +2,7 @@
 
 This page is for whoever orders, solders and first powers a tree-topper star. It covers the order to the board maker, the order in which to solder the two faces, the soldering cautions from the parts' datasheets, and the checks to make on the first board. It stands on its own: every figure is written out here, with the decision (DC-), datasheet row (DS-) or finding (FD-) it comes from. Those IDs are explained in [the documents' README](README.md#id-prefixes).
 
-**State:** the fabrication files are made and checked, and JLCPCB's own file check took them without error (DC-291); no board has been ordered, built or tested yet. Nothing on this page has been tried on a real board. The checks below are what the first board must pass.
+**State:** the fabrication files are made and checked, and JLCPCB's own file check took them without error (DC-291); the first star is built and working (2026-12-20). Its smoke test passed, the firmware runs on all 50 LEDs, and the heat cut-out worked when tested. The other checks below are not yet recorded.
 
 ## 1 What to order
 
@@ -97,5 +97,4 @@ Also worth doing on the bench, from the calculation pages: a sudden load change 
 
 - The via covering in JLCPCB's preview (their file check itself took the zip without error, DC-291).
 - Parts prices and stock at order time (DC-286).
-- Every bench item above: nothing has been measured.
-- The firmware has run only in tests on a computer, not on a star.
+- Every bench item above, except the heat guard (check 5), which worked when tested: no measurements are recorded yet.

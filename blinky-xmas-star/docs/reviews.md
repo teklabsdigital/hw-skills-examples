@@ -2,7 +2,7 @@
 
 The design was reviewed at each stage by a separate work unit, which read the design against the requirements, the datasheets and the method's checklists, and filed what it found as findings (FD-). Each finding was then fixed, decided by the engineer, or left open with a reason. The findings these pages cite are listed in full in [findings.md](findings.md); the decisions in [decisions.md](decisions.md).
 
-**State: fabrication files made and checked, and JLCPCB's own file check passed (DC-291); not yet built or tested.** The board review is finished and the engineer accepted the board at its checkpoint. What is left is on the bench: the checks in [bring-up.md](bring-up.md).
+**State: fabrication files made and checked, and JLCPCB's own file check passed (DC-291); first star built and working (2026-12-20).** The board review is finished and the engineer accepted the board at its checkpoint. What is left is on the bench: the remaining checks in [bring-up.md](bring-up.md).
 
 ## 1 Logical design review
 
@@ -91,5 +91,5 @@ The checkpoint was recorded again on the board with only those silk widths chang
 
 ## 8 Still open
 
-- **The bench.** Nothing has been measured. The checks are listed in [bring-up.md](bring-up.md): the socket's centre pin, the converter pad's solder joint, the heat guard's trip, the fuse's temperature (FD-641), the radio check, the thermistor's place (FD-671) and the programmer cable (FD-202).
+- **The bench.** The first star works and its heat guard tripped when tested, but no measurements are recorded yet. The checks are listed in [bring-up.md](bring-up.md): the socket's centre pin, the converter pad's solder joint, the heat guard's trip, the fuse's temperature (FD-641), the radio check, the thermistor's place (FD-671) and the programmer cable (FD-202).
 - **Parts prices and stock** at order time (DC-286).
